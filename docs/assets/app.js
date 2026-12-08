@@ -83,8 +83,8 @@
         const gEl = document.getElementById('calcGumroadText');
         if (gEl) {
           gEl.innerHTML = CFG.lang === 'zh'
-            ? `💡 預估月費 <strong>${formatMoney(res.monthly)}</strong> — 用 $12 AI 創作者工具包把 API 成本賺回來`
-            : `💡 Est. bill <strong>${formatMoney(res.monthly)}/mo</strong> — offset it with the $12 AI Creator Toolkit`;
+            ? `💡 預估月費 <strong>${formatMoney(res.monthly)}</strong> — 用 $15 LLM FinOps 省錢工具包直接砍掉 60%–85% 帳單`
+            : `💡 Est. bill <strong>${formatMoney(res.monthly)}/mo</strong> — slash it 60%–85% with the $15 LLM FinOps Kit`;
         }
       }
 

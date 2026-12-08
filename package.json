@@ -1,0 +1,10 @@
+{
+  "name": "token-cost-lab",
+  "version": "1.0.0",
+  "description": "Programmatic SEO AI API Pricing Calculator & LLM Cost Optimizer (EN + ZH-TW)",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "preview": "npx --yes serve docs"
+  }
+}

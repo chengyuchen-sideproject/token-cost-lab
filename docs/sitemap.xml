@@ -1,0 +1,858 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/gpt-6-luna/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gpt-6-luna/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gpt-6-luna/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gpt-6-luna/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gpt-6-luna/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gpt-6-luna/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/gpt-6-2-sol/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gpt-6-2-sol/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gpt-6-2-sol/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gpt-6-2-sol/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gpt-6-2-sol/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gpt-6-2-sol/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/gpt-6-2-astra/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gpt-6-2-astra/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gpt-6-2-astra/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gpt-6-2-astra/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gpt-6-2-astra/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gpt-6-2-astra/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/claude-haiku-5-5/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/claude-haiku-5-5/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/claude-haiku-5-5/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/claude-haiku-5-5/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/claude-haiku-5-5/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/claude-haiku-5-5/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/claude-sonnet-5-5/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/claude-sonnet-5-5/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/claude-sonnet-5-5/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/claude-sonnet-5-5/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/claude-sonnet-5-5/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/claude-sonnet-5-5/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/claude-opus-5-5/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/claude-opus-5-5/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/claude-opus-5-5/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/claude-opus-5-5/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/claude-opus-5-5/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/claude-opus-5-5/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/claude-fable-5-2/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/claude-fable-5-2/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/claude-fable-5-2/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/claude-fable-5-2/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/claude-fable-5-2/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/claude-fable-5-2/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/gemini-3-5-flash-lite/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gemini-3-5-flash-lite/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gemini-3-5-flash-lite/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gemini-3-5-flash-lite/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gemini-3-5-flash-lite/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gemini-3-5-flash-lite/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/gemini-3-8-flash/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gemini-3-8-flash/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gemini-3-8-flash/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gemini-3-8-flash/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gemini-3-8-flash/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gemini-3-8-flash/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/gemini-3-1-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gemini-3-1-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gemini-3-1-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gemini-3-1-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gemini-3-1-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gemini-3-1-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/gemini-4-argon/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gemini-4-argon/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gemini-4-argon/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gemini-4-argon/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/gemini-4-argon/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/gemini-4-argon/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/deepseek-v4-1-flash/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/deepseek-v4-1-flash/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/deepseek-v4-1-flash/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/deepseek-v4-1-flash/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/deepseek-v4-1-flash/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/deepseek-v4-1-flash/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/deepseek-v4-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/deepseek-v4-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/deepseek-v4-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/deepseek-v4-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/deepseek-v4-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/deepseek-v4-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/grok-4-7/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/grok-4-7/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/grok-4-7/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/grok-4-7/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/grok-4-7/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/grok-4-7/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/grok-4-3/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/grok-4-3/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/grok-4-3/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/grok-4-3/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/grok-4-3/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/grok-4-3/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/llama-4-maverick/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/llama-4-maverick/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/llama-4-maverick/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/llama-4-maverick/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/llama-4-maverick/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/llama-4-maverick/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/llama-4-scout/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/llama-4-scout/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/llama-4-scout/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/llama-4-scout/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/llama-4-scout/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/llama-4-scout/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/mistral-large-4/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/mistral-large-4/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/mistral-large-4/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/mistral-large-4/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/mistral-large-4/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/mistral-large-4/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/models/mistral-small-4/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/mistral-small-4/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/mistral-small-4/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/mistral-small-4/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/models/mistral-small-4/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/models/mistral-small-4/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-gpt-6-2-sol/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-gpt-6-2-sol/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-gpt-6-2-sol/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-gpt-6-2-sol/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-gpt-6-2-sol/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-gpt-6-2-sol/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-gemini-3-1-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-gemini-3-1-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-gemini-3-1-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-gemini-3-1-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-gemini-3-1-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-gemini-3-1-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-deepseek-v4-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-deepseek-v4-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-deepseek-v4-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-deepseek-v4-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-deepseek-v4-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-deepseek-v4-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-grok-4-7/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-grok-4-7/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-grok-4-7/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-grok-4-7/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-grok-4-7/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-grok-4-7/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-claude-opus-5-5/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-claude-opus-5-5/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-claude-opus-5-5/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-claude-opus-5-5/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-claude-opus-5-5/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-claude-opus-5-5/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-mistral-large-4/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-mistral-large-4/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-mistral-large-4/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-mistral-large-4/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-mistral-large-4/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-mistral-large-4/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-sol-vs-gemini-3-1-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-sol-vs-gemini-3-1-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-sol-vs-gemini-3-1-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-sol-vs-gemini-3-1-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-sol-vs-gemini-3-1-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-sol-vs-gemini-3-1-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-sol-vs-deepseek-v4-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-sol-vs-deepseek-v4-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-sol-vs-deepseek-v4-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-sol-vs-deepseek-v4-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-sol-vs-deepseek-v4-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-sol-vs-deepseek-v4-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-sol-vs-grok-4-7/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-sol-vs-grok-4-7/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-sol-vs-grok-4-7/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-sol-vs-grok-4-7/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-sol-vs-grok-4-7/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-sol-vs-grok-4-7/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-sol-vs-gpt-6-luna/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-sol-vs-gpt-6-luna/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-sol-vs-gpt-6-luna/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-sol-vs-gpt-6-luna/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-sol-vs-gpt-6-luna/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-sol-vs-gpt-6-luna/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-astra-vs-claude-opus-5-5/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-astra-vs-claude-opus-5-5/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-astra-vs-claude-opus-5-5/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-astra-vs-claude-opus-5-5/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-astra-vs-claude-opus-5-5/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-astra-vs-claude-opus-5-5/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-astra-vs-gemini-4-argon/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-astra-vs-gemini-4-argon/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-astra-vs-gemini-4-argon/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-astra-vs-gemini-4-argon/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-astra-vs-gemini-4-argon/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-astra-vs-gemini-4-argon/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-astra-vs-claude-fable-5-2/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-astra-vs-claude-fable-5-2/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-astra-vs-claude-fable-5-2/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-astra-vs-claude-fable-5-2/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-astra-vs-claude-fable-5-2/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-astra-vs-claude-fable-5-2/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-astra-vs-deepseek-v4-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-astra-vs-deepseek-v4-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-astra-vs-deepseek-v4-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-astra-vs-deepseek-v4-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-2-astra-vs-deepseek-v4-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-2-astra-vs-deepseek-v4-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-opus-5-5-vs-gemini-4-argon/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-opus-5-5-vs-gemini-4-argon/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-opus-5-5-vs-gemini-4-argon/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-opus-5-5-vs-gemini-4-argon/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-opus-5-5-vs-gemini-4-argon/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-opus-5-5-vs-gemini-4-argon/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-opus-5-5-vs-grok-4-7/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-opus-5-5-vs-grok-4-7/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-opus-5-5-vs-grok-4-7/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-opus-5-5-vs-grok-4-7/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-opus-5-5-vs-grok-4-7/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-opus-5-5-vs-grok-4-7/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-haiku-5-5-vs-gpt-6-luna/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-haiku-5-5-vs-gpt-6-luna/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-haiku-5-5-vs-gpt-6-luna/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-haiku-5-5-vs-gpt-6-luna/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-haiku-5-5-vs-gpt-6-luna/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-haiku-5-5-vs-gpt-6-luna/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-haiku-5-5-vs-gemini-3-5-flash-lite/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-haiku-5-5-vs-gemini-3-5-flash-lite/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-haiku-5-5-vs-gemini-3-5-flash-lite/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-haiku-5-5-vs-gemini-3-5-flash-lite/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-haiku-5-5-vs-gemini-3-5-flash-lite/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-haiku-5-5-vs-gemini-3-5-flash-lite/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-haiku-5-5-vs-deepseek-v4-1-flash/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-haiku-5-5-vs-deepseek-v4-1-flash/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-haiku-5-5-vs-deepseek-v4-1-flash/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-haiku-5-5-vs-deepseek-v4-1-flash/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-haiku-5-5-vs-deepseek-v4-1-flash/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-haiku-5-5-vs-deepseek-v4-1-flash/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-haiku-5-5-vs-llama-4-scout/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-haiku-5-5-vs-llama-4-scout/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-haiku-5-5-vs-llama-4-scout/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-haiku-5-5-vs-llama-4-scout/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-haiku-5-5-vs-llama-4-scout/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-haiku-5-5-vs-llama-4-scout/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-luna-vs-gemini-3-5-flash-lite/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-luna-vs-gemini-3-5-flash-lite/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-luna-vs-gemini-3-5-flash-lite/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-luna-vs-gemini-3-5-flash-lite/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-luna-vs-gemini-3-5-flash-lite/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-luna-vs-gemini-3-5-flash-lite/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-luna-vs-deepseek-v4-1-flash/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-luna-vs-deepseek-v4-1-flash/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-luna-vs-deepseek-v4-1-flash/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-luna-vs-deepseek-v4-1-flash/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-luna-vs-deepseek-v4-1-flash/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-luna-vs-deepseek-v4-1-flash/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-luna-vs-llama-4-maverick/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-luna-vs-llama-4-maverick/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-luna-vs-llama-4-maverick/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-luna-vs-llama-4-maverick/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-luna-vs-llama-4-maverick/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-luna-vs-llama-4-maverick/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-luna-vs-mistral-small-4/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-luna-vs-mistral-small-4/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-luna-vs-mistral-small-4/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-luna-vs-mistral-small-4/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gpt-6-luna-vs-mistral-small-4/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gpt-6-luna-vs-mistral-small-4/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gemini-3-8-flash-vs-deepseek-v4-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gemini-3-8-flash-vs-deepseek-v4-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gemini-3-8-flash-vs-deepseek-v4-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gemini-3-8-flash-vs-deepseek-v4-pro/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gemini-3-8-flash-vs-deepseek-v4-pro/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gemini-3-8-flash-vs-deepseek-v4-pro/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gemini-3-8-flash-vs-mistral-large-4/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gemini-3-8-flash-vs-mistral-large-4/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gemini-3-8-flash-vs-mistral-large-4/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gemini-3-8-flash-vs-mistral-large-4/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gemini-3-8-flash-vs-mistral-large-4/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gemini-3-8-flash-vs-mistral-large-4/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gemini-3-8-flash-vs-llama-4-maverick/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gemini-3-8-flash-vs-llama-4-maverick/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gemini-3-8-flash-vs-llama-4-maverick/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gemini-3-8-flash-vs-llama-4-maverick/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gemini-3-8-flash-vs-llama-4-maverick/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gemini-3-8-flash-vs-llama-4-maverick/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gemini-3-1-pro-vs-grok-4-7/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gemini-3-1-pro-vs-grok-4-7/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gemini-3-1-pro-vs-grok-4-7/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gemini-3-1-pro-vs-grok-4-7/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/gemini-3-1-pro-vs-grok-4-7/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/gemini-3-1-pro-vs-grok-4-7/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/deepseek-v4-pro-vs-llama-4-maverick/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/deepseek-v4-pro-vs-llama-4-maverick/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/deepseek-v4-pro-vs-llama-4-maverick/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/deepseek-v4-pro-vs-llama-4-maverick/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/deepseek-v4-pro-vs-llama-4-maverick/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/deepseek-v4-pro-vs-llama-4-maverick/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/deepseek-v4-pro-vs-mistral-large-4/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/deepseek-v4-pro-vs-mistral-large-4/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/deepseek-v4-pro-vs-mistral-large-4/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/deepseek-v4-pro-vs-mistral-large-4/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/deepseek-v4-pro-vs-mistral-large-4/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/deepseek-v4-pro-vs-mistral-large-4/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/grok-4-7-vs-grok-4-3/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/grok-4-7-vs-grok-4-3/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/grok-4-7-vs-grok-4-3/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/grok-4-7-vs-grok-4-3/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/grok-4-7-vs-grok-4-3/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/grok-4-7-vs-grok-4-3/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/compare/llama-4-maverick-vs-llama-4-scout/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/llama-4-maverick-vs-llama-4-scout/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/llama-4-maverick-vs-llama-4-scout/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/llama-4-maverick-vs-llama-4-scout/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/llama-4-maverick-vs-llama-4-scout/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/llama-4-maverick-vs-llama-4-scout/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/ai-customer-support-bot/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/ai-customer-support-bot/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/ai-customer-support-bot/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/ai-customer-support-bot/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/ai-customer-support-bot/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/ai-customer-support-bot/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/rag-document-qa/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/rag-document-qa/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/rag-document-qa/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/rag-document-qa/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/rag-document-qa/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/rag-document-qa/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/ai-coding-agent/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/ai-coding-agent/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/ai-coding-agent/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/ai-coding-agent/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/ai-coding-agent/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/ai-coding-agent/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/batch-translation-pipeline/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/batch-translation-pipeline/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/batch-translation-pipeline/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/batch-translation-pipeline/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/batch-translation-pipeline/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/batch-translation-pipeline/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/meeting-podcast-summarizer/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/meeting-podcast-summarizer/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/meeting-podcast-summarizer/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/meeting-podcast-summarizer/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/meeting-podcast-summarizer/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/meeting-podcast-summarizer/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/seo-content-generator/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/seo-content-generator/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/seo-content-generator/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/seo-content-generator/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/seo-content-generator/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/seo-content-generator/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/saas-ai-copilot/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/saas-ai-copilot/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/saas-ai-copilot/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/saas-ai-copilot/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/saas-ai-copilot/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/saas-ai-copilot/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/deep-research-reasoning-agent/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/deep-research-reasoning-agent/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/deep-research-reasoning-agent/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/deep-research-reasoning-agent/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/use-cases/deep-research-reasoning-agent/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/use-cases/deep-research-reasoning-agent/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/token-counter/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/token-counter/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/token-counter/" />
+  </url>
+  <url>
+    <loc>https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/token-counter/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/token-counter/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/token-counter/" />
+  </url>
+</urlset>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Sonnet 5.5 vs Grok 4.7 API 費用比較 (2026) — 哪個更划算？ | TokenCostLab</title>
+  <meta name="description" content="詳細比較 Claude Sonnet 5.5 ($2/$10) 與 Grok 4.7 ($2/$6) 的 API 費率、快取折扣、上下文視窗與每月實際花費。" />
+  <link rel="canonical" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-grok-4-7/" />
+  <link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-grok-4-7/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-grok-4-7/" />
+  <link rel="alternate" hreflang="x-default" href="https://chengyuchen-sideproject.github.io/token-cost-lab/compare/claude-sonnet-5-5-vs-grok-4-7/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Claude Sonnet 5.5 vs Grok 4.7 API 費用比較 (2026) — 哪個更划算？ | TokenCostLab" />
+  <meta property="og:description" content="詳細比較 Claude Sonnet 5.5 ($2/$10) 與 Grok 4.7 ($2/$6) 的 API 費率、快取折扣、上下文視窗與每月實際花費。" />
+  <meta property="og:url" content="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/compare/claude-sonnet-5-5-vs-grok-4-7/" />
+  <meta property="og:site_name" content="TokenCostLab" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Claude Sonnet 5.5 vs Grok 4.7 API 費用比較 (2026) — 哪個更划算？ | TokenCostLab" />
+  <meta name="twitter:description" content="詳細比較 Claude Sonnet 5.5 ($2/$10) 與 Grok 4.7 ($2/$6) 的 API 費率、快取折扣、上下文視窗與每月實際花費。" />
+  <link rel="stylesheet" href="../../../assets/style.css" />
+  
+  
+  
+</head>
+<body data-model-slug="claude-sonnet-5-5" data-compare-a="claude-sonnet-5-5" data-compare-b="grok-4-7">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../../zh-tw/">
+        <span class="brand-dot"></span>
+        <span>TokenCostLab</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../../../zh-tw/">API 費用計算機</a>
+        <a href="../../../zh-tw/#models">全部模型</a>
+        <a href="../../../zh-tw/#comparisons">熱門對決</a>
+        <a href="../../../zh-tw/#use-cases">情境試算</a>
+        <a href="../../../zh-tw/token-counter/">Token 計數器</a>
+      </nav>
+      <div class="header-controls">
+        <button id="currencyToggle" class="pill-btn" type="button">💱 USD ($)</button>
+        <button id="themeToggle" class="pill-btn" type="button">☀️ Light</button>
+        <a class="pill-btn" href="../../../compare/claude-sonnet-5-5-vs-grok-4-7/">English</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="ad-slot"></div>
+    
+      <section class="hero">
+        <div class="breadcrumb"><a href="../../../zh-tw/">首頁</a> / 模型比價 / Claude Sonnet 5.5 vs Grok 4.7</div>
+        <div class="eyebrow">2026 一對一 API 費率對決</div>
+        <h1>Claude Sonnet 5.5 vs Grok 4.7：API 費用完整比較</h1>
+        <p class="subtitle">
+          拖動下方滑桿模擬你的實際業務流量，立刻看出 Claude Sonnet 5.5 與 Grok 4.7 每月價差多少。
+        </p>
+      </section>
+
+      <section class="card">
+        <div style="text-align:center;margin-bottom:16px">
+          <span class="badge badge-winner" id="cmpWinnerText" style="font-size:0.95rem;padding:6px 14px">...</span>
+        </div>
+        <div class="grid-2">
+          <div class="kpi-box highlight">
+            <div class="kpi-label">Claude Sonnet 5.5 (Anthropic)</div>
+            <div class="kpi-value" id="cmpCostA">$0.00</div>
+            <div class="kpi-sub">預估年費：<strong id="cmpAnnualA">$0.00</strong> • In $2 / Out $10</div>
+          </div>
+          <div class="kpi-box highlight">
+            <div class="kpi-label">Grok 4.7 (xAI)</div>
+            <div class="kpi-value" id="cmpCostB">$0.00</div>
+            <div class="kpi-sub">預估年費：<strong id="cmpAnnualB">$0.00</strong> • In $2 / Out $6</div>
+          </div>
+        </div>
+      </section>
+
+      
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px">
+        <h2 style="margin:0">🧮 即時 API 費用試算器</h2>
+        <button id="exportCsvBtn" class="btn btn-outline" type="button">⬇️ 匯出全部比價 CSV</button>
+      </div>
+      <div class="calc-grid">
+        <div>
+          
+          <div class="control-group">
+            <div class="control-label">
+              <label for="inTokens">每次請求輸入 Tokens (Input)</label>
+              <span class="control-value" id="inTokensVal">2,500</span>
+            </div>
+            <input id="inTokens" type="range" min="100" max="50000" step="100" value="2500" />
+          </div>
+          <div class="control-group">
+            <div class="control-label">
+              <label for="outTokens">每次請求輸出 Tokens (Output)</label>
+              <span class="control-value" id="outTokensVal">600</span>
+            </div>
+            <input id="outTokens" type="range" min="50" max="15000" step="50" value="600" />
+          </div>
+          <div class="control-group">
+            <div class="control-label">
+              <label for="reqPerMonth">每月請求次數 (Requests / Month)</label>
+              <span class="control-value" id="reqPerMonthVal">10,000</span>
+            </div>
+            <input id="reqPerMonth" type="range" min="100" max="200000" step="100" value="10000" />
+          </div>
+          <div class="control-group">
+            <div class="control-label">
+              <label for="cachePct">Prompt Caching 快取命中率</label>
+              <span class="control-value" id="cachePctVal">40%</span>
+            </div>
+            <input id="cachePct" type="range" min="0" max="95" step="5" value="40" />
+          </div>
+          <label class="toggle-row">
+            <input id="batchToggle" type="checkbox"  />
+            <span>啟用 Batch API 批次模式（輸入與輸出享 50% 折扣）</span>
+          </label>
+        </div>
+
+        <div class="grid-2">
+          <div class="kpi-box highlight">
+            <div class="kpi-label">預估每月費用</div>
+            <div class="kpi-value" id="kpiMonthly">$0.00</div>
+            <div class="kpi-sub">依上方設定即時計算</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">預估年度總花費</div>
+            <div class="kpi-value" id="kpiAnnual">$0.00</div>
+            <div class="kpi-sub">12 個月累積預算</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">單次請求平均成本</div>
+            <div class="kpi-value" id="kpiPerReq">$0.00</div>
+            <div class="kpi-sub">方便估算產品單位經濟</div>
+          </div>
+          <div class="kpi-box savings">
+            <div class="kpi-label">快取＋批次每月省下</div>
+            <div class="kpi-value" id="kpiSavings">$0.00</div>
+            <div class="kpi-sub">對比無快取標準費率</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+      <section class="card">
+        <h2>📋 規格與費率逐項對照表</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>項目</th>
+                <th><a href="../../models/claude-sonnet-5-5/">Claude Sonnet 5.5</a></th>
+                <th><a href="../../models/grok-4-7/">Grok 4.7</a></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>廠商</td><td>Anthropic</td><td>xAI</td></tr>
+              <tr><td>輸入費率 / 1M Tokens</td><td class="num">$2.00</td><td class="num">$2.00</td></tr>
+              <tr><td>快取輸入 / 1M Tokens</td><td class="num">$0.1</td><td class="num">$0.5</td></tr>
+              <tr><td>輸出費率 / 1M Tokens</td><td class="num">$10.00</td><td class="num">$6.00</td></tr>
+              <tr><td>上下文視窗</td><td class="num">500K</td><td class="num">500K</td></tr>
+              <tr><td>最適合場景</td><td>生產環境寫程式 Agent、長文寫作與企業級 RAG 問答</td><td>即時市場與新聞分析、程式輔助與直白風格助理</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="ad-slot"></div>
+      
+    <section class="card">
+      <h2>⚡ 立即省下 50%–85% API 帳單的推薦工具</h2>
+      <div class="grid-3">
+        
+          <div class="aff-card">
+            <div>
+              <div class="aff-badge">單一 API 金鑰切換 300+ 模型</div>
+              <h3 style="margin-top:4px">OpenRouter</h3>
+              <p class="aff-desc">一鍵自動路由 OpenAI、Claude、Gemini 與 DeepSeek，輕鬆做多模型比價與備援。</p>
+            </div>
+            <a class="btn btn-outline" href="https://openrouter.ai/?ref=tokencostlab" target="_blank" rel="noopener sponsored">免費試用 OpenRouter →</a>
+          </div>
+        
+          <div class="aff-card">
+            <div>
+              <div class="aff-badge">極速 Llama 4 推論引擎</div>
+              <h3 style="margin-top:4px">GroqCloud</h3>
+              <p class="aff-desc">用 LPU 硬體跑 Llama 4 Maverick / Scout，推論成本最高可省 85%。</p>
+            </div>
+            <a class="btn btn-outline" href="https://console.groq.com/?ref=tokencostlab" target="_blank" rel="noopener sponsored">領取免費 API 金鑰 →</a>
+          </div>
+        
+          <div class="aff-card">
+            <div>
+              <div class="aff-badge">免費快取與用量監控</div>
+              <h3 style="margin-top:4px">Cloudflare AI Gateway</h3>
+              <p class="aff-desc">2 分鐘幫任何 LLM API 加上邊緣快取、限流與預算告警，直接砍掉重複 token 費。</p>
+            </div>
+            <a class="btn btn-outline" href="https://developers.cloudflare.com/ai-gateway/?ref=tokencostlab" target="_blank" rel="noopener sponsored">免費啟用 Gateway →</a>
+          </div>
+        
+      </div>
+    </section>
+
+      <section class="card">
+        <h2>🔗 更多熱門對決</h2>
+        <div class="chip-list">
+          <a class="chip" href="../../compare/claude-sonnet-5-5-vs-gpt-6-2-sol/">Claude Sonnet 5.5 vs GPT-6.2 Sol</a><a class="chip" href="../../compare/claude-sonnet-5-5-vs-gemini-3-1-pro/">Claude Sonnet 5.5 vs Gemini 3.1 Pro</a><a class="chip" href="../../compare/claude-sonnet-5-5-vs-deepseek-v4-pro/">Claude Sonnet 5.5 vs DeepSeek V4-Pro</a><a class="chip" href="../../compare/claude-sonnet-5-5-vs-claude-opus-5-5/">Claude Sonnet 5.5 vs Claude Opus 5.5</a><a class="chip" href="../../compare/claude-sonnet-5-5-vs-mistral-large-4/">Claude Sonnet 5.5 vs Mistral Large 4</a><a class="chip" href="../../compare/gpt-6-2-sol-vs-gemini-3-1-pro/">GPT-6.2 Sol vs Gemini 3.1 Pro</a><a class="chip" href="../../compare/gpt-6-2-sol-vs-deepseek-v4-pro/">GPT-6.2 Sol vs DeepSeek V4-Pro</a><a class="chip" href="../../compare/gpt-6-2-sol-vs-grok-4-7/">GPT-6.2 Sol vs Grok 4.7</a><a class="chip" href="../../compare/gpt-6-2-sol-vs-gpt-6-luna/">GPT-6.2 Sol vs GPT-6 Luna</a><a class="chip" href="../../compare/gpt-6-2-astra-vs-claude-opus-5-5/">GPT-6.2 Astra vs Claude Opus 5.5</a>
+        </div>
+      </section>
+
+      
+    <section class="upsell-banner">
+      <div>
+        <div class="eyebrow">AI 創作者變現工具包</div>
+        <h3 style="margin:0 0 4px">想讓每個月的 AI 訂閱與 API 帳單自己賺回來？</h3>
+        <p style="margin:0;color:var(--text-muted);font-size:0.9rem">
+          內含 20 組實戰 Prompt、30 個爆款鉤子、Notion 內容排程與變現試算表（一次買斷 $12 USD）。
+        </p>
+      </div>
+      <a class="btn btn-success" href="https://chengyu5.gumroad.com/l/xktnti" target="_blank" rel="noopener">查看工具包 ($12) →</a>
+    </section>
+    
+    <div class="ad-slot"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>TokenCostLab</strong> — 2026 AI LLM API 費用計算機與比價實驗室
+        <div style="margin-top:4px">費率更新日期：2026-12-08（單位：美元 / 百萬 tokens）</div>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <a href="../../../zh-tw/">首頁</a>
+        <a href="../../../zh-tw/token-counter/">免費 Token 計數器</a>
+        <a href="../../../sitemap.xml">Sitemap</a>
+        <a href="https://github.com/chengyuchen-sideproject/token-cost-lab" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.TCL_CONFIG = {"usdToTwd":32.2,"lang":"zh","rootPrefix":"../../../"};
+    window.TCL_MODELS = [{"slug":"gpt-6-luna","name":"GPT-6 Luna","provider":"OpenAI","tier":"budget","inputPer1M":0.1,"cachedInputPer1M":0.025,"outputPer1M":0.5,"contextWindow":"256K","batchDiscount":0.5},{"slug":"gpt-6-2-sol","name":"GPT-6.2 Sol","provider":"OpenAI","tier":"balanced","inputPer1M":2,"cachedInputPer1M":0.5,"outputPer1M":10,"contextWindow":"512K","batchDiscount":0.5},{"slug":"gpt-6-2-astra","name":"GPT-6.2 Astra","provider":"OpenAI","tier":"flagship","inputPer1M":8,"cachedInputPer1M":2,"outputPer1M":40,"contextWindow":"512K","batchDiscount":0.5},{"slug":"claude-haiku-5-5","name":"Claude Haiku 5.5","provider":"Anthropic","tier":"budget","inputPer1M":0.1,"cachedInputPer1M":0.01,"outputPer1M":0.5,"contextWindow":"200K","batchDiscount":0.5},{"slug":"claude-sonnet-5-5","name":"Claude Sonnet 5.5","provider":"Anthropic","tier":"balanced","inputPer1M":2,"cachedInputPer1M":0.1,"outputPer1M":10,"contextWindow":"500K","batchDiscount":0.5},{"slug":"claude-opus-5-5","name":"Claude Opus 5.5","provider":"Anthropic","tier":"flagship","inputPer1M":4,"cachedInputPer1M":0.2,"outputPer1M":20,"contextWindow":"500K","batchDiscount":0.5},{"slug":"claude-fable-5-2","name":"Claude Fable 5.2","provider":"Anthropic","tier":"flagship","inputPer1M":8,"cachedInputPer1M":0.25,"outputPer1M":40,"contextWindow":"1M","batchDiscount":0.5},{"slug":"gemini-3-5-flash-lite","name":"Gemini 3.5 Flash-Lite","provider":"Google","tier":"budget","inputPer1M":0.25,"cachedInputPer1M":0.06,"outputPer1M":1.5,"contextWindow":"1M","batchDiscount":0.5},{"slug":"gemini-3-8-flash","name":"Gemini 3.8 Flash","provider":"Google","tier":"balanced","inputPer1M":0.75,"cachedInputPer1M":0.19,"outputPer1M":3.75,"contextWindow":"1M","batchDiscount":0.5},{"slug":"gemini-3-1-pro","name":"Gemini 3.1 Pro","provider":"Google","tier":"balanced","inputPer1M":2,"cachedInputPer1M":0.5,"outputPer1M":12,"contextWindow":"2M","batchDiscount":0.5},{"slug":"gemini-4-argon","name":"Gemini 4 Argon","provider":"Google","tier":"flagship","inputPer1M":4,"cachedInputPer1M":1,"outputPer1M":20,"contextWindow":"2M","batchDiscount":0.5},{"slug":"deepseek-v4-1-flash","name":"DeepSeek V4.1-Flash","provider":"DeepSeek","tier":"budget","inputPer1M":0.15,"cachedInputPer1M":0.003,"outputPer1M":0.6,"contextWindow":"128K","batchDiscount":0.5},{"slug":"deepseek-v4-pro","name":"DeepSeek V4-Pro","provider":"DeepSeek","tier":"balanced","inputPer1M":0.66,"cachedInputPer1M":0.022,"outputPer1M":1.98,"contextWindow":"256K","batchDiscount":0.5},{"slug":"grok-4-7","name":"Grok 4.7","provider":"xAI","tier":"balanced","inputPer1M":2,"cachedInputPer1M":0.5,"outputPer1M":6,"contextWindow":"500K","batchDiscount":0.5},{"slug":"grok-4-3","name":"Grok 4.3","provider":"xAI","tier":"budget","inputPer1M":1.25,"cachedInputPer1M":0.2,"outputPer1M":2.5,"contextWindow":"1M","batchDiscount":0.5},{"slug":"llama-4-maverick","name":"Llama 4 Maverick","provider":"Meta (Hosted)","tier":"budget","inputPer1M":0.2,"cachedInputPer1M":0.1,"outputPer1M":0.8,"contextWindow":"1M","batchDiscount":0.5},{"slug":"llama-4-scout","name":"Llama 4 Scout","provider":"Meta (Hosted)","tier":"budget","inputPer1M":0.1,"cachedInputPer1M":0.05,"outputPer1M":0.3,"contextWindow":"10M","batchDiscount":0.5},{"slug":"mistral-large-4","name":"Mistral Large 4","provider":"Mistral AI","tier":"balanced","inputPer1M":0.7,"cachedInputPer1M":0.07,"outputPer1M":2.1,"contextWindow":"1M","batchDiscount":0.5},{"slug":"mistral-small-4","name":"Mistral Small 4","provider":"Mistral AI","tier":"budget","inputPer1M":0.15,"cachedInputPer1M":0.015,"outputPer1M":0.6,"contextWindow":"256K","batchDiscount":0.5}];
+  </script>
+  <script src="../../../assets/app.js"></script>
+</body>
+</html>

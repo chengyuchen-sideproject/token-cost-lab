@@ -1,0 +1,306 @@
+function esc(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+export function renderAdSlot(config, slotKey) {
+  const pub = config.monetization?.adsensePublisherId;
+  const slotId = config.monetization?.adsenseSlots?.[slotKey];
+  if (!pub || !slotId) return '<div class="ad-slot"></div>';
+  return `
+    <div class="ad-slot">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="${esc(pub)}"
+           data-ad-slot="${esc(slotId)}"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>`;
+}
+
+export function renderAffiliates(config, lang) {
+  const isZh = lang === 'zh';
+  const items = config.monetization?.affiliates || [];
+  return `
+    <section class="card">
+      <h2>${isZh ? '⚡ 立即省下 50%–85% API 帳單的推薦工具' : '⚡ Cut Your LLM API Bill by 50%–85%'}</h2>
+      <div class="grid-3">
+        ${items.map(a => `
+          <div class="aff-card">
+            <div>
+              <div class="aff-badge">${esc(isZh ? a.badgeZh : a.badgeEn)}</div>
+              <h3 style="margin-top:4px">${esc(a.name)}</h3>
+              <p class="aff-desc">${esc(isZh ? a.descZh : a.descEn)}</p>
+            </div>
+            <a class="btn btn-outline" href="${esc(a.url)}" target="_blank" rel="noopener sponsored">${esc(isZh ? a.ctaZh : a.ctaEn)}</a>
+          </div>
+        `).join('')}
+      </div>
+    </section>`;
+}
+
+export function renderUpsellBanner(config, lang) {
+  const isZh = lang === 'zh';
+  const url = config.monetization?.gumroadUpsellUrl || '#';
+  return `
+    <section class="upsell-banner">
+      <div>
+        <div class="eyebrow">${isZh ? 'AI 創作者變現工具包' : 'AI Solo Creator Toolkit'}</div>
+        <h3 style="margin:0 0 4px">${isZh ? '想讓每個月的 AI 訂閱與 API 帳單自己賺回來？' : 'Make Your AI API & Subscriptions Pay for Themselves'}</h3>
+        <p style="margin:0;color:var(--text-muted);font-size:0.9rem">
+          ${isZh ? '內含 20 組實戰 Prompt、30 個爆款鉤子、Notion 內容排程與變現試算表（一次買斷 $12 USD）。' : 'Includes 20 battle-tested AI prompts, 30 viral hooks, Notion CSVs & revenue tracker ($12 one-time).'}
+        </p>
+      </div>
+      <a class="btn btn-success" href="${esc(url)}" target="_blank" rel="noopener">${isZh ? '查看工具包 ($12) →' : 'Get the Toolkit ($12) →'}</a>
+    </section>`;
+}
+
+export function renderLayout({
+  config,
+  models,
+  lang,
+  title,
+  description,
+  relPath,
+  altPath,
+  rootPrefix,
+  bodyAttrs = '',
+  jsonLd = [],
+  content
+}) {
+  const isZh = lang === 'zh';
+  const htmlLang = isZh ? 'zh-Hant' : 'en';
+  const canonicalUrl = `${config.baseUrl}/${relPath}`.replace(/\/index\.html$/, '/').replace(/([^:]\/)\/+/g, '$1');
+  const enUrl = isZh
+    ? `${config.baseUrl}/${altPath}`.replace(/\/index\.html$/, '/').replace(/([^:]\/)\/+/g, '$1')
+    : canonicalUrl;
+  const zhUrl = isZh
+    ? canonicalUrl
+    : `${config.baseUrl}/${altPath}`.replace(/\/index\.html$/, '/').replace(/([^:]\/)\/+/g, '$1');
+
+  const homeHref = isZh ? `${rootPrefix}zh-tw/` : `${rootPrefix}`;
+  const tcHref = isZh ? `${rootPrefix}zh-tw/token-counter/` : `${rootPrefix}token-counter/`;
+  const langSwitchHref = `${rootPrefix}${altPath.replace(/index\.html$/, '')}`;
+
+  const pub = config.monetization?.adsensePublisherId;
+  const ga4 = config.monetization?.ga4MeasurementId;
+
+  const adsenseHead = pub
+    ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(pub)}" crossorigin="anonymous"></script>`
+    : '';
+  const ga4Head = ga4
+    ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(ga4)}"></script>
+       <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${esc(ga4)}');</script>`
+    : '';
+
+  const ldScripts = jsonLd
+    .map(obj => `<script type="application/ld+json">${JSON.stringify(obj)}</script>`)
+    .join('\n  ');
+
+  const compactModels = models.map(m => ({
+    slug: m.slug,
+    name: m.name,
+    provider: m.provider,
+    tier: m.tier,
+    inputPer1M: m.inputPer1M,
+    cachedInputPer1M: m.cachedInputPer1M,
+    outputPer1M: m.outputPer1M,
+    contextWindow: m.contextWindow,
+    batchDiscount: m.batchDiscount
+  }));
+
+  return `<!DOCTYPE html>
+<html lang="${htmlLang}" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(description)}" />
+  <link rel="canonical" href="${esc(canonicalUrl)}" />
+  <link rel="alternate" hreflang="en" href="${esc(enUrl)}" />
+  <link rel="alternate" hreflang="zh-Hant" href="${esc(zhUrl)}" />
+  <link rel="alternate" hreflang="x-default" href="${esc(enUrl)}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="${esc(title)}" />
+  <meta property="og:description" content="${esc(description)}" />
+  <meta property="og:url" content="${esc(canonicalUrl)}" />
+  <meta property="og:site_name" content="${esc(config.siteName)}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${esc(title)}" />
+  <meta name="twitter:description" content="${esc(description)}" />
+  <link rel="stylesheet" href="${rootPrefix}assets/style.css" />
+  ${adsenseHead}
+  ${ga4Head}
+  ${ldScripts}
+</head>
+<body ${bodyAttrs}>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="${homeHref}">
+        <span class="brand-dot"></span>
+        <span>${esc(config.siteName)}</span>
+      </a>
+      <nav class="nav-links">
+        <a href="${homeHref}">${isZh ? 'API 費用計算機' : 'Pricing Calculator'}</a>
+        <a href="${homeHref}#models">${isZh ? '全部模型' : 'All Models'}</a>
+        <a href="${homeHref}#comparisons">${isZh ? '熱門對決' : 'Comparisons'}</a>
+        <a href="${homeHref}#use-cases">${isZh ? '情境試算' : 'Use Cases'}</a>
+        <a href="${tcHref}">${isZh ? 'Token 計數器' : 'Token Counter'}</a>
+      </nav>
+      <div class="header-controls">
+        <button id="currencyToggle" class="pill-btn" type="button">💱 USD ($)</button>
+        <button id="themeToggle" class="pill-btn" type="button">☀️ Light</button>
+        <a class="pill-btn" href="${langSwitchHref}">${isZh ? 'English' : '繁體中文'}</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    ${renderAdSlot(config, 'topBanner')}
+    ${content}
+    ${renderAdSlot(config, 'bottomBanner')}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>${esc(config.siteName)}</strong> — ${isZh ? '2026 AI LLM API 費用計算機與比價實驗室' : '2026 AI LLM API Pricing Calculator & Cost Optimizer'}
+        <div style="margin-top:4px">${isZh ? `費率更新日期：${config.lastUpdated}（單位：美元 / 百萬 tokens）` : `Pricing updated: ${config.lastUpdated} (USD per 1M tokens)`}</div>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <a href="${homeHref}">${isZh ? '首頁' : 'Home'}</a>
+        <a href="${tcHref}">${isZh ? '免費 Token 計數器' : 'Token Counter'}</a>
+        <a href="${rootPrefix}sitemap.xml">Sitemap</a>
+        <a href="${esc(config.repoUrl)}" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.TCL_CONFIG = ${JSON.stringify({ usdToTwd: config.usdToTwd, lang, rootPrefix })};
+    window.TCL_MODELS = ${JSON.stringify(compactModels)};
+  </script>
+  <script src="${rootPrefix}assets/app.js"></script>
+</body>
+</html>`;
+}
+
+export function renderCalculatorWidget({ lang, models, defaults = {}, selectedSlug = null, showModelSelect = true }) {
+  const isZh = lang === 'zh';
+  const inVal = defaults.inputTokens ?? 2500;
+  const outVal = defaults.outputTokens ?? 600;
+  const reqVal = defaults.requestsPerMonth ?? 10000;
+  const cacheVal = defaults.cacheHitPct ?? 40;
+  const batchChecked = defaults.batch ? 'checked' : '';
+
+  return `
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px">
+        <h2 style="margin:0">${isZh ? '🧮 即時 API 費用試算器' : '🧮 Live LLM API Cost Calculator'}</h2>
+        <button id="exportCsvBtn" class="btn btn-outline" type="button">${isZh ? '⬇️ 匯出全部比價 CSV' : '⬇️ Export Comparison CSV'}</button>
+      </div>
+      <div class="calc-grid">
+        <div>
+          ${showModelSelect ? `
+            <div class="control-group">
+              <label class="control-label" for="primaryModelSelect">${isZh ? '主要試算模型' : 'Primary Model'}</label>
+              <select id="primaryModelSelect">
+                ${models.map(m => `<option value="${esc(m.slug)}" ${m.slug === selectedSlug ? 'selected' : ''}>${esc(m.name)} (${esc(m.provider)}) — $${m.inputPer1M}/$${m.outputPer1M}</option>`).join('')}
+              </select>
+            </div>
+          ` : ''}
+          <div class="control-group">
+            <div class="control-label">
+              <label for="inTokens">${isZh ? '每次請求輸入 Tokens (Input)' : 'Input Tokens / Request'}</label>
+              <span class="control-value" id="inTokensVal">${inVal.toLocaleString()}</span>
+            </div>
+            <input id="inTokens" type="range" min="100" max="50000" step="100" value="${inVal}" />
+          </div>
+          <div class="control-group">
+            <div class="control-label">
+              <label for="outTokens">${isZh ? '每次請求輸出 Tokens (Output)' : 'Output Tokens / Request'}</label>
+              <span class="control-value" id="outTokensVal">${outVal.toLocaleString()}</span>
+            </div>
+            <input id="outTokens" type="range" min="50" max="15000" step="50" value="${outVal}" />
+          </div>
+          <div class="control-group">
+            <div class="control-label">
+              <label for="reqPerMonth">${isZh ? '每月請求次數 (Requests / Month)' : 'Monthly Requests'}</label>
+              <span class="control-value" id="reqPerMonthVal">${reqVal.toLocaleString()}</span>
+            </div>
+            <input id="reqPerMonth" type="range" min="100" max="200000" step="100" value="${reqVal}" />
+          </div>
+          <div class="control-group">
+            <div class="control-label">
+              <label for="cachePct">${isZh ? 'Prompt Caching 快取命中率' : 'Prompt Cache Hit Rate'}</label>
+              <span class="control-value" id="cachePctVal">${cacheVal}%</span>
+            </div>
+            <input id="cachePct" type="range" min="0" max="95" step="5" value="${cacheVal}" />
+          </div>
+          <label class="toggle-row">
+            <input id="batchToggle" type="checkbox" ${batchChecked} />
+            <span>${isZh ? '啟用 Batch API 批次模式（輸入與輸出享 50% 折扣）' : 'Enable Batch API Mode (50% discount on async jobs)'}</span>
+          </label>
+        </div>
+
+        <div class="grid-2">
+          <div class="kpi-box highlight">
+            <div class="kpi-label">${isZh ? '預估每月費用' : 'Estimated Monthly Cost'}</div>
+            <div class="kpi-value" id="kpiMonthly">$0.00</div>
+            <div class="kpi-sub">${isZh ? '依上方設定即時計算' : 'Live estimate with caching'}</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">${isZh ? '預估年度總花費' : 'Estimated Annual Cost'}</div>
+            <div class="kpi-value" id="kpiAnnual">$0.00</div>
+            <div class="kpi-sub">${isZh ? '12 個月累積預算' : '12-month projected spend'}</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">${isZh ? '單次請求平均成本' : 'Cost per Request'}</div>
+            <div class="kpi-value" id="kpiPerReq">$0.00</div>
+            <div class="kpi-sub">${isZh ? '方便估算產品單位經濟' : 'Unit economics per API call'}</div>
+          </div>
+          <div class="kpi-box savings">
+            <div class="kpi-label">${isZh ? '快取＋批次每月省下' : 'Monthly Optimization Savings'}</div>
+            <div class="kpi-value" id="kpiSavings">$0.00</div>
+            <div class="kpi-sub">${isZh ? '對比無快取標準費率' : 'Saved vs. uncached standard rate'}</div>
+          </div>
+        </div>
+      </div>
+    </section>`;
+}
+
+export function renderComparisonTable({ lang, models }) {
+  const isZh = lang === 'zh';
+  const providers = [...new Set(models.map(m => m.provider))];
+  return `
+    <section class="card" id="models">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px">
+        <h2 style="margin:0">${isZh ? '📊 19 款主流 AI 模型即時比價總表' : '📊 Live Cost Comparison Across All 19 AI Models'}</h2>
+        <select id="providerFilter" style="width:auto;min-width:170px">
+          <option value="ALL">${isZh ? '所有廠商 (全部)' : 'All Providers'}</option>
+          ${providers.map(p => `<option value="${esc(p)}">${esc(p)}</option>`).join('')}
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-sort="name">${isZh ? '模型 ↕' : 'Model ↕'}</th>
+              <th>${isZh ? '廠商' : 'Provider'}</th>
+              <th>${isZh ? '等級' : 'Tier'}</th>
+              <th data-sort="input">${isZh ? '輸入 / 1M ↕' : 'Input / 1M ↕'}</th>
+              <th data-sort="output">${isZh ? '輸出 / 1M ↕' : 'Output / 1M ↕'}</th>
+              <th>${isZh ? '上下文' : 'Context'}</th>
+              <th data-sort="monthly">${isZh ? '預估月費 ↕' : 'Est. Monthly ↕'}</th>
+              <th>${isZh ? '預估年費' : 'Est. Annual'}</th>
+            </tr>
+          </thead>
+          <tbody id="modelTableBody"></tbody>
+        </table>
+      </div>
+    </section>`;
+}

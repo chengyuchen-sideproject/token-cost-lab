@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LLM API Pricing Calculator (2026) — Compare OpenAI, Claude, Gemini &amp; DeepSeek | TokenCostLab</title>
+  <meta name="description" content="Free 2026 LLM API pricing calculator. Instantly compare monthly token costs, prompt caching savings, and Batch API rates across 19 models from OpenAI, Anthropic, Google, DeepSeek, xAI, Meta &amp; Mistral." />
+  <link rel="canonical" href="https://chengyuchen-sideproject.github.io/token-cost-lab/" />
+  <link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/" />
+  <link rel="alternate" hreflang="x-default" href="https://chengyuchen-sideproject.github.io/token-cost-lab/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="LLM API Pricing Calculator (2026) — Compare OpenAI, Claude, Gemini &amp; DeepSeek | TokenCostLab" />
+  <meta property="og:description" content="Free 2026 LLM API pricing calculator. Instantly compare monthly token costs, prompt caching savings, and Batch API rates across 19 models from OpenAI, Anthropic, Google, DeepSeek, xAI, Meta &amp; Mistral." />
+  <meta property="og:url" content="https://chengyuchen-sideproject.github.io/token-cost-lab/" />
+  <meta property="og:site_name" content="TokenCostLab" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LLM API Pricing Calculator (2026) — Compare OpenAI, Claude, Gemini &amp; DeepSeek | TokenCostLab" />
+  <meta name="twitter:description" content="Free 2026 LLM API pricing calculator. Instantly compare monthly token costs, prompt caching savings, and Batch API rates across 19 models from OpenAI, Anthropic, Google, DeepSeek, xAI, Meta &amp; Mistral." />
+  <link rel="stylesheet" href="./assets/style.css" />
+  
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"TokenCostLab","url":"https://chengyuchen-sideproject.github.io/token-cost-lab/","applicationCategory":"DeveloperApplication","operatingSystem":"All","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body >
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <span class="brand-dot"></span>
+        <span>TokenCostLab</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./">Pricing Calculator</a>
+        <a href="./#models">All Models</a>
+        <a href="./#comparisons">Comparisons</a>
+        <a href="./#use-cases">Use Cases</a>
+        <a href="./token-counter/">Token Counter</a>
+      </nav>
+      <div class="header-controls">
+        <button id="currencyToggle" class="pill-btn" type="button">💱 USD ($)</button>
+        <button id="themeToggle" class="pill-btn" type="button">☀️ Light</button>
+        <a class="pill-btn" href="./zh-tw/">繁體中文</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="ad-slot"></div>
+    
+    <section class="hero">
+      <div class="eyebrow">Updated 2026 Pricing Database • Free FinOps Tool</div>
+      <h1>AI LLM API Pricing Calculator & Cost Optimizer</h1>
+      <p class="subtitle">
+        Simulate monthly API spend across 19 leading models with prompt caching, Batch API 50% discounts, and instant USD/TWD conversion.
+      </p>
+    </section>
+
+    
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px">
+        <h2 style="margin:0">🧮 Live LLM API Cost Calculator</h2>
+        <button id="exportCsvBtn" class="btn btn-outline" type="button">⬇️ Export Comparison CSV</button>
+      </div>
+      <div class="calc-grid">
+        <div>
+          
+            <div class="control-group">
+              <label class="control-label" for="primaryModelSelect">Primary Model</label>
+              <select id="primaryModelSelect">
+                <option value="gpt-6-luna" >GPT-6 Luna (OpenAI) — $0.1/$0.5</option><option value="gpt-6-2-sol" >GPT-6.2 Sol (OpenAI) — $2/$10</option><option value="gpt-6-2-astra" >GPT-6.2 Astra (OpenAI) — $8/$40</option><option value="claude-haiku-5-5" >Claude Haiku 5.5 (Anthropic) — $0.1/$0.5</option><option value="claude-sonnet-5-5" selected>Claude Sonnet 5.5 (Anthropic) — $2/$10</option><option value="claude-opus-5-5" >Claude Opus 5.5 (Anthropic) — $4/$20</option><option value="claude-fable-5-2" >Claude Fable 5.2 (Anthropic) — $8/$40</option><option value="gemini-3-5-flash-lite" >Gemini 3.5 Flash-Lite (Google) — $0.25/$1.5</option><option value="gemini-3-8-flash" >Gemini 3.8 Flash (Google) — $0.75/$3.75</option><option value="gemini-3-1-pro" >Gemini 3.1 Pro (Google) — $2/$12</option><option value="gemini-4-argon" >Gemini 4 Argon (Google) — $4/$20</option><option value="deepseek-v4-1-flash" >DeepSeek V4.1-Flash (DeepSeek) — $0.15/$0.6</option><option value="deepseek-v4-pro" >DeepSeek V4-Pro (DeepSeek) — $0.66/$1.98</option><option value="grok-4-7" >Grok 4.7 (xAI) — $2/$6</option><option value="grok-4-3" >Grok 4.3 (xAI) — $1.25/$2.5</option><option value="llama-4-maverick" >Llama 4 Maverick (Meta (Hosted)) — $0.2/$0.8</option><option value="llama-4-scout" >Llama 4 Scout (Meta (Hosted)) — $0.1/$0.3</option><option value="mistral-large-4" >Mistral Large 4 (Mistral AI) — $0.7/$2.1</option><option value="mistral-small-4" >Mistral Small 4 (Mistral AI) — $0.15/$0.6</option>
+              </select>
+            </div>
+          
+          <div class="control-group">
+            <div class="control-label">
+              <label for="inTokens">Input Tokens / Request</label>
+              <span class="control-value" id="inTokensVal">2,500</span>
+            </div>
+            <input id="inTokens" type="range" min="100" max="50000" step="100" value="2500" />
+          </div>
+          <div class="control-group">
+            <div class="control-label">
+              <label for="outTokens">Output Tokens / Request</label>
+              <span class="control-value" id="outTokensVal">600</span>
+            </div>
+            <input id="outTokens" type="range" min="50" max="15000" step="50" value="600" />
+          </div>
+          <div class="control-group">
+            <div class="control-label">
+              <label for="reqPerMonth">Monthly Requests</label>
+              <span class="control-value" id="reqPerMonthVal">10,000</span>
+            </div>
+            <input id="reqPerMonth" type="range" min="100" max="200000" step="100" value="10000" />
+          </div>
+          <div class="control-group">
+            <div class="control-label">
+              <label for="cachePct">Prompt Cache Hit Rate</label>
+              <span class="control-value" id="cachePctVal">40%</span>
+            </div>
+            <input id="cachePct" type="range" min="0" max="95" step="5" value="40" />
+          </div>
+          <label class="toggle-row">
+            <input id="batchToggle" type="checkbox"  />
+            <span>Enable Batch API Mode (50% discount on async jobs)</span>
+          </label>
+        </div>
+
+        <div class="grid-2">
+          <div class="kpi-box highlight">
+            <div class="kpi-label">Estimated Monthly Cost</div>
+            <div class="kpi-value" id="kpiMonthly">$0.00</div>
+            <div class="kpi-sub">Live estimate with caching</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">Estimated Annual Cost</div>
+            <div class="kpi-value" id="kpiAnnual">$0.00</div>
+            <div class="kpi-sub">12-month projected spend</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">Cost per Request</div>
+            <div class="kpi-value" id="kpiPerReq">$0.00</div>
+            <div class="kpi-sub">Unit economics per API call</div>
+          </div>
+          <div class="kpi-box savings">
+            <div class="kpi-label">Monthly Optimization Savings</div>
+            <div class="kpi-value" id="kpiSavings">$0.00</div>
+            <div class="kpi-sub">Saved vs. uncached standard rate</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="card" id="models">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px">
+        <h2 style="margin:0">📊 Live Cost Comparison Across All 19 AI Models</h2>
+        <select id="providerFilter" style="width:auto;min-width:170px">
+          <option value="ALL">All Providers</option>
+          <option value="OpenAI">OpenAI</option><option value="Anthropic">Anthropic</option><option value="Google">Google</option><option value="DeepSeek">DeepSeek</option><option value="xAI">xAI</option><option value="Meta (Hosted)">Meta (Hosted)</option><option value="Mistral AI">Mistral AI</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-sort="name">Model ↕</th>
+              <th>Provider</th>
+              <th>Tier</th>
+              <th data-sort="input">Input / 1M ↕</th>
+              <th data-sort="output">Output / 1M ↕</th>
+              <th>Context</th>
+              <th data-sort="monthly">Est. Monthly ↕</th>
+              <th>Est. Annual</th>
+            </tr>
+          </thead>
+          <tbody id="modelTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+    <div class="ad-slot"></div>
+    
+    <section class="card">
+      <h2>⚡ Cut Your LLM API Bill by 50%–85%</h2>
+      <div class="grid-3">
+        
+          <div class="aff-card">
+            <div>
+              <div class="aff-badge">1 API Key → 300+ Models</div>
+              <h3 style="margin-top:4px">OpenRouter</h3>
+              <p class="aff-desc">Route fallback traffic across OpenAI, Claude, Gemini &amp; DeepSeek automatically with zero markup.</p>
+            </div>
+            <a class="btn btn-outline" href="https://openrouter.ai/?ref=tokencostlab" target="_blank" rel="noopener sponsored">Try OpenRouter Free →</a>
+          </div>
+        
+          <div class="aff-card">
+            <div>
+              <div class="aff-badge">Ultra-Fast Llama 4 Inference</div>
+              <h3 style="margin-top:4px">GroqCloud</h3>
+              <p class="aff-desc">Cut latency and token costs by up to 85% running Llama 4 Maverick &amp; Scout on LPU hardware.</p>
+            </div>
+            <a class="btn btn-outline" href="https://console.groq.com/?ref=tokencostlab" target="_blank" rel="noopener sponsored">Get Free API Key →</a>
+          </div>
+        
+          <div class="aff-card">
+            <div>
+              <div class="aff-badge">Free Prompt Caching &amp; Analytics</div>
+              <h3 style="margin-top:4px">Cloudflare AI Gateway</h3>
+              <p class="aff-desc">Add edge response caching, rate limiting, and spend alerts in front of any LLM API in 2 minutes.</p>
+            </div>
+            <a class="btn btn-outline" href="https://developers.cloudflare.com/ai-gateway/?ref=tokencostlab" target="_blank" rel="noopener sponsored">Enable Free Gateway →</a>
+          </div>
+        
+      </div>
+    </section>
+
+    <section class="card" id="comparisons">
+      <h2>⚔️ Popular Head-to-Head Model Cost Comparisons</h2>
+      <div class="chip-list">
+        <a class="chip" href="./compare/claude-sonnet-5-5-vs-gpt-6-2-sol/">Claude Sonnet 5.5 vs GPT-6.2 Sol</a><a class="chip" href="./compare/claude-sonnet-5-5-vs-gemini-3-1-pro/">Claude Sonnet 5.5 vs Gemini 3.1 Pro</a><a class="chip" href="./compare/claude-sonnet-5-5-vs-deepseek-v4-pro/">Claude Sonnet 5.5 vs DeepSeek V4-Pro</a><a class="chip" href="./compare/claude-sonnet-5-5-vs-grok-4-7/">Claude Sonnet 5.5 vs Grok 4.7</a><a class="chip" href="./compare/claude-sonnet-5-5-vs-claude-opus-5-5/">Claude Sonnet 5.5 vs Claude Opus 5.5</a><a class="chip" href="./compare/claude-sonnet-5-5-vs-mistral-large-4/">Claude Sonnet 5.5 vs Mistral Large 4</a><a class="chip" href="./compare/gpt-6-2-sol-vs-gemini-3-1-pro/">GPT-6.2 Sol vs Gemini 3.1 Pro</a><a class="chip" href="./compare/gpt-6-2-sol-vs-deepseek-v4-pro/">GPT-6.2 Sol vs DeepSeek V4-Pro</a><a class="chip" href="./compare/gpt-6-2-sol-vs-grok-4-7/">GPT-6.2 Sol vs Grok 4.7</a><a class="chip" href="./compare/gpt-6-2-sol-vs-gpt-6-luna/">GPT-6.2 Sol vs GPT-6 Luna</a><a class="chip" href="./compare/gpt-6-2-astra-vs-claude-opus-5-5/">GPT-6.2 Astra vs Claude Opus 5.5</a><a class="chip" href="./compare/gpt-6-2-astra-vs-gemini-4-argon/">GPT-6.2 Astra vs Gemini 4 Argon</a><a class="chip" href="./compare/gpt-6-2-astra-vs-claude-fable-5-2/">GPT-6.2 Astra vs Claude Fable 5.2</a><a class="chip" href="./compare/gpt-6-2-astra-vs-deepseek-v4-pro/">GPT-6.2 Astra vs DeepSeek V4-Pro</a><a class="chip" href="./compare/claude-opus-5-5-vs-gemini-4-argon/">Claude Opus 5.5 vs Gemini 4 Argon</a><a class="chip" href="./compare/claude-opus-5-5-vs-grok-4-7/">Claude Opus 5.5 vs Grok 4.7</a><a class="chip" href="./compare/claude-haiku-5-5-vs-gpt-6-luna/">Claude Haiku 5.5 vs GPT-6 Luna</a><a class="chip" href="./compare/claude-haiku-5-5-vs-gemini-3-5-flash-lite/">Claude Haiku 5.5 vs Gemini 3.5 Flash-Lite</a><a class="chip" href="./compare/claude-haiku-5-5-vs-deepseek-v4-1-flash/">Claude Haiku 5.5 vs DeepSeek V4.1-Flash</a><a class="chip" href="./compare/claude-haiku-5-5-vs-llama-4-scout/">Claude Haiku 5.5 vs Llama 4 Scout</a><a class="chip" href="./compare/gpt-6-luna-vs-gemini-3-5-flash-lite/">GPT-6 Luna vs Gemini 3.5 Flash-Lite</a><a class="chip" href="./compare/gpt-6-luna-vs-deepseek-v4-1-flash/">GPT-6 Luna vs DeepSeek V4.1-Flash</a><a class="chip" href="./compare/gpt-6-luna-vs-llama-4-maverick/">GPT-6 Luna vs Llama 4 Maverick</a><a class="chip" href="./compare/gpt-6-luna-vs-mistral-small-4/">GPT-6 Luna vs Mistral Small 4</a><a class="chip" href="./compare/gemini-3-8-flash-vs-deepseek-v4-pro/">Gemini 3.8 Flash vs DeepSeek V4-Pro</a><a class="chip" href="./compare/gemini-3-8-flash-vs-mistral-large-4/">Gemini 3.8 Flash vs Mistral Large 4</a><a class="chip" href="./compare/gemini-3-8-flash-vs-llama-4-maverick/">Gemini 3.8 Flash vs Llama 4 Maverick</a><a class="chip" href="./compare/gemini-3-1-pro-vs-grok-4-7/">Gemini 3.1 Pro vs Grok 4.7</a><a class="chip" href="./compare/deepseek-v4-pro-vs-llama-4-maverick/">DeepSeek V4-Pro vs Llama 4 Maverick</a><a class="chip" href="./compare/deepseek-v4-pro-vs-mistral-large-4/">DeepSeek V4-Pro vs Mistral Large 4</a><a class="chip" href="./compare/grok-4-7-vs-grok-4-3/">Grok 4.7 vs Grok 4.3</a><a class="chip" href="./compare/llama-4-maverick-vs-llama-4-scout/">Llama 4 Maverick vs Llama 4 Scout</a>
+      </div>
+    </section>
+
+    <section class="card" id="use-cases">
+      <h2>🚀 Estimate Costs by Real-World AI Use Case</h2>
+      <div class="grid-2">
+        
+          <a class="aff-card" href="./use-cases/ai-customer-support-bot/" style="color:inherit;text-decoration:none">
+            <div>
+              <div class="aff-badge">30,000 req/mo • 70% cache</div>
+              <h3 style="margin-top:4px;color:var(--accent)">AI Customer Support Bot Cost Calculator</h3>
+              <p class="aff-desc">Estimate monthly LLM API costs for a 24/7 customer support chatbot with system prompt caching and knowledge-base context.</p>
+            </div>
+          </a>
+        
+          <a class="aff-card" href="./use-cases/rag-document-qa/" style="color:inherit;text-decoration:none">
+            <div>
+              <div class="aff-badge">15,000 req/mo • 40% cache</div>
+              <h3 style="margin-top:4px;color:var(--accent)">Enterprise RAG Document Q&A Cost Calculator</h3>
+              <p class="aff-desc">Calculate monthly token spend when retrieving 5–10 document chunks per query across internal knowledge bases and PDFs.</p>
+            </div>
+          </a>
+        
+          <a class="aff-card" href="./use-cases/ai-coding-agent/" style="color:inherit;text-decoration:none">
+            <div>
+              <div class="aff-badge">5,000 req/mo • 80% cache</div>
+              <h3 style="margin-top:4px;color:var(--accent)">AI Coding Agent & IDE Assistant Cost Calculator</h3>
+              <p class="aff-desc">Model multi-turn agentic coding costs where large repo contexts are cached across iterative edits and tool calls.</p>
+            </div>
+          </a>
+        
+          <a class="aff-card" href="./use-cases/batch-translation-pipeline/" style="color:inherit;text-decoration:none">
+            <div>
+              <div class="aff-badge">50,000 req/mo • 20% cache</div>
+              <h3 style="margin-top:4px;color:var(--accent)">Bulk AI Translation & Localization Cost Calculator</h3>
+              <p class="aff-desc">Compute exact batch API pricing for translating e-commerce catalogs, documentation, or subtitles at 50% off.</p>
+            </div>
+          </a>
+        
+          <a class="aff-card" href="./use-cases/meeting-podcast-summarizer/" style="color:inherit;text-decoration:none">
+            <div>
+              <div class="aff-badge">4,000 req/mo • 10% cache</div>
+              <h3 style="margin-top:4px;color:var(--accent)">Meeting & Podcast Transcript Summarizer Cost Calculator</h3>
+              <p class="aff-desc">Estimate per-meeting and monthly API bills for summarizing 45–60 minute transcripts into action items and notes.</p>
+            </div>
+          </a>
+        
+          <a class="aff-card" href="./use-cases/seo-content-generator/" style="color:inherit;text-decoration:none">
+            <div>
+              <div class="aff-badge">2,000 req/mo • 30% cache</div>
+              <h3 style="margin-top:4px;color:var(--accent)">AI SEO Article & Marketing Copy Cost Calculator</h3>
+              <p class="aff-desc">Calculate the cost per 2,000-word blog post or product description across budget and flagship LLMs.</p>
+            </div>
+          </a>
+        
+          <a class="aff-card" href="./use-cases/saas-ai-copilot/" style="color:inherit;text-decoration:none">
+            <div>
+              <div class="aff-badge">100,000 req/mo • 65% cache</div>
+              <h3 style="margin-top:4px;color:var(--accent)">SaaS In-App AI Copilot Margin & COGS Calculator</h3>
+              <p class="aff-desc">Check whether your $19/month SaaS plan stays profitable when active users trigger daily AI copilot requests.</p>
+            </div>
+          </a>
+        
+          <a class="aff-card" href="./use-cases/deep-research-reasoning-agent/" style="color:inherit;text-decoration:none">
+            <div>
+              <div class="aff-badge">1,000 req/mo • 50% cache</div>
+              <h3 style="margin-top:4px;color:var(--accent)">Deep Research & Reasoning Agent Cost Calculator</h3>
+              <p class="aff-desc">Model high-output reasoning workloads where chain-of-thought thinking tokens multiply output token spend.</p>
+            </div>
+          </a>
+        
+      </div>
+    </section>
+
+    
+    <section class="upsell-banner">
+      <div>
+        <div class="eyebrow">AI Solo Creator Toolkit</div>
+        <h3 style="margin:0 0 4px">Make Your AI API & Subscriptions Pay for Themselves</h3>
+        <p style="margin:0;color:var(--text-muted);font-size:0.9rem">
+          Includes 20 battle-tested AI prompts, 30 viral hooks, Notion CSVs & revenue tracker ($12 one-time).
+        </p>
+      </div>
+      <a class="btn btn-success" href="https://chengyu5.gumroad.com/l/xktnti" target="_blank" rel="noopener">Get the Toolkit ($12) →</a>
+    </section>
+
+    <section class="card">
+      <h2>❓ Frequently Asked Questions</h2>
+      <details>
+        <summary>How many words or characters is 1 million tokens?</summary>
+        <p>In English, 1 million tokens is roughly 750,000 words (~4 characters per token). For Traditional Chinese and Japanese, each character averages ~1.3–1.6 tokens. Use our free Token Counter tool to measure your exact prompt.</p>
+      </details>
+      <details>
+        <summary>How much can Prompt Caching and Batch API save?</summary>
+        <p>Prompt caching cuts repeated system prompt and RAG context input costs by 75%–96% (especially on Claude and DeepSeek). Combining caching with async Batch APIs (50% off) routinely slashes monthly bills by 60%–85%.</p>
+      </details>
+      <details>
+        <summary>Which LLM API gives the best ROI for indie hackers and SaaS startups?</summary>
+        <p>Use tiered routing: send 80% of routine extraction, classification, and support queries to budget models like GPT-6 Luna, Claude Haiku 5.5, or Llama 4 Maverick, and reserve mid-tier/flagship models only for complex reasoning.</p>
+      </details>
+    </section>
+  
+    <div class="ad-slot"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>TokenCostLab</strong> — 2026 AI LLM API Pricing Calculator & Cost Optimizer
+        <div style="margin-top:4px">Pricing updated: 2026-12-08 (USD per 1M tokens)</div>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <a href="./">Home</a>
+        <a href="./token-counter/">Token Counter</a>
+        <a href="./sitemap.xml">Sitemap</a>
+        <a href="https://github.com/chengyuchen-sideproject/token-cost-lab" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.TCL_CONFIG = {"usdToTwd":32.2,"lang":"en","rootPrefix":"./"};
+    window.TCL_MODELS = [{"slug":"gpt-6-luna","name":"GPT-6 Luna","provider":"OpenAI","tier":"budget","inputPer1M":0.1,"cachedInputPer1M":0.025,"outputPer1M":0.5,"contextWindow":"256K","batchDiscount":0.5},{"slug":"gpt-6-2-sol","name":"GPT-6.2 Sol","provider":"OpenAI","tier":"balanced","inputPer1M":2,"cachedInputPer1M":0.5,"outputPer1M":10,"contextWindow":"512K","batchDiscount":0.5},{"slug":"gpt-6-2-astra","name":"GPT-6.2 Astra","provider":"OpenAI","tier":"flagship","inputPer1M":8,"cachedInputPer1M":2,"outputPer1M":40,"contextWindow":"512K","batchDiscount":0.5},{"slug":"claude-haiku-5-5","name":"Claude Haiku 5.5","provider":"Anthropic","tier":"budget","inputPer1M":0.1,"cachedInputPer1M":0.01,"outputPer1M":0.5,"contextWindow":"200K","batchDiscount":0.5},{"slug":"claude-sonnet-5-5","name":"Claude Sonnet 5.5","provider":"Anthropic","tier":"balanced","inputPer1M":2,"cachedInputPer1M":0.1,"outputPer1M":10,"contextWindow":"500K","batchDiscount":0.5},{"slug":"claude-opus-5-5","name":"Claude Opus 5.5","provider":"Anthropic","tier":"flagship","inputPer1M":4,"cachedInputPer1M":0.2,"outputPer1M":20,"contextWindow":"500K","batchDiscount":0.5},{"slug":"claude-fable-5-2","name":"Claude Fable 5.2","provider":"Anthropic","tier":"flagship","inputPer1M":8,"cachedInputPer1M":0.25,"outputPer1M":40,"contextWindow":"1M","batchDiscount":0.5},{"slug":"gemini-3-5-flash-lite","name":"Gemini 3.5 Flash-Lite","provider":"Google","tier":"budget","inputPer1M":0.25,"cachedInputPer1M":0.06,"outputPer1M":1.5,"contextWindow":"1M","batchDiscount":0.5},{"slug":"gemini-3-8-flash","name":"Gemini 3.8 Flash","provider":"Google","tier":"balanced","inputPer1M":0.75,"cachedInputPer1M":0.19,"outputPer1M":3.75,"contextWindow":"1M","batchDiscount":0.5},{"slug":"gemini-3-1-pro","name":"Gemini 3.1 Pro","provider":"Google","tier":"balanced","inputPer1M":2,"cachedInputPer1M":0.5,"outputPer1M":12,"contextWindow":"2M","batchDiscount":0.5},{"slug":"gemini-4-argon","name":"Gemini 4 Argon","provider":"Google","tier":"flagship","inputPer1M":4,"cachedInputPer1M":1,"outputPer1M":20,"contextWindow":"2M","batchDiscount":0.5},{"slug":"deepseek-v4-1-flash","name":"DeepSeek V4.1-Flash","provider":"DeepSeek","tier":"budget","inputPer1M":0.15,"cachedInputPer1M":0.003,"outputPer1M":0.6,"contextWindow":"128K","batchDiscount":0.5},{"slug":"deepseek-v4-pro","name":"DeepSeek V4-Pro","provider":"DeepSeek","tier":"balanced","inputPer1M":0.66,"cachedInputPer1M":0.022,"outputPer1M":1.98,"contextWindow":"256K","batchDiscount":0.5},{"slug":"grok-4-7","name":"Grok 4.7","provider":"xAI","tier":"balanced","inputPer1M":2,"cachedInputPer1M":0.5,"outputPer1M":6,"contextWindow":"500K","batchDiscount":0.5},{"slug":"grok-4-3","name":"Grok 4.3","provider":"xAI","tier":"budget","inputPer1M":1.25,"cachedInputPer1M":0.2,"outputPer1M":2.5,"contextWindow":"1M","batchDiscount":0.5},{"slug":"llama-4-maverick","name":"Llama 4 Maverick","provider":"Meta (Hosted)","tier":"budget","inputPer1M":0.2,"cachedInputPer1M":0.1,"outputPer1M":0.8,"contextWindow":"1M","batchDiscount":0.5},{"slug":"llama-4-scout","name":"Llama 4 Scout","provider":"Meta (Hosted)","tier":"budget","inputPer1M":0.1,"cachedInputPer1M":0.05,"outputPer1M":0.3,"contextWindow":"10M","batchDiscount":0.5},{"slug":"mistral-large-4","name":"Mistral Large 4","provider":"Mistral AI","tier":"balanced","inputPer1M":0.7,"cachedInputPer1M":0.07,"outputPer1M":2.1,"contextWindow":"1M","batchDiscount":0.5},{"slug":"mistral-small-4","name":"Mistral Small 4","provider":"Mistral AI","tier":"budget","inputPer1M":0.15,"cachedInputPer1M":0.015,"outputPer1M":0.6,"contextWindow":"256K","batchDiscount":0.5}];
+  </script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

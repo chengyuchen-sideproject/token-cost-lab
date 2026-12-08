@@ -1,0 +1,52 @@
+{
+  "siteName": "TokenCostLab",
+  "baseUrl": "https://chengyuchen-sideproject.github.io/token-cost-lab",
+  "repoUrl": "https://github.com/chengyuchen-sideproject/token-cost-lab",
+  "lastUpdated": "2026-12-08",
+  "usdToTwd": 32.2,
+  "monetization": {
+    "adsensePublisherId": "",
+    "adsenseSlots": {
+      "topBanner": "",
+      "midContent": "",
+      "bottomBanner": ""
+    },
+    "ga4MeasurementId": "",
+    "gumroadUpsellUrl": "https://chengyu5.gumroad.com/l/xktnti",
+    "affiliates": [
+      {
+        "id": "openrouter",
+        "name": "OpenRouter",
+        "url": "https://openrouter.ai/?ref=tokencostlab",
+        "badgeEn": "1 API Key → 300+ Models",
+        "badgeZh": "單一 API 金鑰切換 300+ 模型",
+        "descEn": "Route fallback traffic across OpenAI, Claude, Gemini & DeepSeek automatically with zero markup.",
+        "descZh": "一鍵自動路由 OpenAI、Claude、Gemini 與 DeepSeek，輕鬆做多模型比價與備援。",
+        "ctaEn": "Try OpenRouter Free →",
+        "ctaZh": "免費試用 OpenRouter →"
+      },
+      {
+        "id": "groq",
+        "name": "GroqCloud",
+        "url": "https://console.groq.com/?ref=tokencostlab",
+        "badgeEn": "Ultra-Fast Llama 4 Inference",
+        "badgeZh": "極速 Llama 4 推論引擎",
+        "descEn": "Cut latency and token costs by up to 85% running Llama 4 Maverick & Scout on LPU hardware.",
+        "descZh": "用 LPU 硬體跑 Llama 4 Maverick / Scout，推論成本最高可省 85%。",
+        "ctaEn": "Get Free API Key →",
+        "ctaZh": "領取免費 API 金鑰 →"
+      },
+      {
+        "id": "cloudflare",
+        "name": "Cloudflare AI Gateway",
+        "url": "https://developers.cloudflare.com/ai-gateway/?ref=tokencostlab",
+        "badgeEn": "Free Prompt Caching & Analytics",
+        "badgeZh": "免費快取與用量監控",
+        "descEn": "Add edge response caching, rate limiting, and spend alerts in front of any LLM API in 2 minutes.",
+        "descZh": "2 分鐘幫任何 LLM API 加上邊緣快取、限流與預算告警，直接砍掉重複 token 費。",
+        "ctaEn": "Enable Free Gateway →",
+        "ctaZh": "免費啟用 Gateway →"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chengyuchen-sideproject.github.io/token-cost-lab/sitemap.xml

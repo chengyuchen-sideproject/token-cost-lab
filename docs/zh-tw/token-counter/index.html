@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>免費 AI Token 計算機與中英文 Prompt 費用估算 | TokenCostLab</title>
+  <meta name="description" content="直接貼上中文或英文 Prompt，立即計算預估 Token 數量，並同步比對 19 款主流 LLM API（GPT-6、Claude 5.5、Gemini 4、DeepSeek）的單次與千次呼叫費用。" />
+  <link rel="canonical" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/token-counter/" />
+  <link rel="alternate" hreflang="en" href="https://chengyuchen-sideproject.github.io/token-cost-lab/token-counter/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/token-counter/" />
+  <link rel="alternate" hreflang="x-default" href="https://chengyuchen-sideproject.github.io/token-cost-lab/token-counter/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="免費 AI Token 計算機與中英文 Prompt 費用估算 | TokenCostLab" />
+  <meta property="og:description" content="直接貼上中文或英文 Prompt，立即計算預估 Token 數量，並同步比對 19 款主流 LLM API（GPT-6、Claude 5.5、Gemini 4、DeepSeek）的單次與千次呼叫費用。" />
+  <meta property="og:url" content="https://chengyuchen-sideproject.github.io/token-cost-lab/zh-tw/token-counter/" />
+  <meta property="og:site_name" content="TokenCostLab" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="免費 AI Token 計算機與中英文 Prompt 費用估算 | TokenCostLab" />
+  <meta name="twitter:description" content="直接貼上中文或英文 Prompt，立即計算預估 Token 數量，並同步比對 19 款主流 LLM API（GPT-6、Claude 5.5、Gemini 4、DeepSeek）的單次與千次呼叫費用。" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  
+  
+  
+</head>
+<body >
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../zh-tw/">
+        <span class="brand-dot"></span>
+        <span>TokenCostLab</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../../zh-tw/">API 費用計算機</a>
+        <a href="../../zh-tw/#models">全部模型</a>
+        <a href="../../zh-tw/#comparisons">熱門對決</a>
+        <a href="../../zh-tw/#use-cases">情境試算</a>
+        <a href="../../zh-tw/token-counter/">Token 計數器</a>
+      </nav>
+      <div class="header-controls">
+        <button id="currencyToggle" class="pill-btn" type="button">💱 USD ($)</button>
+        <button id="themeToggle" class="pill-btn" type="button">☀️ Light</button>
+        <a class="pill-btn" href="../../token-counter/">English</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="ad-slot"></div>
+    
+    <section class="hero">
+      <div class="breadcrumb"><a href="../../zh-tw/">首頁</a> / 免費 Token 計數器</div>
+      <div class="eyebrow">100% 瀏覽器本地運算 • 不上傳你的 Prompt</div>
+      <h1>免費 AI Token 計數器與 Prompt 費用估算</h1>
+      <p class="subtitle">直接貼上中文或英文 Prompt，立即計算預估 Token 數量，並同步比對 19 款主流 LLM API（GPT-6、Claude 5.5、Gemini 4、DeepSeek）的單次與千次呼叫費用。</p>
+    </section>
+
+    <section class="card">
+      <div class="control-group">
+        <label class="control-label" for="tokenInputText">貼上你的 Prompt、文章或程式碼：</label>
+        <textarea id="tokenInputText">你是一位資深產品經理，請幫我分析這份 SaaS 訂閱產品的定價策略，並提出 3 個能提升月經常性收入 (MRR) 的具體實驗方案。</textarea>
+      </div>
+      <div class="grid-4" style="margin-top:14px">
+        <div class="kpi-box highlight">
+          <div class="kpi-label">預估 Tokens 數</div>
+          <div class="kpi-value" id="tcTokens">0</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">總字元數 (Chars)</div>
+          <div class="kpi-value" id="tcChars">0</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">空白分隔詞數 (Words)</div>
+          <div class="kpi-value" id="tcWords">0</div>
+        </div>
+        <div class="kpi-box">
+          <label class="kpi-label" for="tcMultiplier">批次呼叫次數倍率</label>
+          <input id="tcMultiplier" type="number" value="1000" min="1" max="10000000" style="margin-top:6px" />
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>💰 此段 Prompt 在 19 款模型的輸入費用對照</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>模型</th>
+              <th>廠商</th>
+              <th>單次呼叫費用</th>
+              <th>依上方倍率總費用</th>
+            </tr>
+          </thead>
+          <tbody id="tcTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    
+    <section class="card">
+      <h2>⚡ 立即省下 50%–85% API 帳單的推薦工具</h2>
+      <div class="grid-3">
+        
+          <div class="aff-card">
+            <div>
+              <div class="aff-badge">單一 API 金鑰切換 300+ 模型</div>
+              <h3 style="margin-top:4px">OpenRouter</h3>
+              <p class="aff-desc">一鍵自動路由 OpenAI、Claude、Gemini 與 DeepSeek，輕鬆做多模型比價與備援。</p>
+            </div>
+            <a class="btn btn-outline" href="https://openrouter.ai/?ref=tokencostlab" target="_blank" rel="noopener sponsored">免費試用 OpenRouter →</a>
+          </div>
+        
+          <div class="aff-card">
+            <div>
+              <div class="aff-badge">極速 Llama 4 推論引擎</div>
+              <h3 style="margin-top:4px">GroqCloud</h3>
+              <p class="aff-desc">用 LPU 硬體跑 Llama 4 Maverick / Scout，推論成本最高可省 85%。</p>
+            </div>
+            <a class="btn btn-outline" href="https://console.groq.com/?ref=tokencostlab" target="_blank" rel="noopener sponsored">領取免費 API 金鑰 →</a>
+          </div>
+        
+          <div class="aff-card">
+            <div>
+              <div class="aff-badge">免費快取與用量監控</div>
+              <h3 style="margin-top:4px">Cloudflare AI Gateway</h3>
+              <p class="aff-desc">2 分鐘幫任何 LLM API 加上邊緣快取、限流與預算告警，直接砍掉重複 token 費。</p>
+            </div>
+            <a class="btn btn-outline" href="https://developers.cloudflare.com/ai-gateway/?ref=tokencostlab" target="_blank" rel="noopener sponsored">免費啟用 Gateway →</a>
+          </div>
+        
+      </div>
+    </section>
+    
+    <section class="upsell-banner">
+      <div>
+        <div class="eyebrow">AI 創作者變現工具包</div>
+        <h3 style="margin:0 0 4px">想讓每個月的 AI 訂閱與 API 帳單自己賺回來？</h3>
+        <p style="margin:0;color:var(--text-muted);font-size:0.9rem">
+          內含 20 組實戰 Prompt、30 個爆款鉤子、Notion 內容排程與變現試算表（一次買斷 $12 USD）。
+        </p>
+      </div>
+      <a class="btn btn-success" href="https://chengyu5.gumroad.com/l/xktnti" target="_blank" rel="noopener">查看工具包 ($12) →</a>
+    </section>
+  
+    <div class="ad-slot"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>TokenCostLab</strong> — 2026 AI LLM API 費用計算機與比價實驗室
+        <div style="margin-top:4px">費率更新日期：2026-12-08（單位：美元 / 百萬 tokens）</div>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <a href="../../zh-tw/">首頁</a>
+        <a href="../../zh-tw/token-counter/">免費 Token 計數器</a>
+        <a href="../../sitemap.xml">Sitemap</a>
+        <a href="https://github.com/chengyuchen-sideproject/token-cost-lab" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.TCL_CONFIG = {"usdToTwd":32.2,"lang":"zh","rootPrefix":"../../"};
+    window.TCL_MODELS = [{"slug":"gpt-6-luna","name":"GPT-6 Luna","provider":"OpenAI","tier":"budget","inputPer1M":0.1,"cachedInputPer1M":0.025,"outputPer1M":0.5,"contextWindow":"256K","batchDiscount":0.5},{"slug":"gpt-6-2-sol","name":"GPT-6.2 Sol","provider":"OpenAI","tier":"balanced","inputPer1M":2,"cachedInputPer1M":0.5,"outputPer1M":10,"contextWindow":"512K","batchDiscount":0.5},{"slug":"gpt-6-2-astra","name":"GPT-6.2 Astra","provider":"OpenAI","tier":"flagship","inputPer1M":8,"cachedInputPer1M":2,"outputPer1M":40,"contextWindow":"512K","batchDiscount":0.5},{"slug":"claude-haiku-5-5","name":"Claude Haiku 5.5","provider":"Anthropic","tier":"budget","inputPer1M":0.1,"cachedInputPer1M":0.01,"outputPer1M":0.5,"contextWindow":"200K","batchDiscount":0.5},{"slug":"claude-sonnet-5-5","name":"Claude Sonnet 5.5","provider":"Anthropic","tier":"balanced","inputPer1M":2,"cachedInputPer1M":0.1,"outputPer1M":10,"contextWindow":"500K","batchDiscount":0.5},{"slug":"claude-opus-5-5","name":"Claude Opus 5.5","provider":"Anthropic","tier":"flagship","inputPer1M":4,"cachedInputPer1M":0.2,"outputPer1M":20,"contextWindow":"500K","batchDiscount":0.5},{"slug":"claude-fable-5-2","name":"Claude Fable 5.2","provider":"Anthropic","tier":"flagship","inputPer1M":8,"cachedInputPer1M":0.25,"outputPer1M":40,"contextWindow":"1M","batchDiscount":0.5},{"slug":"gemini-3-5-flash-lite","name":"Gemini 3.5 Flash-Lite","provider":"Google","tier":"budget","inputPer1M":0.25,"cachedInputPer1M":0.06,"outputPer1M":1.5,"contextWindow":"1M","batchDiscount":0.5},{"slug":"gemini-3-8-flash","name":"Gemini 3.8 Flash","provider":"Google","tier":"balanced","inputPer1M":0.75,"cachedInputPer1M":0.19,"outputPer1M":3.75,"contextWindow":"1M","batchDiscount":0.5},{"slug":"gemini-3-1-pro","name":"Gemini 3.1 Pro","provider":"Google","tier":"balanced","inputPer1M":2,"cachedInputPer1M":0.5,"outputPer1M":12,"contextWindow":"2M","batchDiscount":0.5},{"slug":"gemini-4-argon","name":"Gemini 4 Argon","provider":"Google","tier":"flagship","inputPer1M":4,"cachedInputPer1M":1,"outputPer1M":20,"contextWindow":"2M","batchDiscount":0.5},{"slug":"deepseek-v4-1-flash","name":"DeepSeek V4.1-Flash","provider":"DeepSeek","tier":"budget","inputPer1M":0.15,"cachedInputPer1M":0.003,"outputPer1M":0.6,"contextWindow":"128K","batchDiscount":0.5},{"slug":"deepseek-v4-pro","name":"DeepSeek V4-Pro","provider":"DeepSeek","tier":"balanced","inputPer1M":0.66,"cachedInputPer1M":0.022,"outputPer1M":1.98,"contextWindow":"256K","batchDiscount":0.5},{"slug":"grok-4-7","name":"Grok 4.7","provider":"xAI","tier":"balanced","inputPer1M":2,"cachedInputPer1M":0.5,"outputPer1M":6,"contextWindow":"500K","batchDiscount":0.5},{"slug":"grok-4-3","name":"Grok 4.3","provider":"xAI","tier":"budget","inputPer1M":1.25,"cachedInputPer1M":0.2,"outputPer1M":2.5,"contextWindow":"1M","batchDiscount":0.5},{"slug":"llama-4-maverick","name":"Llama 4 Maverick","provider":"Meta (Hosted)","tier":"budget","inputPer1M":0.2,"cachedInputPer1M":0.1,"outputPer1M":0.8,"contextWindow":"1M","batchDiscount":0.5},{"slug":"llama-4-scout","name":"Llama 4 Scout","provider":"Meta (Hosted)","tier":"budget","inputPer1M":0.1,"cachedInputPer1M":0.05,"outputPer1M":0.3,"contextWindow":"10M","batchDiscount":0.5},{"slug":"mistral-large-4","name":"Mistral Large 4","provider":"Mistral AI","tier":"balanced","inputPer1M":0.7,"cachedInputPer1M":0.07,"outputPer1M":2.1,"contextWindow":"1M","batchDiscount":0.5},{"slug":"mistral-small-4","name":"Mistral Small 4","provider":"Mistral AI","tier":"budget","inputPer1M":0.15,"cachedInputPer1M":0.015,"outputPer1M":0.6,"contextWindow":"256K","batchDiscount":0.5}];
+  </script>
+  <script src="../../assets/app.js"></script>
+</body>
+</html>

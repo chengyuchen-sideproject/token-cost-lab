@@ -90,6 +90,10 @@ fs.writeFileSync(path.join(OUT, '.nojekyll'), '', 'utf8');
 if (config.customDomain) {
   fs.writeFileSync(path.join(OUT, 'CNAME'), `${config.customDomain}\n`, 'utf8');
 }
+if (config.monetization?.adsensePublisherId) {
+  const pubId = config.monetization.adsensePublisherId.replace(/^ca-/, '');
+  fs.writeFileSync(path.join(OUT, 'ads.txt'), `google.com, ${pubId}, DIRECT, f08c47fec0942fa0\n`, 'utf8');
+}
 
 const sitemapEntries = [];
 function registerRoute(enRel, zhRel, priority = '0.8') {

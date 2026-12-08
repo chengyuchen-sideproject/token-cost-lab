@@ -88,7 +88,11 @@ export function renderLayout({
 
   const pub = config.monetization?.adsensePublisherId;
   const ga4 = config.monetization?.ga4MeasurementId;
+  const gsc = config.googleSiteVerification;
 
+  const gscHead = gsc
+    ? `<meta name="google-site-verification" content="${esc(gsc)}" />`
+    : '';
   const adsenseHead = pub
     ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(pub)}" crossorigin="anonymous"></script>`
     : '';
@@ -133,6 +137,7 @@ export function renderLayout({
   <meta name="twitter:title" content="${esc(title)}" />
   <meta name="twitter:description" content="${esc(description)}" />
   <link rel="stylesheet" href="${rootPrefix}assets/style.css" />
+  ${gscHead}
   ${adsenseHead}
   ${ga4Head}
   ${ldScripts}

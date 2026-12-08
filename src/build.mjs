@@ -120,7 +120,7 @@ for (const lang of ['en', 'zh']) {
       </p>
     </section>
 
-    ${renderCalculatorWidget({ lang, models, selectedSlug: 'claude-sonnet-5-5' })}
+    ${renderCalculatorWidget({ config, lang, models, selectedSlug: 'claude-sonnet-5-5' })}
     ${renderComparisonTable({ lang, models })}
     ${renderAdSlot(config, 'midContent')}
     ${renderAffiliates(config, lang)}
@@ -270,7 +270,7 @@ for (const m of models) {
         </div>
       </section>
 
-      ${renderCalculatorWidget({ lang, models, selectedSlug: m.slug, showModelSelect: false })}
+      ${renderCalculatorWidget({ config, lang, models, selectedSlug: m.slug, showModelSelect: false })}
 
       <section class="card">
         <h2>${isZh ? `📌 ${m.name} 常見流量月費速查表` : `📌 ${m.name} Monthly Cost Scenarios`}</h2>
@@ -407,7 +407,7 @@ for (const [slugA, slugB] of comparisonPairs) {
         </div>
       </section>
 
-      ${renderCalculatorWidget({ lang, models, selectedSlug: mA.slug, showModelSelect: false })}
+      ${renderCalculatorWidget({ config, lang, models, selectedSlug: mA.slug, showModelSelect: false })}
 
       <section class="card">
         <h2>${isZh ? '📋 規格與費率逐項對照表' : '📋 Side-by-Side Specs & Pricing Table'}</h2>
@@ -509,6 +509,7 @@ for (const uc of useCases) {
       </section>
 
       ${renderCalculatorWidget({
+        config,
         lang,
         models,
         selectedSlug: uc.recommendedModels[0],

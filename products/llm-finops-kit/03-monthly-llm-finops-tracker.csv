@@ -1,0 +1,6 @@
+Endpoint,Model,Monthly_Requests,Avg_Input_Tokens,Avg_Output_Tokens,Cache_Hit_Pct,Batch_Mode,Input_Per_1M_USD,Cached_Per_1M_USD,Output_Per_1M_USD,Est_Monthly_USD,Target_Owner
+Customer Support Bot,Claude Haiku 5.5,30000,2200,350,70,No,0.10,0.01,0.50,7.69,Support Team
+RAG Knowledge Q&A,Gemini 3.8 Flash,15000,8500,600,40,No,0.75,0.19,3.75,100.78,Product Eng
+Coding Agent,Claude Sonnet 5.5,5000,24000,1800,80,No,2.00,0.10,10.00,147.60,DevEx
+Nightly Translations,GPT-6 Luna,50000,1500,1600,20,Yes,0.10,0.025,0.50,23.19,Growth
+Meeting Summaries,Llama 4 Scout,4000,14000,900,10,No,0.10,0.05,0.30,6.40,Ops

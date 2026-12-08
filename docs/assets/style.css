@@ -437,3 +437,65 @@ details p {
   gap: 20px;
   flex-wrap: wrap;
 }
+
+/* Gumroad High-Intent Conversion Micro-CTA & Post-Export Modal */
+.calc-gumroad-cta {
+  margin-top: 14px;
+  grid-column: 1 / -1;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(56, 189, 248, 0.12));
+  border: 1px solid color-mix(in srgb, var(--accent-2) 45%, var(--border));
+  border-radius: 12px;
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.88rem;
+}
+.calc-gumroad-cta strong { color: var(--text); }
+.pill-cta {
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: #fff !important;
+  border: none;
+  border-radius: 999px;
+  padding: 6px 13px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none !important;
+}
+.pill-cta:hover { opacity: 0.92; }
+
+.tcl-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 8, 18, 0.72);
+  backdrop-filter: blur(6px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 20px;
+}
+.tcl-modal-backdrop.open { display: flex; }
+.tcl-modal {
+  background: var(--bg-card);
+  border: 1px solid var(--accent-2);
+  border-radius: 16px;
+  max-width: 480px;
+  width: 100%;
+  padding: 24px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  position: relative;
+}
+.tcl-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+.tcl-modal-close:hover { color: var(--text); }

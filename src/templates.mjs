@@ -43,9 +43,16 @@ export function renderAffiliates(config, lang) {
     </section>`;
 }
 
+export function buildGumroadUrl(config, placement) {
+  const base = config.monetization?.gumroadUpsellUrl || '#';
+  if (!base || base === '#') return '#';
+  const sep = base.includes('?') ? '&' : '?';
+  return `${base}${sep}utm_source=tokencostlab&utm_medium=web&utm_campaign=${encodeURIComponent(placement)}`;
+}
+
 export function renderUpsellBanner(config, lang) {
   const isZh = lang === 'zh';
-  const url = config.monetization?.gumroadUpsellUrl || '#';
+  const url = buildGumroadUrl(config, 'bottom_banner');
   return `
     <section class="upsell-banner">
       <div>
@@ -55,7 +62,7 @@ export function renderUpsellBanner(config, lang) {
           ${isZh ? '內含 20 組實戰 Prompt、30 個爆款鉤子、Notion 內容排程與變現試算表（一次買斷 $12 USD）。' : 'Includes 20 battle-tested AI prompts, 30 viral hooks, Notion CSVs & revenue tracker ($12 one-time).'}
         </p>
       </div>
-      <a class="btn btn-success" href="${esc(url)}" target="_blank" rel="noopener">${isZh ? '查看工具包 ($12) →' : 'Get the Toolkit ($12) →'}</a>
+      <a class="btn btn-success" href="${esc(url)}" target="_blank" rel="noopener">${isZh ? '立即入手工具包 ($12) →' : 'Get the Toolkit ($12) →'}</a>
     </section>`;
 }
 
@@ -157,6 +164,7 @@ export function renderLayout({
         <a href="${tcHref}">${isZh ? 'Token 計數器' : 'Token Counter'}</a>
       </nav>
       <div class="header-controls">
+        <a class="pill-cta" href="${esc(buildGumroadUrl(config, 'header_pill'))}" target="_blank" rel="noopener">${isZh ? '⚡ AI 工具包 ($12)' : '⚡ AI Toolkit ($12)'}</a>
         <button id="currencyToggle" class="pill-btn" type="button">💱 USD ($)</button>
         <button id="themeToggle" class="pill-btn" type="button">☀️ Light</button>
         <a class="pill-btn" href="${langSwitchHref}">${isZh ? 'English' : '繁體中文'}</a>
@@ -185,8 +193,25 @@ export function renderLayout({
     </div>
   </footer>
 
+  <div id="tclExportModal" class="tcl-modal-backdrop" role="dialog" aria-modal="true">
+    <div class="tcl-modal">
+      <button id="tclModalClose" class="tcl-modal-close" type="button" aria-label="Close">×</button>
+      <div class="eyebrow">${isZh ? '✅ CSV 報表已下載完成' : '✅ Your CSV Estimate is Ready'}</div>
+      <h3 style="margin:6px 0 8px;font-size:1.2rem">${isZh ? '順便把每月的 AI 訂閱與 API 帳單賺回來？' : 'Make Your Monthly AI Bill Pay for Itself'}</h3>
+      <p style="margin:0 0 16px;color:var(--text-muted);font-size:0.92rem">
+        ${isZh
+          ? '入手 AI 一人創作者變現工具包（$12 USD 一次買斷）：包含 20 組高變現 Prompt、30 個爆款鉤子模板、Notion 排程 CSV 與收支追蹤表，立即開始賺回 AI 成本。'
+          : 'Grab the AI Solo Creator Toolkit ($12 one-time): 20 proven AI prompts, 30 viral hooks, Notion content calendar CSVs & revenue tracker.'}
+      </p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn btn-success" href="${esc(buildGumroadUrl(config, 'csv_export_modal'))}" target="_blank" rel="noopener" style="flex:1">${isZh ? '前往 Gumroad 入手 ($12) →' : 'Get the Toolkit on Gumroad ($12) →'}</a>
+        <button id="tclModalLater" class="btn btn-outline" type="button">${isZh ? '先不用' : 'Maybe Later'}</button>
+      </div>
+    </div>
+  </div>
+
   <script>
-    window.TCL_CONFIG = ${JSON.stringify({ usdToTwd: config.usdToTwd, lang, rootPrefix })};
+    window.TCL_CONFIG = ${JSON.stringify({ usdToTwd: config.usdToTwd, lang, rootPrefix, gumroadUrl: buildGumroadUrl(config, 'csv_file') })};
     window.TCL_MODELS = ${JSON.stringify(compactModels)};
   </script>
   <script src="${rootPrefix}assets/app.js"></script>
@@ -194,7 +219,7 @@ export function renderLayout({
 </html>`;
 }
 
-export function renderCalculatorWidget({ lang, models, defaults = {}, selectedSlug = null, showModelSelect = true }) {
+export function renderCalculatorWidget({ config, lang, models, defaults = {}, selectedSlug = null, showModelSelect = true }) {
   const isZh = lang === 'zh';
   const inVal = defaults.inputTokens ?? 2500;
   const outVal = defaults.outputTokens ?? 600;
@@ -272,6 +297,12 @@ export function renderCalculatorWidget({ lang, models, defaults = {}, selectedSl
             <div class="kpi-label">${isZh ? '快取＋批次每月省下' : 'Monthly Optimization Savings'}</div>
             <div class="kpi-value" id="kpiSavings">$0.00</div>
             <div class="kpi-sub">${isZh ? '對比無快取標準費率' : 'Saved vs. uncached standard rate'}</div>
+          </div>
+          <div class="calc-gumroad-cta">
+            <span id="calcGumroadText">
+              ${isZh ? '💡 <strong>把這筆 AI 帳單自己賺回來</strong> — $12 創作者變現工具包（一次買斷）' : '💡 <strong>Make this AI bill pay for itself</strong> — $12 Solo Creator Toolkit'}
+            </span>
+            <a class="btn btn-success" style="padding:7px 13px;font-size:0.83rem" href="${esc(buildGumroadUrl(config, 'calculator_kpi'))}" target="_blank" rel="noopener">${isZh ? '立即查看 ($12) →' : 'Get Toolkit ($12) →'}</a>
           </div>
         </div>
       </div>

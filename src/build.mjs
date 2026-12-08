@@ -87,6 +87,9 @@ ensureDir(path.join(OUT, 'assets'));
 fs.copyFileSync(path.join(ROOT, 'src/assets/style.css'), path.join(OUT, 'assets/style.css'));
 fs.copyFileSync(path.join(ROOT, 'src/assets/app.js'), path.join(OUT, 'assets/app.js'));
 fs.writeFileSync(path.join(OUT, '.nojekyll'), '', 'utf8');
+if (config.customDomain) {
+  fs.writeFileSync(path.join(OUT, 'CNAME'), `${config.customDomain}\n`, 'utf8');
+}
 
 const sitemapEntries = [];
 function registerRoute(enRel, zhRel, priority = '0.8') {
@@ -614,6 +617,63 @@ for (const lang of ['en', 'zh']) {
   }));
 }
 registerRoute('token-counter/index.html', 'zh-tw/token-counter/index.html', '0.9');
+
+// 5B. ADSENSE COMPLIANCE TRUST PAGES: ABOUT, PRIVACY POLICY, CONTACT (EN + ZH-TW)
+const trustPages = [
+  {
+    slug: 'about',
+    titleEn: `About ${config.siteName} — AI FinOps & Infrastructure Tools`,
+    titleZh: `關於 ${config.siteName} — AI 成本優化與系統維運工具`,
+    descEn: 'Learn how SysAdminPlaybook and TokenCostLab maintain accurate, transparent 2026 LLM API pricing calculators and developer FinOps tools.',
+    descZh: '了解 SysAdminPlaybook 與 TokenCostLab 如何維護 2026 最新 AI API 費率庫與系統工程師 FinOps 免費工具。',
+    bodyEn: `<p><strong>SysAdminPlaybook / TokenCostLab</strong> is an independent engineering resource dedicated to cloud infrastructure cost optimization, LLM API FinOps, and zero-overhead automation tools for developers, sysadmins, and indie SaaS founders.</p><p>All pricing calculators run 100% client-side in your browser. We regularly track official API rate cards across OpenAI, Anthropic, Google Gemini, DeepSeek, xAI, Meta Llama hosted providers, and Mistral AI so teams can accurately forecast monthly COGS, prompt caching savings, and Batch API discounts.</p>`,
+    bodyZh: `<p><strong>SysAdminPlaybook / TokenCostLab</strong> 是一個專注於雲端基礎設施成本優化、LLM API FinOps 精算與開發者自動化工具的獨立技術網站。</p><p>本站所有計算機與 Token 計數器皆 100% 在你的瀏覽器本地運算，不會將任何 Prompt 或商業資料傳送到伺服器。我們持續追蹤 OpenAI、Anthropic、Google Gemini、DeepSeek、xAI、Meta Llama 與 Mistral 官方費率，協助工程師與 SaaS 創業者精準控管每月 AI 帳單。</p>`
+  },
+  {
+    slug: 'privacy',
+    titleEn: `Privacy Policy | ${config.siteName}`,
+    titleZh: `隱私權政策 (Privacy Policy) | ${config.siteName}`,
+    descEn: 'Privacy Policy for sysadminplaybook.com including client-side calculation guarantees, cookies, Google AdSense, and analytics disclosures.',
+    descZh: 'sysadminplaybook.com 隱私權政策，說明本地端運算原則、Cookie、Google AdSense 與網站流量分析揭露。',
+    bodyEn: `<p><strong>Last Updated:</strong> ${config.lastUpdated}</p><h3>1. Client-Side Privacy</h3><p>All token counts, cost simulations, and pasted prompts in our calculators are processed locally in your browser. We do not store, log, or transmit your pasted prompt text to any backend server.</p><h3>2. Cookies & Third-Party Advertising (Google AdSense)</h3><p>We may display third-party advertisements (including Google AdSense) to keep these tools free. Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites. You may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</p><h3>3. Affiliate Links</h3><p>Some outbound links to cloud providers, API routers, or digital toolkits may be affiliate or referral links. Clicking these links helps support this site at no extra cost to you.</p><h3>4. Contact</h3><p>For any privacy questions, please reach out via our <a href="../contact/">Contact page</a>.</p>`,
+    bodyZh: `<p><strong>最後更新日期：</strong>${config.lastUpdated}</p><h3>1. 本地運算隱私保證</h3><p>你在本站輸入的 Token 試算數據與貼上的 Prompt 文字皆完全在瀏覽器本機端計算，本站不會上傳、記錄或儲存你的文字內容。</p><h3>2. Cookie 與第三方廣告（Google AdSense）</h3><p>為維持免費工具長期維運，本站可能刊登 Google AdSense 等第三方廣告。Google 等第三方供應商可能會使用 Cookie 根據使用者過往造訪紀錄放送相關廣告；你可以隨時前往 <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google 廣告設定</a> 停用個人化廣告。</p><h3>3. 聯盟推薦連結揭露</h3><p>本站部分雲端服務、API 路由或工具包連結可能包含聯盟推薦碼（Affiliate Links），透過連結註冊不會增加你的費用，但能支持本站持續更新費率庫。</p><h3>4. 聯絡方式</h3><p>若對本政策有任何疑問，請透過<a href="../contact/">聯絡我們頁面</a>與我們聯繫。</p>`
+  },
+  {
+    slug: 'contact',
+    titleEn: `Contact Us | ${config.siteName}`,
+    titleZh: `聯絡我們 | ${config.siteName}`,
+    descEn: 'Report an LLM API pricing change, request a new model or calculator, or reach the SysAdminPlaybook team.',
+    descZh: '回報最新 AI 模型 API 費率異動、許願新增計算工具，或與 SysAdminPlaybook 團隊聯繫。',
+    bodyEn: `<p>Spotted a recent API price change from OpenAI, Anthropic, Google, or DeepSeek? Want us to add a new model or cloud FinOps calculator?</p><ul><li><strong>GitHub Issues / Pull Requests:</strong> <a href="${config.repoUrl}/issues" target="_blank" rel="noopener">${config.repoUrl}/issues</a></li><li><strong>Email:</strong> contact@sysadminplaybook.com</li></ul><p>We review pricing updates weekly and welcome community contributions.</p>`,
+    bodyZh: `<p>發現 OpenAI、Anthropic、Google 或 DeepSeek 調整最新 API 費率，或想許願新增雲端／AI 計算工具嗎？歡迎透過以下方式聯繫我們：</p><ul><li><strong>GitHub Issues 回報與建議：</strong><a href="${config.repoUrl}/issues" target="_blank" rel="noopener">${config.repoUrl}/issues</a></li><li><strong>電子郵件：</strong>contact@sysadminplaybook.com</li></ul><p>我們每週都會檢視並更新費率庫，感謝你的回饋！</p>`
+  }
+];
+
+for (const tp of trustPages) {
+  const enRel = `${tp.slug}/index.html`;
+  const zhRel = `zh-tw/${tp.slug}/index.html`;
+  registerRoute(enRel, zhRel, '0.4');
+  for (const lang of ['en', 'zh']) {
+    const isZh = lang === 'zh';
+    const relPath = isZh ? zhRel : enRel;
+    const altPath = isZh ? enRel : zhRel;
+    const rootPrefix = isZh ? '../../' : '../';
+    const homeHref = isZh ? `${rootPrefix}zh-tw/` : rootPrefix;
+    const content = `
+      <section class="hero">
+        <div class="breadcrumb"><a href="${homeHref}">${isZh ? '首頁' : 'Home'}</a> / ${isZh ? tp.titleZh.split('|')[0].trim() : tp.titleEn.split('|')[0].trim()}</div>
+        <h1>${isZh ? tp.titleZh.split('|')[0].trim() : tp.titleEn.split('|')[0].trim()}</h1>
+      </section>
+      <section class="card">${isZh ? tp.bodyZh : tp.bodyEn}</section>
+    `;
+    writePage(relPath, renderLayout({
+      config, models, lang,
+      title: isZh ? tp.titleZh : tp.titleEn,
+      description: isZh ? tp.descZh : tp.descEn,
+      relPath, altPath, rootPrefix, content
+    }));
+  }
+}
 
 // 6. SITEMAP.XML (with xhtml:link hreflang) & ROBOTS.TXT
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>

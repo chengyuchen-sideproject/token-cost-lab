@@ -187,8 +187,10 @@ export function renderLayout({
       <div style="display:flex;gap:16px;flex-wrap:wrap">
         <a href="${homeHref}">${isZh ? '首頁' : 'Home'}</a>
         <a href="${tcHref}">${isZh ? '免費 Token 計數器' : 'Token Counter'}</a>
+        <a href="${isZh ? `${rootPrefix}zh-tw/about/` : `${rootPrefix}about/`}">${isZh ? '關於我們' : 'About'}</a>
+        <a href="${isZh ? `${rootPrefix}zh-tw/privacy/` : `${rootPrefix}privacy/`}">${isZh ? '隱私權政策' : 'Privacy Policy'}</a>
+        <a href="${isZh ? `${rootPrefix}zh-tw/contact/` : `${rootPrefix}contact/`}">${isZh ? '聯絡我們' : 'Contact'}</a>
         <a href="${rootPrefix}sitemap.xml">Sitemap</a>
-        <a href="${esc(config.repoUrl)}" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </footer>

@@ -1,0 +1,31 @@
+{
+  "siteName": "YourToolSite",
+  "baseUrl": "https://yourusername.github.io/your-repo",
+  "repoUrl": "https://github.com/yourusername/your-repo",
+  "lastUpdated": "2026-12-08",
+  "googleSiteVerification": "",
+  "usdToTwd": 32.2,
+  "monetization": {
+    "adsensePublisherId": "",
+    "adsenseSlots": {
+      "topBanner": "",
+      "midContent": "",
+      "bottomBanner": ""
+    },
+    "ga4MeasurementId": "",
+    "gumroadUpsellUrl": "https://yourhandle.gumroad.com/l/yourproduct",
+    "affiliates": [
+      {
+        "id": "partner-1",
+        "name": "Your Partner #1",
+        "url": "https://example.com/?ref=yourid",
+        "badgeEn": "Recommended Partner",
+        "badgeZh": "推薦合作夥伴",
+        "descEn": "Add your highest-converting SaaS or cloud affiliate offer here.",
+        "descZh": "在這裡填入你的高轉換 SaaS 或雲端聯盟分潤方案。",
+        "ctaEn": "Try Free →",
+        "ctaZh": "免費試用 →"
+      }
+    ]
+  }
+}

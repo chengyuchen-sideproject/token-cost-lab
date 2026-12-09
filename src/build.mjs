@@ -536,7 +536,7 @@ for (const uc of useCases) {
       ${renderComparisonTable({ lang, models })}
       ${renderAdSlot(config, 'midContent')}
       ${renderAffiliates(config, lang)}
-      ${renderUpsellBanner(config, lang)}
+      ${renderUpsellBanner(config, lang, uc.slug)}
     `;
 
     writePage(relPath, renderLayout({
@@ -617,7 +617,7 @@ for (const lang of ['en', 'zh']) {
     </section>
 
     ${renderAffiliates(config, lang)}
-    ${renderUpsellBanner(config, lang)}
+    ${renderUpsellBanner(config, lang, 'token-counter')}
   `;
 
   writePage(relPath, renderLayout({

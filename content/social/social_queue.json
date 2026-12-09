@@ -9,7 +9,7 @@
     "id": "post-dec09c-mcp-en-02",
     "lang": "en",
     "type": "conversion",
-    "text": "stop giving AI coding agents your live .env & 6 bloated MCP servers\n\npackaged a 4-module mini course + 3 zero-dep Python tools (MCP bloat auditor, secret guard, prompt injection scanner) + Docker sandbox ($14):\nhttps://chengyu5.gumroad.com/l/ai-agent-security-mcp-kit"
+    "text": "free MIT Python script to audit how many tokens your MCP servers burn before you type \"hi\":\nhttps://github.com/chengyuchen-sideproject/mcp-bloat-auditor\n\nwant the full Guardrail Kit + 4-module mini course (code LAUNCH40 = 40% off -> $8.40)?\nhttps://chengyu5.gumroad.com/l/ai-agent-security-mcp-kit"
   },
   {
     "id": "post-dec09c-mcp-zh-01",
@@ -22,7 +22,7 @@
     "id": "post-dec09c-mcp-zh-02",
     "lang": "zh-TW",
     "type": "conversion",
-    "text": "最近看到一堆人讓 Claude Code / Cursor 直接連整個資料夾\n裡面還躺著正式環境的 .env 跟 SSH key\n光靠 prompt 拜託它不要亂刪檔真的超抖\n\n順手把 MCP 瘦身掃描＋Prompt Injection 偵測＋.claudeignore/Docker 隔離包成迷你實戰課＋3支零依賴 Python 工具 ($14) 👇\nhttps://chengyu5.gumroad.com/l/ai-agent-security-mcp-kit"
+    "text": "把剛剛那支零依賴 MCP 瘦身掃描腳本免費開源上 GitHub 了，一行指令直接測你的 MCP 每輪燒幾個 token 👇\nhttps://github.com/chengyuchen-sideproject/mcp-bloat-auditor\n\n如果要完整防線（Prompt Injection 偵測＋.env 金鑰保護＋Docker 沙盒＋4 堂實戰課），早鳥折扣碼 LAUNCH40 直接 6 折（$8.40）👇\nhttps://chengyu5.gumroad.com/l/ai-agent-security-mcp-kit"
   },
   {
     "id": "post-dec09-vault-en-01",

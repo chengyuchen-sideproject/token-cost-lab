@@ -50,24 +50,75 @@ export function buildGumroadUrl(config, placement, key = 'gumroadUpsellUrl') {
   return `${base}${sep}utm_source=tokencostlab&utm_medium=web&utm_campaign=${encodeURIComponent(placement)}`;
 }
 
-export function renderUpsellBanner(config, lang) {
+export function renderUpsellBanner(config, lang, context = 'finops') {
   const isZh = lang === 'zh';
-  const url = buildGumroadUrl(config, 'bottom_banner');
+  const offers = {
+    'ai-coding-agent': {
+      key: 'gumroadAgentSecurityUrl',
+      placement: 'ctx_ai_coding_mcp_security',
+      eyebrowZh: '🛡️ AI Coding Agent 必備防線（早鳥碼 LAUNCH40 享 6 折）',
+      eyebrowEn: '🛡️ AI Coding Agent Guardrails (Code LAUNCH40 = 40% Off)',
+      titleZh: '別讓 6 個 MCP 還沒打 hi 就燒掉 25k Tokens，或把 .env 裸奔給 Agent',
+      titleEn: 'Stop MCP Servers Eating 25k Tokens Before "Hi" & Lock Down Your .env',
+      descZh: '4 模組迷你實戰課＋3 支零依賴 Python 工具（MCP 瘦身稽核、金鑰防洩、Prompt Injection 偵測）＋Docker 沙盒範本（$14 買斷，7 天不滿意退費）。',
+      descEn: '4-module hands-on mini course + 3 zero-dep Python tools (MCP bloat auditor, secret guard, prompt injection scanner) + Docker sandbox ($14 one-time, 7-day refund).',
+      ctaZh: '入手 AI Agent 資安＋MCP 套件 ($14) →',
+      ctaEn: 'Get AI Agent Security & MCP Kit ($14) →'
+    },
+    'token-counter': {
+      key: 'gumroadAgenticGuardUrl',
+      placement: 'ctx_token_counter_cost_guard',
+      eyebrowZh: '✂️ Agentic Coding 省錢防線',
+      eyebrowEn: '✂️ Agentic Coding Cost Guard',
+      titleZh: '把 $20/月 AI 寫碼方案變 $250 超額帳單的迴圈直接砍半',
+      titleEn: 'Cut $20/mo AI Coding Plan Overage Bills by 50%–70%',
+      descZh: '內含實戰版 CLAUDE.md / .cursorrules、Python Context 地雷檔掃描器與測試 Log 壓縮器（$15 買斷，省一次帳單就回本）。',
+      descEn: 'Drop-in CLAUDE.md / .cursorrules + zero-dep Python token-bleed auditor & pytest/npm test output compressor ($15 one-time).',
+      ctaZh: '入手 Agentic 省錢防線 ($15) →',
+      ctaEn: 'Get Agentic Cost Guard ($15) →'
+    },
+    'seo-content-generator': {
+      key: 'gumroadEngineUrl',
+      placement: 'ctx_pseo_engine',
+      eyebrowZh: '⚡ 零依賴 pSEO 靜態建站引擎',
+      eyebrowEn: '⚡ Zero-Dep Programmatic SEO Engine',
+      titleZh: '想用 $0 主機費 2 秒生出 120+ 頁英中雙語流量站？',
+      titleEn: 'Generate 120+ Bilingual SEO Pages in 2s on $0 GitHub Pages',
+      descZh: '就是你現在看到的這套零依賴 Node.js 建站引擎（含 Sitemap、JSON-LD、AdSense 與 Gumroad 導購槽），換掉 JSON 就能開新賽道（$24 買斷）。',
+      descEn: 'The exact zero-dependency Node.js engine powering this site (sitemap, hreflang, JSON-LD, AdSense & Gumroad slots). Swap the JSON for any niche ($24 one-time).',
+      ctaZh: '入手 pSEO 建站引擎 ($24) →',
+      ctaEn: 'Get pSEO Static Engine ($24) →'
+    },
+    finops: {
+      key: 'gumroadUpsellUrl',
+      placement: 'ctx_finops_kit',
+      eyebrowZh: '2026 LLM FinOps 省錢工具包',
+      eyebrowEn: '2026 LLM FinOps & Cost-Cutting Kit',
+      titleZh: '想直接把 OpenAI / Claude / Gemini API 帳單砍掉 60%–85%？',
+      titleEn: 'Slash Your OpenAI, Claude & Gemini API Bills by 60%–85%',
+      descZh: '內含 2026 實戰省錢手冊、即插即用多模型省錢路由器程式碼 (Node.js) 與月度 FinOps 預算追蹤 CSV（$15 買斷，7 天不滿意退費）。',
+      descEn: 'Includes the 2026 LLM Cost-Cutting Playbook, drop-in multi-model router code (Node.js) & monthly FinOps COGS tracker CSV ($15 one-time, 7-day refund).',
+      ctaZh: '入手 LLM FinOps 省錢包 ($15) →',
+      ctaEn: 'Get LLM FinOps Kit ($15) →'
+    }
+  };
+  const offer = offers[context] || offers.finops;
+  const primaryUrl = buildGumroadUrl(config, offer.placement, offer.key);
+  const vaultUrl = config.monetization?.gumroadVaultUrl
+    ? buildGumroadUrl(config, `${offer.placement}_vault`, 'gumroadVaultUrl')
+    : '';
   return `
     <section class="upsell-banner">
       <div>
-        <div class="eyebrow">${isZh ? '2026 LLM FinOps 省錢工具包' : '2026 LLM FinOps & Cost-Cutting Kit'}</div>
-        <h3 style="margin:0 0 4px">${isZh ? '想直接把 OpenAI / Claude / Gemini API 帳單砍掉 60%–85%？' : 'Slash Your OpenAI, Claude & Gemini API Bills by 60%–85%'}</h3>
+        <div class="eyebrow">${isZh ? offer.eyebrowZh : offer.eyebrowEn}</div>
+        <h3 style="margin:0 0 4px">${isZh ? offer.titleZh : offer.titleEn}</h3>
         <p style="margin:0;color:var(--text-muted);font-size:0.9rem">
-          ${isZh ? '內含 2026 實戰省錢手冊、即插即用多模型省錢路由器程式碼 (Node.js) 與月度 FinOps 預算追蹤 CSV（一次買斷 $15 USD）。' : 'Includes the 2026 LLM Cost-Cutting Playbook, drop-in multi-model router code (Node.js) & monthly FinOps COGS tracker CSV ($15 one-time).'}
+          ${isZh ? offer.descZh : offer.descEn}
         </p>
       </div>
       <div class="upsell-actions">
-        <a class="btn btn-success" href="${esc(url)}" target="_blank" rel="noopener">${isZh ? 'FinOps 工具包 ($15) →' : 'FinOps Kit ($15) →'}</a>
-        ${config.monetization?.gumroadAgenticGuardUrl ? `<a class="btn btn-outline" href="${esc(buildGumroadUrl(config, 'bottom_banner_agentic', 'gumroadAgenticGuardUrl'))}" target="_blank" rel="noopener">${isZh ? 'Agentic 省錢防線 ($15) →' : 'Agentic Cost Guard ($15) →'}</a>` : ''}
-        ${config.monetization?.gumroadAgentSecurityUrl ? `<a class="btn btn-outline" href="${esc(buildGumroadUrl(config, 'bottom_banner_mcp_security', 'gumroadAgentSecurityUrl'))}" target="_blank" rel="noopener">${isZh ? 'AI Agent 資安＋MCP 瘦身課 ($14) →' : 'AI Agent Security & MCP Kit ($14) →'}</a>` : ''}
-        ${config.monetization?.gumroadSysadminOpsUrl ? `<a class="btn btn-outline" href="${esc(buildGumroadUrl(config, 'bottom_banner_sysadmin', 'gumroadSysadminOpsUrl'))}" target="_blank" rel="noopener">${isZh ? 'Linux 網管包 ($24) →' : 'Linux SysAdmin Pack ($24) →'}</a>` : ''}
-        ${config.monetization?.gumroadVaultUrl ? `<a class="btn btn-primary" href="${esc(buildGumroadUrl(config, 'bottom_banner_vault', 'gumroadVaultUrl'))}" target="_blank" rel="noopener">${isZh ? '6 合 1 全套大禮包 $49（省 $59）→' : 'All-Access Vault: 6 Kits $49 (Save $59) →'}</a>` : ''}
+        <a class="btn btn-success" href="${esc(primaryUrl)}" target="_blank" rel="noopener">${isZh ? offer.ctaZh : offer.ctaEn}</a>
+        ${vaultUrl ? `<a class="btn btn-outline" href="${esc(vaultUrl)}" target="_blank" rel="noopener">${isZh ? '或 $49 一次打包全部工具包（省 $59）' : 'Or Get All Kits in $49 Vault (Save $59)'}</a>` : ''}
       </div>
     </section>`;
 }

@@ -43,8 +43,8 @@ export function renderAffiliates(config, lang) {
     </section>`;
 }
 
-export function buildGumroadUrl(config, placement) {
-  const base = config.monetization?.gumroadUpsellUrl || '#';
+export function buildGumroadUrl(config, placement, key = 'gumroadUpsellUrl') {
+  const base = config.monetization?.[key] || '#';
   if (!base || base === '#') return '#';
   const sep = base.includes('?') ? '&' : '?';
   return `${base}${sep}utm_source=tokencostlab&utm_medium=web&utm_campaign=${encodeURIComponent(placement)}`;
@@ -62,7 +62,11 @@ export function renderUpsellBanner(config, lang) {
           ${isZh ? '內含 2026 實戰省錢手冊、即插即用多模型省錢路由器程式碼 (Node.js) 與月度 FinOps 預算追蹤 CSV（一次買斷 $15 USD）。' : 'Includes the 2026 LLM Cost-Cutting Playbook, drop-in multi-model router code (Node.js) & monthly FinOps COGS tracker CSV ($15 one-time).'}
         </p>
       </div>
-      <a class="btn btn-success" href="${esc(url)}" target="_blank" rel="noopener">${isZh ? '立即入手 FinOps 工具包 ($15) →' : 'Get FinOps Kit ($15) →'}</a>
+      <div class="upsell-actions">
+        <a class="btn btn-success" href="${esc(url)}" target="_blank" rel="noopener">${isZh ? 'FinOps 工具包 ($15) →' : 'FinOps Kit ($15) →'}</a>
+        ${config.monetization?.gumroadEngineUrl ? `<a class="btn btn-outline" href="${esc(buildGumroadUrl(config, 'bottom_banner_engine', 'gumroadEngineUrl'))}" target="_blank" rel="noopener">${isZh ? '本站 SEO 產生器 ($24) →' : 'SEO Engine behind this site ($24) →'}</a>` : ''}
+        ${config.monetization?.gumroadBundleUrl ? `<a class="btn btn-primary" href="${esc(buildGumroadUrl(config, 'bottom_banner_bundle', 'gumroadBundleUrl'))}" target="_blank" rel="noopener">${isZh ? '兩件組合 $29（省 $10）→' : 'Bundle both: $29 (save $10) →'}</a>` : ''}
+      </div>
     </section>`;
 }
 
@@ -191,6 +195,7 @@ export function renderLayout({
         <a href="${isZh ? `${rootPrefix}zh-tw/privacy/` : `${rootPrefix}privacy/`}">${isZh ? '隱私權政策' : 'Privacy Policy'}</a>
         <a href="${isZh ? `${rootPrefix}zh-tw/contact/` : `${rootPrefix}contact/`}">${isZh ? '聯絡我們' : 'Contact'}</a>
         <a href="${rootPrefix}sitemap.xml">Sitemap</a>
+        <a href="https://sysadminplaybook.com/" rel="noopener">${isZh ? 'Linux 叢集維運手冊 (Sysadmin Playbook)' : 'Sysadmin Playbook: Linux HA guides'}</a>
       </div>
     </div>
   </footer>

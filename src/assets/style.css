@@ -314,6 +314,7 @@ textarea {
 .btn-primary { background: linear-gradient(135deg, var(--accent), #6366f1); color: #fff; }
 .btn-success { background: linear-gradient(135deg, #10b981, #059669); color: #fff; }
 .btn-outline { background: var(--bg-soft); color: var(--text); border: 1px solid var(--border); }
+.upsell-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
 /* Table */
 .table-wrap { overflow-x: auto; }

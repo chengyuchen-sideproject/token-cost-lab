@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sysadminplaybook.com/sitemap.xml
+Sitemap: https://tokens.sysadminplaybook.com/sitemap.xml

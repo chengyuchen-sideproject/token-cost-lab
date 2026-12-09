@@ -1,0 +1,6 @@
+Month,Tool_or_Provider,Plan_Tier,Base_Monthly_USD,Metered_Overages_USD,Total_USD,Monthly_Cap_USD,Status,Primary_Use_Case,Optimization_Action
+2026-12,Claude Code,Pro + API Overage,20,68,88,60,OVER_BUDGET,Multi-file refactoring & debugging,Enable CLAUDE.md + test_output_compressor.py
+2026-12,Cursor / Grok Build,Pro + 3rd-party GPT-6.2,20,45,65,50,OVER_BUDGET,Daily IDE autocomplete & agent edits,Add .cursorignore + route boilerplate to Flash
+2026-12,GitHub Copilot,Pro,10,0,10,15,OK,Inline completions,Keep as-is
+2026-12,OpenRouter (BYOK),Pay-as-you-go,0,18,18,30,OK,DeepSeek Flash + Gemini 3.8 Flash fallback,Route grep/scaffolding here first
+2026-12,TOTAL_STACK,Combined,50,131,181,155,ACTION_REQUIRED,All coding tools,Target < $90/mo after Context Diet

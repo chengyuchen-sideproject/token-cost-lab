@@ -1,0 +1,8 @@
+# .clinerules — Context Diet & Cost Guard for Cline / Roo Code
+
+- Never inspect `node_modules/`, `.git/`, `dist/`, `build/`, `coverage/`, or package lockfiles.
+- Use targeted symbol searches before reading files; use start/end line ranges for files over 250 lines.
+- Always run tests with quiet/compact output (`-q --tb=short` or via `test_output_compressor.py`).
+- Batch independent read-only tool calls in parallel when possible to minimize round-trip turns.
+- Keep diffs minimal and avoid reformatting untouched code.
+- After completing a sub-task, output a 3-line checkpoint summary so the user can cleanly start a fresh context window for the next task.

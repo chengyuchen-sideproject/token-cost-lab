@@ -1,5 +1,24 @@
 [
   {
+    "id": "post-dec09-vault-en-01",
+    "lang": "en",
+    "type": "conversion",
+    "text": "\"$20/mo\" AI coding tools turning into $250 overage bills?\n\nmy CLAUDE.md/.cursorrules + Python token-bleed auditor & test compressor ($15):\nhttps://chengyu5.gumroad.com/l/agentic-cost-guard\n\nor all 6 dev/sysadmin kits ($49):\nhttps://chengyu5.gumroad.com/l/all-access-builder-vault"
+  },
+  {
+    "id": "post-dec09-sysadmin-en-01",
+    "lang": "en",
+    "type": "conversion",
+    "text": "shipped two zero-dep Linux ops tools I actually run in prod:\n- FreeIPA EL7/8/9 manager + security auditor\n- MRTG-style FTP disk growth monitor + \"days until full\" forecast\n\nno pip installs, pure Bash/Python stdlib ($24):\nhttps://chengyu5.gumroad.com/l/linux-sysadmin-ops-pack"
+  },
+  {
+    "id": "post-dec09-vault-zh-01",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "image_url": "{{SITE_URL}}memes/meme-agentic-overage-250.jpg",
+    "text": "剛把這幾個月自己實戰省下來的 6 套開發與網管工具全部上架整理好了\n包含把 AI 寫碼超額帳單砍半的 Agentic Cost Guard ($15)、FreeIPA＋FTP 監控 Linux 網管包 ($24)、零成本自動發文引擎 ($19) 跟離線 PWA 題庫模板 ($19)\n\n單買破百美金 直接開了一個 $49 六合一全包大禮包 👇\nhttps://chengyu5.gumroad.com/l/all-access-builder-vault"
+  },
+  {
     "id": "post-dec09b-zh-01",
     "lang": "zh-TW",
     "type": "irony-no-link",

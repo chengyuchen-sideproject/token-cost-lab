@@ -3,7 +3,7 @@
   "baseUrl": "https://tokens.sysadminplaybook.com",
   "customDomain": "tokens.sysadminplaybook.com",
   "repoUrl": "https://github.com/chengyuchen-sideproject/token-cost-lab",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "googleSiteVerification": "MksOGQSOo29WL1j4K3M6VUwwc5CZQYJlLibu9N0olkI",
   "usdToTwd": 32.2,
   "monetization": {
@@ -18,6 +18,11 @@
     "gumroadSecondaryUrl": "https://chengyu5.gumroad.com/l/xktnti",
     "gumroadEngineUrl": "https://chengyu5.gumroad.com/l/ozvgvz",
     "gumroadBundleUrl": "https://chengyu5.gumroad.com/l/llm-builder-bundle",
+    "gumroadAgenticGuardUrl": "https://chengyu5.gumroad.com/l/agentic-cost-guard",
+    "gumroadSysadminOpsUrl": "https://chengyu5.gumroad.com/l/linux-sysadmin-ops-pack",
+    "gumroadAutoPublisherUrl": "https://chengyu5.gumroad.com/l/social-autopublisher-pro",
+    "gumroadPwaStarterUrl": "https://chengyu5.gumroad.com/l/offline-pwa-quiz-starter",
+    "gumroadVaultUrl": "https://chengyu5.gumroad.com/l/all-access-builder-vault",
     "affiliates": [
       {
         "id": "openrouter",

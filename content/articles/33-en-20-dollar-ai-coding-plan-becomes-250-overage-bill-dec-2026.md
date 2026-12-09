@@ -49,6 +49,7 @@ Before you renew another $100–$200/mo flat tier, plug your actual daily turn c
 
 👉 **Free Live Calculator**: [TokenCostLab — 2026 LLM API Cost Calculator](https://tokens.sysadminplaybook.com/)
 
-And if you want my drop-in `CLAUDE.md` / `.cursorrules` / `.clinerules`, the Python token-bleed auditor, the test-output compressor, and the multi-model router kit ready to use today, check out the FinOps & Cost Guard kits on my Gumroad page:
+And if you want my drop-in `CLAUDE.md` / `.cursorrules` / `.clinerules`, the Python token-bleed auditor, and the test-output compressor ready to run today, grab the standalone kit (or all 6 of my SysAdmin & AI toolkits in the $49 Vault):
 
-👉 **LLM FinOps & Cost-Cutting Kit ($15)**: [Grab it on Gumroad](https://chengyu5.gumroad.com/l/xktnti?utm_source=devto&utm_medium=article&utm_campaign=agentic_overage_dec2026)
+👉 **Agentic Coding Cost Guard Kit ($15)**: [Get it on Gumroad](https://chengyu5.gumroad.com/l/agentic-cost-guard?utm_source=devto&utm_medium=article&utm_campaign=agentic_overage_dec2026)
+👉 **All-Access SysAdmin & AI Builder Vault — 6 Toolkits ($49, Save $59)**: [Get the Full Vault](https://chengyu5.gumroad.com/l/all-access-builder-vault?utm_source=devto&utm_medium=article&utm_campaign=agentic_overage_dec2026)

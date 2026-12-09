@@ -64,8 +64,9 @@ export function renderUpsellBanner(config, lang) {
       </div>
       <div class="upsell-actions">
         <a class="btn btn-success" href="${esc(url)}" target="_blank" rel="noopener">${isZh ? 'FinOps 工具包 ($15) →' : 'FinOps Kit ($15) →'}</a>
-        ${config.monetization?.gumroadEngineUrl ? `<a class="btn btn-outline" href="${esc(buildGumroadUrl(config, 'bottom_banner_engine', 'gumroadEngineUrl'))}" target="_blank" rel="noopener">${isZh ? '本站 SEO 產生器 ($24) →' : 'SEO Engine behind this site ($24) →'}</a>` : ''}
-        ${config.monetization?.gumroadBundleUrl ? `<a class="btn btn-primary" href="${esc(buildGumroadUrl(config, 'bottom_banner_bundle', 'gumroadBundleUrl'))}" target="_blank" rel="noopener">${isZh ? '兩件組合 $29（省 $10）→' : 'Bundle both: $29 (save $10) →'}</a>` : ''}
+        ${config.monetization?.gumroadAgenticGuardUrl ? `<a class="btn btn-outline" href="${esc(buildGumroadUrl(config, 'bottom_banner_agentic', 'gumroadAgenticGuardUrl'))}" target="_blank" rel="noopener">${isZh ? 'Agentic 省錢防線 ($15) →' : 'Agentic Cost Guard ($15) →'}</a>` : ''}
+        ${config.monetization?.gumroadSysadminOpsUrl ? `<a class="btn btn-outline" href="${esc(buildGumroadUrl(config, 'bottom_banner_sysadmin', 'gumroadSysadminOpsUrl'))}" target="_blank" rel="noopener">${isZh ? 'Linux 網管包 ($24) →' : 'Linux SysAdmin Pack ($24) →'}</a>` : ''}
+        ${config.monetization?.gumroadVaultUrl ? `<a class="btn btn-primary" href="${esc(buildGumroadUrl(config, 'bottom_banner_vault', 'gumroadVaultUrl'))}" target="_blank" rel="noopener">${isZh ? '6 合 1 全套大禮包 $49（省 $59）→' : 'All-Access Vault: 6 Kits $49 (Save $59) →'}</a>` : ''}
       </div>
     </section>`;
 }

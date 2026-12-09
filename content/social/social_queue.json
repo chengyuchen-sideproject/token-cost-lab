@@ -1,5 +1,30 @@
 [
   {
+    "id": "post-dec09c-mcp-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "installed 6 MCP servers \"just in case\" this morning\n\nturns out they dumped 24,800 tokens of JSON schemas into context before I even typed \"hi\"\n\ndeleted 4 of them and went back to gh + psql CLI. my agent suddenly remembers how to write code again"
+  },
+  {
+    "id": "post-dec09c-mcp-en-02",
+    "lang": "en",
+    "type": "conversion",
+    "text": "stop giving AI coding agents your live .env & 6 bloated MCP servers\n\npackaged a 4-module mini course + 3 zero-dep Python tools (MCP bloat auditor, secret guard, prompt injection scanner) + Docker sandbox ($14):\nhttps://chengyu5.gumroad.com/l/ai-agent-security-mcp-kit"
+  },
+  {
+    "id": "post-dec09c-mcp-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-mcp-context-bloat.jpg",
+    "text": "早上興高采烈裝了 6 個 MCP server 覺得自己變 10x 工程師\n結果都還沒打「你好」\n光是工具 schema 就先吃掉 24,800 個 token\n\n後來把 4 個拿掉改回直接叫它跑 gh 跟 psql 指令\nAI 突然瞬間變聰明了 笑死 😂"
+  },
+  {
+    "id": "post-dec09c-mcp-zh-02",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "最近看到一堆人讓 Claude Code / Cursor 直接連整個資料夾\n裡面還躺著正式環境的 .env 跟 SSH key\n光靠 prompt 拜託它不要亂刪檔真的超抖\n\n順手把 MCP 瘦身掃描＋Prompt Injection 偵測＋.claudeignore/Docker 隔離包成迷你實戰課＋3支零依賴 Python 工具 ($14) 👇\nhttps://chengyu5.gumroad.com/l/ai-agent-security-mcp-kit"
+  },
+  {
     "id": "post-dec09-vault-en-01",
     "lang": "en",
     "type": "conversion",

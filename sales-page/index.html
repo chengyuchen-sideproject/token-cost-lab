@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 一人創作者變現工具包｜每月穩定賺回 $100 美金訂閱費</title>
+  <meta name="description" content="20 組實戰 AI Prompt、30 個爆款開頭鉤子、每週 4 小時一魚五吃 SOP 與 Notion 排程表，幫你從 0 打造每月 $100 USD 數位內容收入。" />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #121826;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --green: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", sans-serif;
+      background: radial-gradient(circle at top, #131c31 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 80px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    header { text-align: center; padding: 48px 0 40px; }
+    h1 {
+      font-size: clamp(1.9rem, 4.5vw, 3rem);
+      line-height: 1.25;
+      margin-bottom: 18px;
+      background: linear-gradient(135deg, #ffffff 30%, #7dd3fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 640px;
+      margin: 0 auto 30px;
+    }
+    .cta-group { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 15px 28px;
+      border-radius: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #0b0f19;
+      box-shadow: 0 10px 25px rgba(56, 189, 248, 0.28);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(56, 189, 248, 0.4); }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+    .math-bar {
+      margin: 36px auto 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+    }
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      text-align: center;
+    }
+    .stat strong { display: block; font-size: 1.6rem; color: var(--green); }
+    .stat span { font-size: 0.88rem; color: var(--muted); }
+    section { margin-top: 56px; }
+    h2 { font-size: 1.6rem; margin-bottom: 20px; text-align: center; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .card h3 { font-size: 1.15rem; margin-bottom: 10px; color: #e0f2fe; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .pricing-box {
+      background: linear-gradient(180deg, rgba(56,189,248,0.1) 0%, var(--card) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      border-radius: 20px;
+      padding: 36px 28px;
+      text-align: center;
+      max-width: 540px;
+      margin: 0 auto;
+    }
+    .price { font-size: 3rem; font-weight: 800; margin: 12px 0; }
+    .price small { font-size: 1rem; color: var(--muted); font-weight: 500; }
+    ul.checklist {
+      list-style: none;
+      text-align: left;
+      max-width: 380px;
+      margin: 22px auto 28px;
+    }
+    ul.checklist li { margin-bottom: 10px; padding-left: 26px; position: relative; color: #e5e7eb; }
+    ul.checklist li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      font-weight: 800;
+    }
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-bottom: 12px;
+    }
+    .faq-item h4 { margin-bottom: 6px; color: #fff; }
+    .faq-item p { color: var(--muted); font-size: 0.94rem; }
+    footer {
+      text-align: center;
+      margin-top: 64px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">AI 創作者實戰工具包 v1.0</div>
+      <h1>把每月 $100 美金 AI 訂閱費<br />靠自己的內容穩定賺回來</h1>
+      <p class="subtitle">
+        不需要 10 萬粉絲、不用露臉拍片。直接套用這套「一魚五吃」AI 內容工作流、20 組實戰 Prompt 與 30 個高點擊鉤子，這週就能上架你的第一個數位產品。
+      </p>
+      <div class="cta-group">
+        <a href="#pricing" class="btn btn-primary">立即取得完整工具包 ($12 USD)</a>
+        <a href="#whats-inside" class="btn btn-secondary">查看包含內容</a>
+      </div>
+
+      <div class="math-bar">
+        <div class="stat">
+          <strong>20 組</strong>
+          <span>複製即用 AI 創作與變現 Prompt</span>
+        </div>
+        <div class="stat">
+          <strong>30 個</strong>
+          <span>實測高點擊開頭鉤子模板</span>
+        </div>
+        <div class="stat">
+          <strong>4 小時/週</strong>
+          <span>上班族也能日更的一魚五吃 SOP</span>
+        </div>
+      </div>
+    </header>
+
+    <section id="whats-inside">
+      <h2>工具包裡包含什麼？</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>01. 20 組實戰 AI Prompt 大全</h3>
+          <p>涵蓋受眾痛點挖掘、去 AI 味潤稿、一魚五吃改寫、短影音腳本、Gumroad 銷售頁文案，直接貼入 Gemini / ChatGPT / Claude 即可產出。</p>
+        </div>
+        <div class="card">
+          <h3>02. 30 個爆款開頭鉤子庫</h3>
+          <p>分類整理反直覺、數字實證、痛點共鳴、清單教學與故事懸念 5 大心理觸發句型，解決「寫完沒人點」的最大痛點。</p>
+        </div>
+        <div class="card">
+          <h3>03. 每週 4 小時產出 SOP</h3>
+          <p>完整拆解如何用 1 篇週末長文，自動轉換為 5 則 Threads 貼文＋2 支短影音＋1 封電子報，兼顧效率與品質。</p>
+        </div>
+        <div class="card">
+          <h3>04. Notion / Excel 排程表</h3>
+          <p>內含可直接一鍵匯入 Notion 的 14 天示範排程 CSV，連漏斗階段、發布平台與 CTA 目標都幫你設計好了。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>不到兩杯咖啡的價格，省下三個月摸索</h2>
+      <div class="pricing-box">
+        <div class="badge" style="margin-bottom: 8px;">早鳥限時優惠</div>
+        <div class="price">$12 <small>USD（約 NT$390・一次性買斷）</small></div>
+        <p style="color: var(--muted); font-size: 0.95rem;">付款後立即下載全部檔案，享未來 v1.x 免費更新</p>
+        <ul class="checklist">
+          <li>20 組實戰 AI 創作與變現 Prompt（Markdown）</li>
+          <li>30 個高點擊開頭鉤子模板庫</li>
+          <li>一人創作者每週 4 小時 SOP 指南</li>
+          <li>14 天 Notion / Excel 內容排程模板（CSV）</li>
+          <li>附贈：Gumroad / Portaly 上架檢核清單</li>
+        </ul>
+        <a href="https://chengyu5.gumroad.com/l/xktnti" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%;">
+          立即下載完整工具包 ($12 USD) →
+        </a>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>常見問題 FAQ</h2>
+      <div class="faq-item">
+        <h4>Q1：我現在幾乎沒有粉絲，這套工具包適合我嗎？</h4>
+        <p>非常適合。整套系統就是針對「零粉絲起步」設計的——先建立低門檻數位產品，再用穩定內容導流，每月只需賣出 9 份就能達到 $100 美金。</p>
+      </div>
+      <div class="faq-item">
+        <h4>Q2：需要付費訂閱特定的 AI 工具才能用嗎？</h4>
+        <p>不需要。所有 Prompt 皆支援免費版的 Gemini、ChatGPT 或 Claude，當然如果你已經有付費訂閱，搭配使用效率會更高。</p>
+      </div>
+      <div class="faq-item">
+        <h4>Q3：購買後會拿到什麼格式的檔案？</h4>
+        <p>你會收到乾淨的 Markdown（可直接貼入 Notion / Obsidian）與 CSV 排程檔，電腦、平板與手機都能輕鬆開啟與複製。</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 AI Creator $100/Month System. Built for Solo Creators.</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -94,6 +94,10 @@ if (config.monetization?.adsensePublisherId) {
   const pubId = config.monetization.adsensePublisherId.replace(/^ca-/, '');
   fs.writeFileSync(path.join(OUT, 'ads.txt'), `google.com, ${pubId}, DIRECT, f08c47fec0942fa0\n`, 'utf8');
 }
+const CREATOR_SITE = path.join(ROOT, 'creator-site');
+if (fs.existsSync(CREATOR_SITE)) {
+  fs.cpSync(CREATOR_SITE, path.join(OUT, 'creator-100usd'), { recursive: true });
+}
 
 const sitemapEntries = [];
 function registerRoute(enRel, zhRel, priority = '0.8') {

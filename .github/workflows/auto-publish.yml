@@ -1,0 +1,91 @@
+name: Auto Publish Content (3x Daily)
+
+on:
+  schedule:
+    # 每天 3 個黃金時段各自動發布 1 篇（避開整點 00 分以降低 GitHub Actions 排隊延遲）：
+    # 1) 台灣 08:07 (UTC 00:07) — 早上通勤
+    # 2) 台灣 12:07 (UTC 04:07) — 午休滑手機
+    # 3) 台灣 20:07 (UTC 12:07) — 晚間黃金時段 + 美東早盤
+    - cron: '7 0 * * *'
+    - cron: '7 4 * * *'
+    - cron: '7 12 * * *'
+  workflow_dispatch:
+    inputs:
+      flush_devto:
+        description: 'Publish all pending English Dev.to articles in one run'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r automation/requirements.txt
+
+      - name: Publish to Dev.to (EN only, 1 article per slot)
+        continue-on-error: true
+        env:
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
+          GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+          FLUSH_ALL: ${{ github.event.inputs.flush_devto || 'false' }}
+        run: python automation/publish_devto.py
+
+      # X (Twitter) API disabled: Free tier credits depleted (402 Payment Required)
+      # - name: Publish to X (Twitter)
+      #   continue-on-error: true
+      #   env:
+      #     X_API_KEY: ${{ secrets.X_API_KEY }}
+      #     X_API_SECRET: ${{ secrets.X_API_SECRET }}
+      #     X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+      #     X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+      #     GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+      #   run: python automation/publish_x.py
+
+      # Threads API temporarily paused (2026-12-07): Meta OAuthException code 190
+      # ("You cannot access the app till you log in to www.threads.com and follow the instructions given.")
+      # Re-enable after completing account verification/appeal on www.threads.com and updating THREADS_ACCESS_TOKEN.
+      # - name: Refresh Threads 60-day Token
+      #   continue-on-error: true
+      #   env:
+      #     THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      #   run: python automation/refresh_threads_token.py
+      #
+      # - name: Publish to Threads
+      #   continue-on-error: true
+      #   env:
+      #     THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+      #     THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      #     GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+      #   run: python automation/publish_threads.py
+
+      - name: Publish to Bluesky
+        continue-on-error: true
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+        run: python automation/publish_bluesky.py
+
+      - name: Commit updated published_state.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add automation/published_state.json
+          git diff --staged --quiet || git commit -m "chore: update auto-publish state"
+          git push

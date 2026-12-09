@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Solo Creator $100/Mo Toolkit (EN / 繁中雙語版)</title>
+  <meta name="description" content="Make your $100/month AI subscriptions pay for themselves. Bilingual (EN + 繁體中文) 20 AI prompts, 30 viral hooks, 4h/week SOP, Notion CSVs & GitHub Actions Auto-Publisher." />
+  <meta property="og:title" content="AI Solo Creator $100/Mo Toolkit — Bilingual v2.0" />
+  <meta property="og:description" content="20 battle-tested AI prompts, 30 viral hooks, Notion templates & $0 GitHub Actions auto-publisher. Turn your AI stack into $100+/month." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: rgba(255,255,255,0.03);
+    }
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 5px 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #0b0f19;
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav-brand" href="./">Creator $100/Mo</a>
+    <div class="nav-links">
+      <a href="#articles" data-i18n="nav_articles">免費文章</a>
+      <a href="#calculator" data-i18n="nav_calc">收益試算</a>
+      <a href="#pricing" data-i18n="nav_pricing">取得工具包</a>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button class="lang-btn" id="btn-zh" onclick="setLang('zh')">繁中</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <header class="hero">
+      <div class="badge" data-i18n="hero_badge">v2.0 中英雙語旗艦版 ・ 含 GitHub Actions 自動發文程式</div>
+      <h1 data-i18n="hero_title">把每月 $100 美金 AI 訂閱費<br />靠自己的內容穩定賺回來</h1>
+      <p class="subtitle" data-i18n="hero_sub">
+        不需要 10 萬粉絲、不用露臉拍片。完整中英雙語 20 組實戰 Prompt、30 個爆款鉤子、Notion 排程＋營收追蹤表，再附贈 $0 成本 GitHub Actions 自動發文腳本。
+      </p>
+      <div class="cta-group">
+        <a href="https://chengyu5.gumroad.com/l/xktnti" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="hero_cta_buy">立即取得雙語工具包 ($12 USD) →</a>
+        <a href="https://github.com/chengyuchen-sideproject/creator-100usd/releases/latest/download/ai-creator-free-starter.zip" class="btn btn-secondary" data-i18n="hero_cta_free">免費下載試用版 (.zip)</a>
+      </div>
+
+      <div class="math-bar">
+        <div class="stat">
+          <strong>EN + 繁中</strong>
+          <span data-i18n="stat_1">完整雙語版本・全球與華語市場通吃</span>
+        </div>
+        <div class="stat">
+          <strong>20 + 30</strong>
+          <span data-i18n="stat_2">實戰 AI Prompt ＋ 爆款開頭鉤子庫</span>
+        </div>
+        <div class="stat">
+          <strong>$0 Hosting</strong>
+          <span data-i18n="stat_3">附贈 Dev.to / X / Threads 自動發文腳本</span>
+        </div>
+      </div>
+    </header>
+
+    <section id="articles">
+      <h2 data-i18n="sec_articles">最新免費實戰文章（直接閱讀）</h2>
+      <div class="grid">
+        <a class="card" href="articles/01-ai-workflow-100usd.html">
+          <div class="meta" data-i18n="art1_meta">實戰拆解 ・ 閱讀時間 4 分鐘</div>
+          <h3 data-i18n="art1_title">如何用 AI 工具打造每月穩定賺回 $100 美金訂閱費的內容系統</h3>
+          <p data-i18n="art1_desc">拆解零粉絲也能達成的變現數學模型、最小可行數位產品設計，以及不討人厭的導流路徑。</p>
+        </a>
+        <a class="card" href="articles/02-solo-creator-prompt-system.html">
+          <div class="meta" data-i18n="art2_meta">AI 工作流 ・ 閱讀時間 4 分鐘</div>
+          <h3 data-i18n="art2_title">別再只把 AI 當聊天機器人：一人創作者每天省 3 小時的 5 個工作流</h3>
+          <p data-i18n="art2_desc">從痛點挖掘、口語草稿轉長文、去 AI 味潤稿到一魚五吃跨平台改寫，徹底擺脫機器人罐頭文。</p>
+        </a>
+        <a class="card" href="articles/03-digital-product-launch-guide.html">
+          <div class="meta" data-i18n="art3_meta">上架指南 ・ 閱讀時間 5 分鐘</div>
+          <h3 data-i18n="art3_title">零粉絲也能賣出第一份數位產品：7 天上架 Gumroad 清單</h3>
+          <p data-i18n="art3_desc">別等有 1 萬粉絲才開始變現！用 7 天零碎時間完成選題、MVP 打包、免費引流品與收款頁設定。</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="calculator">
+      <h2 data-i18n="sec_calc">你的 $100 美金月收試算機</h2>
+      <div class="calc-box">
+        <div class="calc-row">
+          <div>
+            <label><span data-i18n="calc_price_lbl">數位產品定價</span>：$<span id="priceVal">12</span> USD</label>
+            <input type="range" id="priceRange" min="5" max="39" value="12" />
+          </div>
+          <div>
+            <label><span data-i18n="calc_conv_lbl">銷售頁轉換率</span>：<span id="convVal">2.0</span>%</label>
+            <input type="range" id="convRange" min="1" max="5" step="0.5" value="2" />
+          </div>
+        </div>
+        <div class="calc-result" id="calcOutput"></div>
+      </div>
+    </section>
+
+    <section id="whats-inside">
+      <h2 data-i18n="sec_inside">v2.0 雙語工具包裡包含什麼？（6 大完整模組）</h2>
+      <div class="grid">
+        <div class="card">
+          <h3 data-i18n="m1_t">01. 20 組實戰 AI Prompt（中英雙語）</h3>
+          <p data-i18n="m1_d">涵蓋受眾痛點挖掘、去 AI 味潤稿、一魚五吃改寫、短影音腳本、Gumroad 銷售頁文案，支援 Gemini / ChatGPT / Claude。</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="m2_t">02. 30 個爆款開頭鉤子庫（中英雙語）</h3>
+          <p data-i18n="m2_d">反直覺、數字實證、痛點共鳴、清單教學與故事懸念 5 大心理觸發句型，解決「寫完沒人點」的最大痛點。</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="m3_t">03. 每週 4 小時產出 SOP（中英雙語）</h3>
+          <p data-i18n="m3_d">週末 1 篇長文 → 自動衍生 5 則社群貼文＋2 支短影音＋1 封電子報，上班族與開發者也能維持日更。</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="m4_t">04. Notion / Excel 14 天排程表</h3>
+          <p data-i18n="m4_d">內含中、英兩版可直接一鍵匯入 Notion 的 14 天示範排程 CSV，連漏斗階段、平台分配與 CTA 都設計好了。</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="m5_t">05. [Bonus] GitHub Actions 自動發文套件</h3>
+          <p data-i18n="m5_d">直接附上 Python 腳本與 GitHub Actions Cron 設定，免費自動每日排程發文至 Dev.to、X (Twitter) 與 Threads！</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="m6_t">06. [Bonus] 30 天營收與轉換追蹤表</h3>
+          <p data-i18n="m6_d">追蹤曝光、點擊率、免費下載數、成交數與 $100 USD 月目標進度（Notion / Google Sheets / Excel 皆可匯入）。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 data-i18n="sec_pricing">選擇適合你的起步方案</h2>
+      <div class="pricing-grid">
+        <div class="pricing-box">
+          <div>
+            <div class="badge" style="margin-bottom: 8px;" data-i18n="p_free_badge">零風險體驗</div>
+            <h3 data-i18n="p_free_title">免費入門試用包</h3>
+            <div class="price">$0 <small>USD</small></div>
+            <ul class="checklist">
+              <li data-i18n="p_free_1">精選 3 組核心 AI 創作 Prompt</li>
+              <li data-i18n="p_free_2">精選 5 個高點擊開頭鉤子模板</li>
+              <li data-i18n="p_free_3">免註冊，點擊立即下載 ZIP</li>
+            </ul>
+          </div>
+          <a href="https://github.com/chengyuchen-sideproject/creator-100usd/releases/latest/download/ai-creator-free-starter.zip" class="btn btn-secondary" style="width:100%;" data-i18n="p_free_btn">
+            免費下載試用版 (.zip)
+          </a>
+        </div>
+
+        <div class="pricing-box featured">
+          <div>
+            <div class="badge" style="margin-bottom: 8px;" data-i18n="p_pro_badge">v2.0 雙語旗艦版 ・ 早鳥價</div>
+            <h3 data-i18n="p_pro_title">完整變現工具包 Pro</h3>
+            <div class="price">$12 <small data-i18n="p_pro_unit">USD（一次性買斷）</small></div>
+            <ul class="checklist">
+              <li data-i18n="p_pro_1">完整英文版 + 繁體中文版（20 Prompt + 30 Hooks + SOP）</li>
+              <li data-i18n="p_pro_2">Notion / Excel 14 天排程表（中／英兩版 CSV）</li>
+              <li data-i18n="p_pro_3">Bonus：GitHub Actions + Python 自動發文套件 ($0 託管)</li>
+              <li data-i18n="p_pro_4">Bonus：30 天 $100/Mo 營收與轉換率追蹤表</li>
+              <li data-i18n="p_pro_5">終身使用 ＋ 未來 v2.x 免費更新</li>
+            </ul>
+          </div>
+          <a id="checkoutBtn" href="https://chengyu5.gumroad.com/l/xktnti" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;" data-i18n="p_pro_btn">
+            立即購買完整工具包 ($12 USD) →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2 data-i18n="sec_faq">常見問題 FAQ</h2>
+      <div class="faq-item">
+        <h4 data-i18n="faq1_q">Q1：我現在幾乎沒有粉絲，這套工具包適合我嗎？</h4>
+        <p data-i18n="faq1_a">非常適合。整套系統專為「零粉絲起步」設計——先建立低門檻數位產品，再用穩定內容與自動發文導流，每月只需賣出 9 份就能達到 $100 美金。</p>
+      </div>
+      <div class="faq-item">
+        <h4 data-i18n="faq2_q">Q2：裡面有包含英文版嗎？</h4>
+        <p data-i18n="faq2_a">有！v2.0 內含完整的 English Edition 與繁體中文版（zh-TW），無論你想經營台灣市場還是全球英文市場都能直接套用。</p>
+      </div>
+      <div class="faq-item">
+        <h4 data-i18n="faq3_q">Q3：需要付費訂閱特定 AI 工具才能用嗎？</h4>
+        <p data-i18n="faq3_a">不需要。所有 Prompt 皆支援免費版的 Gemini、ChatGPT 或 Claude，GitHub Actions 自動發文也是使用免費額度即可運行。</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Creator $100/Month System · Bilingual Edition (EN / 繁體中文)</p>
+    </footer>
+  </div>
+
+  <script>
+    const i18n = {
+      zh: {
+        nav_articles: "免費文章", nav_calc: "收益試算", nav_pricing: "取得工具包",
+        hero_badge: "v2.0 中英雙語旗艦版 ・ 含 GitHub Actions 自動發文程式",
+        hero_title: "把每月 $100 美金 AI 訂閱費<br />靠自己的內容穩定賺回來",
+        hero_sub: "不需要 10 萬粉絲、不用露臉拍片。完整中英雙語 20 組實戰 Prompt、30 個爆款鉤子、Notion 排程＋營收追蹤表，再附贈 $0 成本 GitHub Actions 自動發文腳本。",
+        hero_cta_buy: "立即取得雙語工具包 ($12 USD) →", hero_cta_free: "免費下載試用版 (.zip)",
+        stat_1: "完整雙語版本・全球與華語市場通吃", stat_2: "實戰 AI Prompt ＋ 爆款開頭鉤子庫", stat_3: "附贈 Dev.to / X / Threads 自動發文腳本",
+        sec_articles: "最新免費實戰文章（直接閱讀）",
+        art1_meta: "實戰拆解 ・ 閱讀時間 4 分鐘", art1_title: "如何用 AI 工具打造每月穩定賺回 $100 美金訂閱費的內容系統", art1_desc: "拆解零粉絲也能達成的變現數學模型、最小可行數位產品設計，以及不討人厭的導流路徑。",
+        art2_meta: "AI 工作流 ・ 閱讀時間 4 分鐘", art2_title: "別再只把 AI 當聊天機器人：一人創作者每天省 3 小時的 5 個工作流", art2_desc: "從痛點挖掘、口語草稿轉長文、去 AI 味潤稿到一魚五吃跨平台改寫，徹底擺脫機器人罐頭文。",
+        art3_meta: "上架指南 ・ 閱讀時間 5 分鐘", art3_title: "零粉絲也能賣出第一份數位產品：7 天上架 Gumroad 清單", art3_desc: "別等有 1 萬粉絲才開始變現！用 7 天零碎時間完成選題、MVP 打包、免費引流品與收款頁設定。",
+        sec_calc: "你的 $100 美金月收試算機", calc_price_lbl: "數位產品定價", calc_conv_lbl: "銷售頁轉換率",
+        sec_inside: "v2.0 雙語工具包裡包含什麼？（6 大完整模組）",
+        m1_t: "01. 20 組實戰 AI Prompt（中英雙語）", m1_d: "涵蓋受眾痛點挖掘、去 AI 味潤稿、一魚五吃改寫、短影音腳本、Gumroad 銷售頁文案，支援 Gemini / ChatGPT / Claude。",
+        m2_t: "02. 30 個爆款開頭鉤子庫（中英雙語）", m2_d: "反直覺、數字實證、痛點共鳴、清單教學與故事懸念 5 大心理觸發句型，解決「寫完沒人點」的最大痛點。",
+        m3_t: "03. 每週 4 小時產出 SOP（中英雙語）", m3_d: "週末 1 篇長文 → 自動衍生 5 則社群貼文＋2 支短影音＋1 封電子報，上班族與開發者也能維持日更。",
+        m4_t: "04. Notion / Excel 14 天排程表", m4_d: "內含中、英兩版可直接一鍵匯入 Notion 的 14 天示範排程 CSV，連漏斗階段、平台分配與 CTA 都設計好了。",
+        m5_t: "05. [Bonus] GitHub Actions 自動發文套件", m5_d: "直接附上 Python 腳本與 GitHub Actions Cron 設定，免費自動每日排程發文至 Dev.to、X (Twitter) 與 Threads！",
+        m6_t: "06. [Bonus] 30 天營收與轉換追蹤表", m6_d: "追蹤曝光、點擊率、免費下載數、成交數與 $100 USD 月目標進度（Notion / Google Sheets / Excel 皆可匯入）。",
+        sec_pricing: "選擇適合你的起步方案",
+        p_free_badge: "零風險體驗", p_free_title: "免費入門試用包", p_free_1: "精選 3 組核心 AI 創作 Prompt", p_free_2: "精選 5 個高點擊開頭鉤子模板", p_free_3: "免註冊，點擊立即下載 ZIP", p_free_btn: "免費下載試用版 (.zip)",
+        p_pro_badge: "v2.0 雙語旗艦版 ・ 早鳥價", p_pro_title: "完整變現工具包 Pro", p_pro_unit: "USD（一次性買斷）",
+        p_pro_1: "完整英文版 + 繁體中文版（20 Prompt + 30 Hooks + SOP）", p_pro_2: "Notion / Excel 14 天排程表（中／英兩版 CSV）", p_pro_3: "Bonus：GitHub Actions + Python 自動發文套件 ($0 託管)", p_pro_4: "Bonus：30 天 $100/Mo 營收與轉換率追蹤表", p_pro_5: "終身使用 ＋ 未來 v2.x 免費更新", p_pro_btn: "立即購買完整工具包 ($12 USD) →",
+        sec_faq: "常見問題 FAQ",
+        faq1_q: "Q1：我現在幾乎沒有粉絲，這套工具包適合我嗎？", faq1_a: "非常適合。整套系統專為「零粉絲起步」設計——先建立低門檻數位產品，再用穩定內容與自動發文導流，每月只需賣出 9 份就能達到 $100 美金。",
+        faq2_q: "Q2：裡面有包含英文版嗎？", faq2_a: "有！v2.0 內含完整的 English Edition 與繁體中文版（zh-TW），無論你想經營台灣市場還是全球英文市場都能直接套用。",
+        faq3_q: "Q3：需要付費訂閱特定 AI 工具才能用嗎？", faq3_a: "不需要。所有 Prompt 皆支援免費版的 Gemini、ChatGPT 或 Claude，GitHub Actions 自動發文也是使用免費額度即可運行。"
+      },
+      en: {
+        nav_articles: "Free Guides", nav_calc: "ROI Calculator", nav_pricing: "Get Toolkit",
+        hero_badge: "v2.0 Bilingual Edition ・ Includes GitHub Actions Auto-Publisher",
+        hero_title: "Make Your $100/Month AI Stack<br />Pay for Itself Automatically",
+        hero_sub: "No 100k followers or on-camera videos required. Get 20 battle-tested AI prompts, 30 viral hooks, Notion CSVs, plus a $0-hosting Python + GitHub Actions auto-publishing kit (EN & 繁體中文 included).",
+        hero_cta_buy: "Get Full Toolkit ($12 USD) →", hero_cta_free: "Download Free Starter (.zip)",
+        stat_1: "Full English & Traditional Chinese Editions", stat_2: "Battle-Tested Prompts + Viral Hook Library", stat_3: "Bonus Dev.to / X / Threads Auto-Publisher",
+        sec_articles: "Free Practical Guides",
+        art1_meta: "Blueprint ・ 4 min read", art1_title: "How to Earn Back Your $100/Mo AI Subscriptions with Content", art1_desc: "The exact 9-sales/month math, painkiller micro-product design, and non-salesy conversion funnel.",
+        art2_meta: "AI Workflow ・ 4 min read", art2_title: "Stop Publishing Robotic AI Posts: 5 Workflows That Save 3 Hours/Day", art2_desc: "Pain-point ideation, voice-to-article drafting, De-AI editing prompts, and 1-to-5 content repurposing.",
+        art3_meta: "Launch Guide ・ 5 min read", art3_title: "Ship Your First Digital Product in 7 Days (With Zero Audience)", art3_desc: "Why you should build the store before chasing followers, plus a 7-day Gumroad launch checklist.",
+        sec_calc: "Interactive $100/Month Revenue Calculator", calc_price_lbl: "Product Price", calc_conv_lbl: "Conversion Rate",
+        sec_inside: "What's Inside the v2.0 Toolkit? (6 Complete Modules)",
+        m1_t: "01. 20 Battle-Tested AI Prompts (EN + 繁中)", m1_d: "Covers pain-point mining, De-AI humanizer editing, 1-to-5 repurposing, short video scripts & Gumroad sales copy.",
+        m2_t: "02. 30 Proven Viral Hooks (EN + 繁中)", m2_d: "Contrarian, concrete numbers, pain-point callouts, checklists & story curiosity gaps to boost first-3-second CTR.",
+        m3_t: "03. 4-Hour/Week Solo Creator SOP (EN + 繁中)", m3_d: "Turn 1 Saturday article into 5 social posts, 2 faceless short clips, and 1 newsletter without burning out.",
+        m4_t: "04. 14-Day Notion / Excel Content Calendar", m4_d: "One-click importable CSV templates (both EN & ZH versions) pre-filled with funnel stages, platforms & CTAs.",
+        m5_t: "05. [Bonus] GitHub Actions Auto-Publisher Kit", m5_d: "Working Python scripts + GitHub Actions cron workflow to auto-publish daily to Dev.to, X, and Threads at $0 hosting cost.",
+        m6_t: "06. [Bonus] 30-Day Monetization Tracker CSV", m6_d: "Track impressions, clicks, CTR, free downloads, paid sales, and your $100/mo milestone in Notion or Sheets.",
+        sec_pricing: "Choose Your Starting Plan",
+        p_free_badge: "Zero-Risk Preview", p_free_title: "Free Starter Pack", p_free_1: "3 core AI creator prompts", p_free_2: "5 high-CTR opening hook templates", p_free_3: "Instant ZIP download, no signup", p_free_btn: "Download Free Starter (.zip)",
+        p_pro_badge: "v2.0 Bilingual Pro ・ Early Bird", p_pro_title: "Complete Creator Toolkit Pro", p_pro_unit: "USD (One-time payment)",
+        p_pro_1: "Full English + Traditional Chinese Editions (20 Prompts + 30 Hooks + SOP)", p_pro_2: "14-Day Notion / Excel Content Calendar CSVs (EN + ZH)", p_pro_3: "Bonus: GitHub Actions + Python Auto-Publisher ($0 hosting)", p_pro_4: "Bonus: 30-Day $100/Mo Revenue & Funnel Tracker CSV", p_pro_5: "Lifetime access + free v2.x updates", p_pro_btn: "Buy Complete Toolkit ($12 USD) →",
+        sec_faq: "Frequently Asked Questions",
+        faq1_q: "Q1: Does this work if I have almost zero followers?", faq1_a: "Yes. The entire system is built for starting from zero—launch a $12 micro-product first, then let consistent content and automated distribution bring 9 sales/month.",
+        faq2_q: "Q2: Are both English and Traditional Chinese included?", faq2_a: "Yes! v2.0 includes full English (en/) and Traditional Chinese (zh-TW/) folders so you can target global or local audiences.",
+        faq3_q: "Q3: Do I need paid AI subscriptions to use these prompts?", faq3_a: "No. Every prompt works on free tiers of Gemini, ChatGPT, and Claude, and the GitHub Actions auto-publisher runs on GitHub's free tier."
+      }
+    };
+
+    let currentLang = 'zh';
+    const priceRange = document.getElementById('priceRange');
+    const convRange = document.getElementById('convRange');
+    const priceVal = document.getElementById('priceVal');
+    const convVal = document.getElementById('convVal');
+    const calcOutput = document.getElementById('calcOutput');
+
+    function updateCalc() {
+      const price = Number(priceRange.value);
+      const conv = Number(convRange.value);
+      priceVal.textContent = price;
+      convVal.textContent = conv.toFixed(1);
+      const sales = Math.ceil(100 / price);
+      const daysPerSale = (30 / sales).toFixed(1);
+      const clicks = Math.ceil(sales / (conv / 100));
+      if (currentLang === 'en') {
+        calcOutput.innerHTML = `You only need <strong>${sales} sales/month</strong> (~1 sale every ${daysPerSale} days), requiring just <strong>${clicks} targeted clicks</strong> to hit $100 USD!`;
+      } else {
+        calcOutput.innerHTML = `每月只需賣出 <strong>${sales} 份</strong>（約每 ${daysPerSale} 天 1 份），僅需 <strong>${clicks} 次</strong> 精準點擊即可達成 $100 USD！`;
+      }
+    }
+
+    function setLang(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hant';
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      const dict = i18n[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+      updateCalc();
+    }
+
+    priceRange.addEventListener('input', updateCalc);
+    convRange.addEventListener('input', updateCalc);
+
+    // Auto-detect via ?lang=en|zh or browser language
+    const params = new URLSearchParams(window.location.search);
+    const urlLang = params.get('lang');
+    if (urlLang === 'en' || urlLang === 'zh') {
+      setLang(urlLang);
+    } else {
+      const navLang = (navigator.language || 'zh').toLowerCase();
+      setLang(navLang.startsWith('zh') ? 'zh' : 'en');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,546 @@
+[
+  {
+    "id": "post-dec09b-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-agentic-overage-250.jpg",
+    "text": "現在每家 AI 寫碼工具官網都寫每月只要 $20 美金\n看起來超親民\n\n結果跑一輪 50 步 Agent 除錯\n把 lockfile 跟兩百行測試 log 全部塞進對話裡反覆燒\n月底帳單直接變成 $250\n\n小機器人還很開心跟我說「老闆我幫你修好一個 typo 了」\n我謝謝你喔 😭"
+  },
+  {
+    "id": "post-dec09b-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "every AI coding tool in Dec 2026: \"$20/mo!\"\n\nalso my credit card statement after one stubborn 40-turn agent debugging loop: \"$248\"\n\nturns out letting an agent re-read package-lock.json and 200 lines of passing pytest logs is basically setting money on fire"
+  },
+  {
+    "id": "post-dec09b-zh-02",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "最近整理了一下自己怎麼把 AI 寫碼的 token 帳單砍掉六成\n\n其實就是三件事\n1. 自動生成 .claudeignore / .cursorignore 擋掉地雷檔\n2. 測試輸出先壓縮 只留報錯那幾行給 AI 看\n3. 算清楚各家 2026 模型價差 不要什麼都叫旗艦模型寫\n\n免費 19 款模型比價計算機放這 不用登入直接算 👇\nhttps://tokens.sysadminplaybook.com/zh-tw/"
+  },
+  {
+    "id": "post-dec09b-en-02",
+    "lang": "en",
+    "type": "conversion",
+    "text": "AI made building an MVP take 4 days. marketing is still the real boss fight.\n\nripped out my $99/mo martech stack and moved to $0 GitHub Actions + static pSEO.\n\nlive 19-model cost calculator:\nhttps://tokens.sysadminplaybook.com/\n\n$12 starter kit:\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-dec10-zh-01",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "image_url": "{{SITE_URL}}memes/meme-tokencostlab-finops.jpg",
+    "text": "最近發現一堆開發者寫 side project 都在裸奔燒 API 帳單\n輸出 token 貴到輸入的 5 倍還沒開 Prompt Caching\n\n我直接做了一個免費免登入的 2026 AI API 費用計算機（19 款模型一次比價＋中英文 Token 計數）\nhttps://sysadminplaybook.com/zh-tw/\n\n順手把分層路由省錢程式碼跟 FinOps 追蹤表包成 $15 買斷工具包 省一次帳單就回本 👇\nhttps://chengyu5.gumroad.com/l/utjgr"
+  },
+  {
+    "id": "post-dec10-en-01",
+    "lang": "en",
+    "type": "conversion",
+    "text": "most solo devs overpay 70% on LLM APIs by skipping prompt caching & tiered routing\n\nfree 19-model 2026 calculator (no login):\nhttps://sysadminplaybook.com/\n\nwant the Node.js router + FinOps CSV kit ($15)?\nhttps://chengyu5.gumroad.com/l/utjgr"
+  },
+  {
+    "id": "post-dec10-zh-02",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "image_url": "{{SITE_URL}}memes/meme-pseo-engine-122pages.jpg",
+    "text": "其實做被動收入 SEO 站真的不用碰複雜框架\n我用零依賴 Node.js 寫了一套腳本 2 秒直接生出 122 頁英中雙語靜態頁 掛 GitHub Pages 主機費 $0\n\n線上範例長這樣：\nhttps://sysadminplaybook.com/\n\n把這套一鍵生成引擎（含 sitemap/JSON-LD/廣告與導購槽）打包成 $24 模板 換掉 JSON 就能開任何賽道 👇\nhttps://chengyu5.gumroad.com/l/ozvgvz"
+  },
+  {
+    "id": "post-dec10-en-02",
+    "lang": "en",
+    "type": "conversion",
+    "text": "zero npm deps, 1 Node script -> 122 bilingual static SEO pages in 2s on $0 GitHub Pages\n\nlive demo:\nhttps://sysadminplaybook.com/\n\ngrab the reusable pSEO engine (JSON-LD, hreflang, AdSense/Gumroad slots) for $24:\nhttps://chengyu5.gumroad.com/l/ozvgvz"
+  },
+  {
+    "id": "post-dec09-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-pqc-bill-panic.jpg",
+    "text": "這週看到 OpenAI 跟 Anthropic 居然罕見聯手 宣布提前升級抗量子加密\n新聞寫得超像科幻大片\n\n結果我低頭看自己每個月的 AI 訂閱帳單\n哈佛數據說一堆人撐不到一年就退訂\n\n比起量子電腦破解密碼\n我比較怕下個月信用卡帳單先破解我的存款餘額 😂"
+  },
+  {
+    "id": "post-dec09-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "OpenAI and Anthropic actually teamed up this week to rush post-quantum encryption before 2027\n\nmeanwhile Harvard data says 55-80% of users cancel their AI subs within a year\n\nforget quantum hackers cracking my keys, my $200/mo AI stack is cracking my bank account first"
+  },
+  {
+    "id": "post-dec09-zh-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-gemini4-live-voice.jpg",
+    "text": "Google 剛推 Gemini 4 Live 語音延遲壓到 0.39 秒以下 講話幾乎零卡頓\n實測完覺得超猛\n\n但下一秒看到 Anthropic 上市財報半年燒掉快 90 億美金算力\n突然清醒 這些錢最後還不都是從我們訂閱費裡收回來\n\n果然 $0 免費 GitHub Actions 腳本才是永遠的神 🫠"
+  },
+  {
+    "id": "post-dec09-en-02",
+    "lang": "en",
+    "type": "conversion",
+    "text": "Anthropic's IPO filings showed ~$9B burned on compute in 6 months—no wonder AI plans keep creeping toward $100-$200/mo\n\nI zipped my de-AI prompts + $0 GitHub Actions auto-poster into a $12 one-time kit so 9 sales/mo pays the bill 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec06-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-grok-build-rename.jpg",
+    "text": "早上打開電腦差點以為自己裝錯軟體\nCursor 居然真的直接更名成 Grok Build 了 連 @Cursor 都變 @Build\n\n突然覺得 2026 當獨立開發者超像租屋族\n每天醒來都要先確認房東今天有沒有把大門鎖換掉\n\n果然 Prompt 跟自動發文腳本全部存成純文字放自己 Git 裡最安心 🫠"
+  },
+  {
+    "id": "post-dec06-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "woke up to see Cursor officially rebranded to Grok Build and @Cursor handles flipping to @Build\n\nbeing a solo dev in 2026 feels like renting an apartment where the landlord changes the front door locks every Tuesday\n\nkeeping all my prompts and scripts as plain Git files forever"
+  },
+  {
+    "id": "post-dec06-zh-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-promo-expired-2x.jpg",
+    "text": "12 月 1 號促銷一到期 Gemini 4 API 直接漲價翻倍\n結果隔壁 Amazon Ergo 跟 Step 5 反而殺到 1 美金\n\n現在寫程式前都要先靈魂拷問自己\n這個小 bug 值得我燒頂級模型額度嗎\n還是寫個 $0 免費 Python 腳本跑完就好 😂"
+  },
+  {
+    "id": "post-dec06-en-02",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "Dec 1 hit and Gemini 4 API promos expired—rates literally doubled overnight to $4/$20\n\nmeanwhile open-weight models like Amazon Ergo are $1/$3 and plain Python on GitHub Actions is $0\n\nstop burning frontier tokens to format Markdown and run cron jobs"
+  },
+  {
+    "id": "post-dec06-zh-03",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "12 月 API 漲價翻倍加上各大 IDE 狂改名改方案\n最近超多獨立開發者開始把工作流搬回純文字跟免費腳本\n\n我把平常自己在跑的去 AI 味 Prompt 跟 $0 GitHub Actions 自動發文腳本直接包成 $12 買斷小工具包\n不收月租 一個月賣 9 份就能讓主力 AI 自己付房租\n\n免費試用包跟 $100/月 試算機放這 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec06-en-03",
+    "lang": "en",
+    "type": "conversion",
+    "text": "API prices doubled Dec 1 and IDE tiers keep shifting\n\nso I moved my workflow to plain Git files + $0 GitHub Actions and zipped it into a $12 one-time kit—9 sales/mo pays my AI bill\n\nfree starter pack + $100/mo calculator 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec07-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-anthropic-ipo-bill.jpg",
+    "text": "看到 Anthropic 上市還火速納入那斯達克 100 真心替他們開心\n\n但轉頭看自己信用卡帳單整個笑不出來\nClaude Max 要一百美金 Copilot 也開始算 AI 點數\n幾個工具疊一疊根本在幫矽谷大佬繳房貸\n\n決定大掃除只留一個主力 AI\n其他排程全部丟給免費 Python 腳本跑 🫠"
+  },
+  {
+    "id": "post-dec07-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "Anthropic IPO'd and got fast-tracked into the Nasdaq 100 this month\n\ncongrats to them, meanwhile my solo dev card bill just hit enterprise IT levels between Claude Max and Copilot AI Credits\n\ntime to cancel backup subs and keep one brain + $0 Python scripts"
+  },
+  {
+    "id": "post-dec07-zh-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-muse-charm-299.jpg",
+    "text": "這週脆上兩大奇觀同時發生\n\n一邊是祖克柏推 $299 美金 AI 吊飾\nOpenAI 還出到月繳 $500 美金的頂規方案\n另一邊大家為了省幾千塊狂搶 Google AI Pro 年繳半價跟 5TB 空間\n\n有種邊吃吐司邊看太空船發射的荒謬感 😂"
+  },
+  {
+    "id": "post-dec07-en-02",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "OpenAI has a $500/mo Pro tier now and Meta is pitching a $299 AI pendant\n\nmeanwhile half my timeline is hunting 50% off cloud storage coupons to save $30 a year\n\n2026 tech economy in a nutshell—glad my auto-poster runs on $0 GitHub Actions"
+  },
+  {
+    "id": "post-dec07-zh-03",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "現在寫程式跟做內容真的不能再無腦亂訂工具了\n從 $20 吃到飽一路捲到點數制跟 $200 頂規方案\n帳單越疊越厚\n\n我乾脆把平常在用的去 AI 味 Prompt 跟 $0 GitHub Actions 自動發文腳本打包成 $12 買斷小工具包\n不收月費 一個月賣 9 份就能讓主力 AI 自己付房租\n\n免費試用包跟 $100/月 試算機放這 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec07-en-03",
+    "lang": "en",
+    "type": "conversion",
+    "text": "between $100-$200 AI tiers and credit meters, solo dev bills are getting wild\n\nso I zipped my de-AI prompts + $0 GitHub Actions auto-poster into a $12 one-time kit—9 sales/mo pays the bill\n\nfree starter pack 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec08-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "text": "最近看獨立開發者圈風向整個大反轉\n\n去年大家都在炫耀自己串了十幾個 AI 工具\n這週大家都在炫耀自己剛退訂了十個 SaaS\n然後花一個下午用一百行 Python 自己重寫\n\n原來所謂的 AI 時代\n就是拿 AI 幫自己省下每個月亂繳的智商稅 😂"
+  },
+  {
+    "id": "post-dec08-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "indie dev feeds flipped overnight\n\nlast year everyone bragged about stacking 12 AI SaaS tools\nthis week everyone's bragging about canceling 10 of them and rebuilding the stack in 120 lines of Python\n\nturns out \"AI rebuild\" just means firing your $29/mo dashboards"
+  },
+  {
+    "id": "post-dec08-zh-02",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "現在每個月光主力 AI 訂閱就要噴掉一兩千塊\n真的沒人想再多背一個 $19/月 的小工具月租費了\n\n所以我乾脆把自己在跑的去 AI 味 Prompt 跟 $0 GitHub Actions 自動腳本包成 $12 買斷小包\n一個月賣 9 份就能讓主力 AI 自己付房租\n\n免費試用包跟 $100/月 試算機放這 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec08-en-02",
+    "lang": "en",
+    "type": "conversion",
+    "text": "nobody wants another $19/mo AI wrapper when coding plans already cost $100+\n\npeople will gladly pay $12 once for working prompts + $0 GitHub Actions scripts—9 sales/mo covers your AI bill\n\nfree starter pack 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec05-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-byok-taxi-meter.jpg",
+    "text": "想說省錢把 AI 訂閱換成 BYOK 自己接 API 用多少算多少\n\n結果下午跑個終端機 Agent 幫我修一個小 bug\n眼睜睜看著右上角費用像計程車夜間加成一樣狂跳 14 美金\n\n嚇到直接把視窗關掉\n現在覺得一個月 $20 吃到飽根本做慈善 😂"
+  },
+  {
+    "id": "post-dec05-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "switched from a $20 AI plan to BYOK API so I could \"only pay for what I use\"\n\nwatched my terminal agent rack up $14 in one afternoon fixing a typo like a Tokyo taxi meter in rush hour\n\nguess I'm routing grunt work to cheap scripts and saving frontier tokens for real bugs"
+  },
+  {
+    "id": "post-dec05-zh-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-sunday-sub-cleanup.jpg",
+    "text": "週末做了一次殘酷的訂閱大掃除\n規則超簡單 14 天沒打開過的工具全部直接退訂\n\n一清點才發現我訂了五個不同名字的 AI 工具\n結果裡面八成功能都是拿同一個大模型套殼\n\n全砍完只留一個主力 AI 加免費自動腳本\n瞬間覺得每個月幫自己加薪三千塊 🫠"
+  },
+  {
+    "id": "post-dec05-en-02",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "did the Sunday night subscription audit and realized 80% of my paid AI tools are just $20/mo wrappers around the same LLM I already pay for\n\ncanceled everything I hadn't opened in 14 days\n\nturns out a Git folder of prompts + free GitHub Actions beats 5 dashboards"
+  },
+  {
+    "id": "post-dec05-zh-03",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "年底真的太多人在退訂 $19/月 的 AI 套殼小工具了\n\n老實說大家不是不想花錢買效率\n只是受夠每多一個小功能就要多背一條月租費\n\n我後來把平常在用的去 AI 味 Prompt 跟 $0 自動發文腳本直接包成 $12 買斷小包\n一個月賣 9 份就能讓主力 AI 自己付房租\n\n免費試用包跟 $100/月 試算機放這 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec05-en-03",
+    "lang": "en",
+    "type": "conversion",
+    "text": "tired of paying $100/mo for AI coding tiers while making $0 back\n\nso I built a $12 one-time dev toolkit + $0 GitHub Actions auto-poster—9 sales/mo wipes out the bill\n\nfree starter pack + $100/mo calculator 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec04-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-saas-cancel-wave.jpg",
+    "text": "剛對完十二月帳單整個背脊發涼\n\n二十美金一個 AI\n十九美金一個排程工具\n二十九美金一個網頁產生器\n不知不覺被十幾個小額訂閱凌遲到每個月破六千塊\n\n這週直接氣到全部按取消\n乾脆週末開終端機自己寫腳本跑免費額度算了 😂"
+  },
+  {
+    "id": "post-dec04-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "checked my bank statement and realized my \"lean solo project\" is dying by a thousand $20 subscriptions\n\ncanceled 5 micro-SaaS tools this week and replaced them with 150 lines of Python on GitHub Actions\n\nturns out I didn't need a $29/mo dashboard to run a cron job"
+  },
+  {
+    "id": "post-dec04-zh-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-ultra-tier-css.jpg",
+    "text": "現在 AI 訂閱已經捲到每月一百、兩百美金一檔\n\n但我這週花最多超強 Agent 額度做的事\n是叫它幫我把一個按鈕往左移兩個 pixel\n跟把三行抱怨改成禮貌的週報\n\n有種請 NASA 火箭工程師來幫我鎖 IKEA 螺絲的感覺 🤡"
+  },
+  {
+    "id": "post-dec04-en-02",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "API token prices dropped 50-80% this year and somehow we're still paying for $100-$200/mo Ultra AI tiers\n\njust watched a frontier reasoning agent burn premium credits to move a CSS button 2 pixels to the left\n\npeak 2026 engineering"
+  },
+  {
+    "id": "post-dec04-zh-03",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "年底看到超多獨立開發者在退訂各種 $19/月 的 AI 套殼小工具\n\n老實說大家不是不想花錢\n是不想再幫每個小功能多繳一份月租費\n\n我後來把自己的去 AI 味 Prompt 跟 $0 自動發文腳本直接包成 $12 買斷小工具包\n一個月賣 9 份就能讓主力 AI 自己付房租\n\n免費試用包跟 $100/月 試算機我都放這 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec04-en-03",
+    "lang": "en",
+    "type": "conversion",
+    "text": "nobody wants another $19/mo AI wrapper anymore\n\npeople will gladly pay $12 once to skip a weekend of reading API docs though\n\nzipped up my prompts + $0 GitHub Actions auto-poster—9 sales/mo pays my AI bill\n\nfree starter pack 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec03-zh-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-ai-bill.jpg",
+    "text": "OpenAI 把 ChatGPT 跟 Codex 併成共用額度真的超狠\n\n我早上只是叫背景 Agent 幫我重構兩個檔案\n去泡個咖啡回來\n這個月的聊天額度直接蒸發一半\n\n現在連問它今天晚餐吃什麼都要省著點問 😂"
+  },
+  {
+    "id": "post-dec03-en-01",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "left a coding agent running on a \"quick\" refactor while I grabbed coffee\n\ncame back and it ate half my shared ChatGPT + Codex quota for the month\n\nguess I'm writing my own for-loops like a caveman until January"
+  },
+  {
+    "id": "post-dec03-zh-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-billionaire-ide.jpg",
+    "text": "看這週 OpenAI 跟 SpaceX 一下說 Cursor 要斷供一下又火速和解\n\n突然覺得獨立開發者好卑微\n矽谷大佬吵個架\n我們半夜寫 side project 差點直接停電\n\n果然 Prompt 跟發文腳本還是全部存進自己 Git 裡最安心 🫠"
+  },
+  {
+    "id": "post-dec03-en-02",
+    "lang": "en",
+    "type": "irony-no-link",
+    "text": "watching OpenAI and SpaceX almost cut off Cursor models then reverse it in the same week\n\nnothing builds character like waking up and checking if two billionaires broke your IDE\n\nkeeping all my prompts and scripts as plain Git files forever"
+  },
+  {
+    "id": "post-dec03-zh-03",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "以前每月 $20 美金 AI 吃到飽真的回不去了\n現在 Cursor 第三方模型另外算 API\n隨便疊一疊每個月跟繳房租一樣痛\n\n後來乾脆把平常寫好的 Prompt 跟自動發文腳本包成一份 $12 小工具包\n一個月賣 9 份就讓 AI 自己付房租\n\n免費試用包跟計算機我都放這了 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-dec03-en-03",
+    "lang": "en",
+    "type": "conversion",
+    "text": "between tiered Cursor plans and shared agent quotas my AI bill basically became a second rent\n\nso I zipped up my prompts + $0 GitHub Actions auto-poster into a $12 kit\n9 sales/mo and the stack pays for itself\n\nfree starter pack 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-vibe-01",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-ai-bill.jpg",
+    "text": "老闆說導入 AI 之後大家會更輕鬆\n結果現在我每天自己花錢訂閱三個 AI\n把原本一天的工作壓縮成兩小時做完\n\n然後剩下的六小時\n拿來做主管臨時塞過來的新工作\n\n謝謝科技進步\n讓我用自己的信用卡幫公司提效 🤡"
+  },
+  {
+    "id": "post-vibe-02",
+    "lang": "zh-TW",
+    "type": "irony-no-link",
+    "text": "十二月到了滑脆看到大家都在做年度回顧\n\n我的 2026 年度成就\n1. 沒離職\n2. 沒把老闆封鎖\n3. 信用卡帳單還在可控範圍\n\n年初說好要存第一桶金\n現在只存了一堆待看書單跟沒打開過的線上課\n算了活著就是一種勝利"
+  },
+  {
+    "id": "post-hot-01",
+    "lang": "zh-TW",
+    "type": "trending-no-link",
+    "text": "聽說勞動部這個月要公布「企業 AI 指引」了，因為越來越多公司開始拿 AI 篩履歷、甚至輔助打考績。\n\n老實說蠻微妙的：我們上班用 AI 寫週報，主管用 AI 讀週報再評分，最後人類只負責按送出 😂\n\n大家能接受自己的年終考績有一部分是 AI 算的嗎？"
+  },
+  {
+    "id": "post-hot-02",
+    "lang": "zh-TW",
+    "type": "trending-no-link",
+    "text": "12 月一到，AI 工具集體調價真的很有感——Cursor 改成多層級計費、Gemini 4 API 也從 12/1 起正式翻倍。\n\n以前每月 $20 美金無痛刷卡，現在認真跑工作流疊一疊輕鬆破 NT$3,000/月。\n\n好奇大家現在只留哪 1–2 套主力 AI？有沒有已經開始大砍訂閱的？"
+  },
+  {
+    "id": "post-hot-03",
+    "lang": "zh-TW",
+    "type": "trending-no-link",
+    "text": "一轉眼就 12 月了，今年到底過了什麼 🫠\n\n年底公司開始打考績、新聞天天在講 AI 會取代初階白領，結果回頭一看，今年完成度最高的目標居然是「買了一堆 AI 訂閱跟線上課」。\n\n不許滑走，今年剩最後 28 天，你最想逼自己完成的一件小事是什麼？"
+  },
+  {
+    "id": "post-life-01",
+    "lang": "zh-TW",
+    "type": "lifestyle-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-midnight-dev.jpg",
+    "text": "白天開會開到靈魂出竅\n結果半夜十二點搞自己的小東西\n精神好得跟灌了三杯大冰美一樣\n\n明明明天還要早起\n手就是停不下來 😂"
+  },
+  {
+    "id": "post-life-02",
+    "lang": "zh-TW",
+    "type": "lifestyle-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-sub-coffee.jpg",
+    "text": "剛對完帳單整個醒了\n我每個月付給 AI 的訂閱費\n竟然已經比我每天喝的超商美式還貴\n\n以前覺得 20 美金還好\n不知不覺疊成固定房租\n有人最近也在偷偷退訂嗎"
+  },
+  {
+    "id": "post-life-03",
+    "lang": "zh-TW",
+    "type": "lifestyle-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-procrastinate.jpg",
+    "text": "18:30 下班前\n今晚我要回家寫文章搞副業當自律超人\n\n20:00 吃飽飯\n先滑一下手機消化個十分鐘\n\n22:30\n算了明天再開始 🫠\n\n後來規定自己每天只做 15 分鐘\n反而真的動得起來"
+  },
+  {
+    "id": "post-life-04",
+    "lang": "zh-TW",
+    "type": "lifestyle-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-shower-idea.jpg",
+    "text": "好奇大家靈感都啥時來\n\n我正經八百坐書桌前一個字都擠不出來\n結果洗澡洗到一半或擠捷運的時候\n想法跟解 bug 方向突然全部砸下來\n\n現在手機裡全是亂講的語音備忘錄 😂"
+  },
+  {
+    "id": "post-life-05",
+    "lang": "zh-TW",
+    "type": "lifestyle-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-auto-bliss.jpg",
+    "text": "今天最爽的小事不是賺多少錢\n而是花了一小時把每天都要手動複製貼上的鳥事改成自動跑\n\n雖然一天只省五分鐘\n但那種以後再也不用管它的清爽感\n真的超療癒"
+  },
+  {
+    "id": "post-life-06",
+    "lang": "zh-TW",
+    "type": "lifestyle-no-link",
+    "text": "週末早上點一杯拿鐵\n戴上耳機專心搞兩小時自己的小東西\n真的是整週最像為自己而活的時候\n\n不用回工作訊息也不用看誰臉色\n哪怕只多寫完一篇筆記心情都很好"
+  },
+  {
+    "id": "post-01",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "算完帳才發現自己每個月花兩三千在訂 AI\n結果一毛錢都沒賺回來\n\n後來算了一筆最笨的帳\n一份 $12 美金的小工具包\n一個月只要賣出 9 份就超過 $100 美金\n平均三天賣一份而已\n\n我把整套拆解跟免費試用包都放這了 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-02",
+    "lang": "en",
+    "type": "conversion",
+    "text": "Paying $100/mo for AI subscriptions? Make them pay for themselves.\n\nSimple math:\n• 1 practical $12 digital toolkit\n• 9 sales/month = $108/mo\n• No 100k followers needed.\n\nGrab the free starter prompts + full bilingual kit 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-03",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "滑脆看到這四個詞我就直接滑走了\n\n在這個數位時代\n值得注意的是\n總而言之\n不容忽視\n\n拜託發文前多加一句指令\n把這些官腔全刪掉 改用跟朋友嘴砲的語氣重寫\n真的差超多"
+  },
+  {
+    "id": "post-04",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "Instant giveaway a post was lazily AI-written:\n\n❌ \"In today's fast-paced digital landscape...\"\n❌ \"It is worth noting...\"\n❌ \"Game-changer\"\n❌ \"In conclusion...\"\n\nFix: Ban those phrases, cap paragraphs at 3 lines & use real numbers.\n\nWhat's your #1 most hated AI cliché?"
+  },
+  {
+    "id": "post-05",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "認真好奇問一下\n大家現在一個月花在 AI 訂閱費大概多少台幣\n\nChatGPT Claude Gemini Cursor 隨便點一點\n我前陣子對帳嚇到已經破三千了\n才逼自己搞個小副業把訂閱費賺回來 😂"
+  },
+  {
+    "id": "post-06",
+    "lang": "en",
+    "type": "engagement-no-link",
+    "text": "Honest question for builders:\nHow much are you spending per month on AI subscriptions + API credits right now?\n\nOnce mine crossed $100/mo, I made a rule: I have to ship something that earns it back.\n\nCurious what everyone else's monthly AI bill looks like 👇"
+  },
+  {
+    "id": "post-07",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "下班已經累得跟狗一樣\n千萬不要妄想每天從零寫新文章\n\n我現在偷懶改用一魚五吃\n週末寫一篇長文\n順手拆成幾篇短文\n全部塞進 GitHub Actions 自動排程\n\n一週只動一次腦\n平日下班就能安心躺平"
+  },
+  {
+    "id": "post-08",
+    "lang": "en",
+    "type": "conversion",
+    "text": "I replaced manual daily posting with a $0/mo GitHub Actions pipeline:\n\n• GitHub Pages → Sales hub\n• GitHub Actions → Auto-posts 2x/day to Dev.to, Bluesky & Threads\n• Gumroad → $12 instant ZIP\n\nFull Python scripts + 20 AI prompts + 30 hooks 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-09",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "懶得每天手動複製貼上\n乾脆把發文當成 CI/CD 在跑\n而且伺服器月費 $0\n\nGitHub Pages 放銷售頁\nGitHub Actions 早中晚自動發三個平台\nGumroad 自動收 $12 美金交檔\n\n整套腳本跟 20 組 Prompt 我都打包好了\n懶人想直接抄作業的話放這 👇\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-10",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "saw a dev with 40 followers spend 6 months building a 200-page course\n\nsold 0 copies\n\nhonestly just zip up the scripts and prompts you already use\nsell it for $12 this weekend\n\nnobody wants more content\nwe just want our Sunday afternoon back"
+  },
+  {
+    "id": "post-11",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "發現一件蠻反直覺的事\n\n網路上賣東西大家根本不在乎你寫了幾萬字\n他們只想花點小錢買「打開就能直接照抄省五小時」的懶人包\n\n一份乾淨的 $12 模板清單\n真的比寫了半年的三百頁電子書好賣太多了"
+  },
+  {
+    "id": "post-12",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "my only writing hack that doesn't sound like ChatGPT\n\ndon't type\nopen voice memo and rant for 4 minutes about whatever broke at work today\n\nthen make AI clean up the transcript without adding fake opinions\n\nactually sounds like a human for once"
+  },
+  {
+    "id": "post-13",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "每次開空白文件盯著游標發呆半小時\n最後發現一個超好用的偷懶法\n\n不要打字\n直接開手機語音輸入\n像跟朋友抱怨一樣亂講四分鐘\n\n再把逐字稿丟給 AI 幫你排個版刪贅字\n寫出來的東西才有靈魂 十五分鐘就收工"
+  },
+  {
+    "id": "post-14",
+    "lang": "en",
+    "type": "engagement-no-link",
+    "text": "used to think I needed 10k followers before putting a $12 product in my bio\n\nturns out waiting for 10k followers is just procrastination with a fancier name\n\nif one random rant gets 5k views tomorrow and your bio is empty\nthat momentum is gone by breakfast\n\nchange my mind"
+  },
+  {
+    "id": "post-15",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "text": "好奇大家覺得做副業應該先養到一萬粉再賣東西\n還是零粉絲就先把 $12 小商品掛在主頁\n\n我以前也覺得要先養粉\n現在完全倒戈\n萬一明天哪篇廢文不小心爆了一萬瀏覽\n主頁空空的流量隔天直接蒸發超虧"
+  },
+  {
+    "id": "post-16",
+    "lang": "en",
+    "type": "conversion",
+    "text": "my boss said AI would make work easier\nnow I pay $100/mo out of pocket for AI tools just to finish work faster\n\nso I built a $12 dev kit + $0 GitHub Actions auto-poster to make AI pay its own rent\n\nfree starter pack if you wanna steal it 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-17",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "有時候文寫很認真卻沒人停下來看\n通常不是內容爛 而是第一句太客氣\n\n最近整理了幾個特別容易讓人停下來的開頭\n像直接講大家踩過的坑 或直接攤開算數字\n\n我把 30 個開頭範本跟免費試用包都丟在主頁了\n有需要的自己拿 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-18",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "fastest way to get shadowbanned on every social app\n\ndrop a Gumroad link in literally every single post\n\nlearned that the hard way\nnow I just post normal dev thoughts and only drop a link every 4th post\n\npeople who actually care click your bio anyway"
+  },
+  {
+    "id": "post-19",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "之前剛開始發脆踩過一個大坑\n就是每一篇結尾都硬塞購買連結\n\n結果演算法直接把我當廣告機器人限流\n後來改成平常多發生活跟乾貨\n大概三四篇才輕輕帶一次連結\n\n真有興趣的人其實本來就會自己點主頁看"
+  },
+  {
+    "id": "post-20",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "stopped refreshing my posts to count likes\n\nlikes don't pay my Cursor or API bill\n\nonly numbers that matter when aiming for $100/mo:\nposts shipped\nbio clicks\nfree downloads\nactual sales\n\nway better for my sanity too"
+  },
+  {
+    "id": "post-21",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "以前發完文會一直重整看有幾個讚\n沒人按讚就開始自我懷疑\n\n後來想通了\n按讚又不能拿去付 AI 訂閱費\n真正要看的其實只有主頁有沒有人點、免費包有沒有人下載\n\n心態穩了之後反而比較寫得下去"
+  },
+  {
+    "id": "post-22",
+    "lang": "en",
+    "type": "conversion",
+    "text": "got bored and built a tiny $100/mo revenue calculator on GitHub Pages\n\nturns out I only need 9 sales of a $12 kit to wipe out my AI subscription bill\n\nthrew a free 3-prompt starter ZIP on there too (no email wall) 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-23",
+    "lang": "zh-TW",
+    "type": "conversion",
+    "text": "前幾天無聊寫了一個免費的小工具\n可以拉拉桿算自己一個月要賣幾份小商品\n才能把每個月的 AI 訂閱費賺回來\n\n順便包了 3 組平常最常用的 Prompt 當免費試用包\n不用註冊也不用留 email 可以直接玩 👇\n{{SITE_URL}}"
+  },
+  {
+    "id": "post-24",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "zero desire to buy a ring light and talk to a camera\n\nturns out a 45-second screen recording of your terminal or a before/after prompt with big captions works just fine\n\n15 mins to edit\nzero hair styling required"
+  },
+  {
+    "id": "post-25",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "像我這種社恐上班族根本不想露臉拍片\n\n結果發現其實根本不用買補光燈\n直接螢幕錄影跑 AI 改稿前後對比或排程表\n隨便配個 45 秒口播加大字字幕\n十五分鐘就能剪完一支短影音\n\n省得每次拍照還要先整理頭髮 😂"
+  },
+  {
+    "id": "post-26",
+    "lang": "en",
+    "type": "engagement-no-link",
+    "text": "what was the very first $1 you ever made online that wasn't from a paycheck\n\nmy first $12 Gumroad notification broke my brain in a good way\n\nway more dopamine than a salary deposit tbh"
+  },
+  {
+    "id": "post-27",
+    "lang": "zh-TW",
+    "type": "engagement-no-link",
+    "image_url": "{{SITE_URL}}memes/meme-first-dollar.jpg",
+    "text": "好奇大家人生中在網路上賺到的\n第一筆不是薪水的錢是什麼\n\n不管是接小案、賣二手還是賣出一份 $12 模板\n手機第一次跳出收款通知的那個瞬間\n真的比發薪水還爽 👇"
+  },
+  {
+    "id": "post-28",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "whenever I stare at a blank screen I just ask AI:\n\n\"list 10 annoying problems [my audience] would pay $12 right now to stop dealing with, written in their own rant voice\"\n\n10 seconds later I have two weeks of ideas\nbeats staring at the ceiling"
+  },
+  {
+    "id": "post-29",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "每次不知道要寫什麼我就丟這句給 AI\n\n幫我列出十個 [我的受眾] 願意立刻花三百塊解決的煩惱\n用他們平常抱怨的口氣寫出來\n\n十秒鐘直接生出兩週的靈感\n比自己對著天花板發呆快多了"
+  },
+  {
+    "id": "post-30",
+    "lang": "en",
+    "type": "conversion",
+    "text": "stopped paying $99/mo for marketing SaaS and ran my whole setup on GitHub Actions for $0\n\nbundled my 20 prompts, 30 hooks, CSV trackers, and the exact Python auto-publisher into a $12 kit if you wanna skip the setup weekend 👇\n{{GUMROAD_URL}}"
+  }
+]

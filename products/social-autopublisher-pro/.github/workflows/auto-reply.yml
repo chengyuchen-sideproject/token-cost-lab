@@ -1,0 +1,85 @@
+name: Auto Reply & Engagement (Every 3h)
+
+on:
+  schedule:
+    # 每 3 小時巡檢一次留言與互動（避開整點，保持自然回覆節奏、不會秒回露餡）
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (fetch comments & draft replies without posting)'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  engage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r automation/requirements.txt
+
+      - name: Auto-reply on Bluesky (EN, natural dev voice)
+        continue-on-error: true
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: python automation/reply_bluesky.py
+
+      # Threads Auto-Reply temporarily paused (2026-12-07): Meta OAuthException code 190
+      # Re-enable after completing account verification/appeal on www.threads.com and updating THREADS_ACCESS_TOKEN.
+      # - name: Auto-reply on Threads (zh-TW, casual Taiwanese voice)
+      #   continue-on-error: true
+      #   env:
+      #     THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+      #     THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      #     GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+      #     GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      #     GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      #     OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      #     OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      #     DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+      #   run: python automation/reply_threads.py
+
+      - name: Check Dev.to comments & open reply draft Issues
+        continue-on-error: true
+        env:
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
+          GUMROAD_URL: ${{ secrets.GUMROAD_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: python automation/check_devto_comments.py
+
+      - name: Commit updated replied_state.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add automation/replied_state.json
+          git diff --staged --quiet || git commit -m "chore: update auto-reply state"
+          git push

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "post-01-en",
+    "lang": "en",
+    "type": "value-no-link",
+    "text": "cancelled $99/mo of social scheduling SaaS and moved my entire publishing queue to GitHub Actions + Python for $0/mo\n\nplain JSON in git, 3 cron runs a day, zero lock-in"
+  },
+  {
+    "id": "post-02-en",
+    "lang": "en",
+    "type": "conversion",
+    "text": "built a tiny zero-cost auto-publisher for Dev.to, Bluesky & Threads straight out of a git repo\n\ncheck out the full toolkit here:\n{{GUMROAD_URL}}"
+  },
+  {
+    "id": "post-03-zh",
+    "lang": "zh-TW",
+    "type": "value-no-link",
+    "text": "把每個月快三千塊的行銷排程 SaaS 全部退訂了\n改用 GitHub Actions 加上幾支 Python 腳本每天定時幫我發文章跟短文\n\n主機費直接歸零 內容全存在自己的 git 裡超安心"
+  }
+]

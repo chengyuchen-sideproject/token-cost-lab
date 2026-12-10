@@ -1,5 +1,31 @@
 [
   {
+    "id": "post-dec10-slop-en-01",
+    "lang": "en",
+    "type": "timely",
+    "text": "my coding agent opened a 2,400-line PR with 42 green tests\n\nhalf mocked the payment service and asserted the mock returned True lol\n\nwriting code got 10x faster, reviewing AI test slop got 3x slower\n\nbuilt a zero-dep CLI gate for it:\nhttps://chengyu5.gumroad.com/l/ai-pr-test-slop-guard"
+  },
+  {
+    "id": "post-dec10-cache-en-02",
+    "lang": "en",
+    "type": "timely",
+    "text": "spent a whole Sunday wiring up prompt caching for my agents\n\nchecked the dashboard Wednesday: 0.4% cache hit rate\n\nculprit: I put current UTC timestamp on line 2 of the system prompt, invalidating every token after it\n\ncalculator to sanity check your burn: https://tokens.sysadminplaybook.com/"
+  },
+  {
+    "id": "post-dec10-slop-zh-01",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-test-slop-pr.jpg",
+    "text": "叫 AI 幫忙寫個重構\n10 分鐘後它很得意地開了一個 2400 行的 PR 還附帶 42 個全綠測試\n\n我打開測試檔一看\n裡面把金流跟資料庫全部 MagicMock 掉 最後 assert True 還包 try except pass\n\n現在寫扣快 10 倍 但審這種灌水 Test Slop 慢 3 倍\n乾脆寫了個零依賴腳本掛在 CI 直接幫我擋假測試\nhttps://chengyu5.gumroad.com/l/ai-pr-test-slop-guard"
+  },
+  {
+    "id": "post-dec10-cache-zh-02",
+    "lang": "zh-TW",
+    "type": "timely",
+    "image_url": "{{SITE_URL}}memes/meme-prompt-cache-timestamp.jpg",
+    "text": "週末很認真幫自己的 AI Agent 接了 Prompt Caching\n心想這下 API 帳單可以現省 90% 了超爽\n\n結果今天打開後台看快取命中率\n0.4%\n\n查了半小時才發現我自己在 System Prompt 第 2 行塞了現在時間\nPrefix Cache 只要前面改一個字 後面一萬多個 token 全部重算全額計費\n\n真的謝了自己 順手用免費試算表重算一次帳單\nhttps://tokens.sysadminplaybook.com/"
+  },
+  {
     "id": "post-dec09c-mcp-en-01",
     "lang": "en",
     "type": "irony-no-link",

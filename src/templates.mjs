@@ -89,6 +89,18 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaZh: '入手 pSEO 建站引擎 ($24) →',
       ctaEn: 'Get pSEO Static Engine ($24) →'
     },
+    'ai-pr-review': {
+      key: 'gumroadTestSlopGuardUrl',
+      placement: 'ctx_ai_pr_test_slop_guard',
+      eyebrowZh: '🧪 2026 新品｜AI PR 與 Test Slop 守門員 + 4 堂實戰課',
+      eyebrowEn: '🧪 New Kit + Mini-Course | AI PR & Test Slop Guard',
+      titleZh: '別再合併 AI 生出來的 2,400 行假測試（Test Slop）PR',
+      titleEn: 'Stop Merging 2,400-Line AI PRs Full of Fake assert True Tests',
+      descZh: '零依賴 Python/JS 靜態審計 CLI（0.2 秒、$0 Token）＋GitHub Action PR 留言機器人＋Pre-Commit Hook＋4 堂迷你實戰課與練習題（$19 買斷）。',
+      descEn: 'Zero-dep Python & JS/TS static auditor CLI (0.2s, $0 tokens) + GitHub Action PR commenter + pre-commit hook + 4-lesson mini-course & practice lab ($19 one-time).',
+      ctaZh: '入手 AI PR & Test Slop 守門員 ($19) →',
+      ctaEn: 'Get AI PR & Test Slop Guard Kit ($19) →'
+    },
     finops: {
       key: 'gumroadUpsellUrl',
       placement: 'ctx_finops_kit',

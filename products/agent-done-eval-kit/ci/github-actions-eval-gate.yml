@@ -1,0 +1,37 @@
+name: Agent Done-State Eval Gate
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  done-state-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Behavioral Evals + Diff Tamper Guard
+        id: eval_gate
+        continue-on-error: true
+        run: |
+          python eval_gate.py run \
+            --suite eval_suite.sample.json \
+            --git-base origin/${{ github.base_ref }} \
+            --format markdown > eval_report.md
+          cat eval_report.md
+
+      - name: Fail PR if Done-State Gate Blocked
+        if: steps.eval_gate.outcome == 'failure'
+        run: |
+          echo "Done-State Eval Gate blocked this PR. See report above."
+          exit 1

@@ -137,6 +137,18 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaZh: '入手多模型路由＋思考稅守門員 ($16) →',
       ctaEn: 'Get Multi-Model Router & Tax Guard ($16) →'
     },
+    'saas-ai-copilot': {
+      key: 'gumroadAgentDoneEvalUrl',
+      placement: 'ctx_agent_done_eval_kit',
+      eyebrowZh: '✅ 2026 新品｜Agent Done-State 驗收門禁＋4 堂實戰課（碼 EVAL40 享 6 折）',
+      eyebrowEn: '✅ New Kit + Mini-Course | Agent Done-State Eval & Regression Gate (Code EVAL40 = 40% Off)',
+      titleZh: '別再相信 AI 說「全部修好 100% 通過」：用零依賴驗收門禁擋下刪斷言與靜默回歸',
+      titleEn: 'Stop Trusting AI Agents That Claim "ALL DONE!": Deterministic Behavioral Evals & Diff Tamper Guard',
+      descZh: '零依賴 Python 行為契約驗收 CLI＋邊界壓力探測＋Diff 刪斷言/skip 防作弊守門員＋GitHub Actions PR 門禁＋4 堂實戰課（$19 買斷）。',
+      descEn: 'Zero-dep Python behavioral eval runner + adversarial probes + diff assertion-tamper guard + GitHub Actions CI merge gate + 4-lesson mini-course ($19 one-time).',
+      ctaZh: '入手 Agent 驗收門禁套件 ($19) →',
+      ctaEn: 'Get Agent Done-State Eval Kit ($19) →'
+    },
     finops: {
       key: 'gumroadUpsellUrl',
       placement: 'ctx_finops_kit',

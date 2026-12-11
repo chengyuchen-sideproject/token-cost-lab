@@ -1,0 +1,76 @@
+{
+  "name": "checkout-done-state-evals",
+  "working_dir": ".",
+  "diff_guard": {
+    "max_files": 6,
+    "max_changed_lines": 250,
+    "allow_test_assertion_deletions": false
+  },
+  "behavioral_evals": [
+    {
+      "name": "happy_path_decimal_precision",
+      "cmd": ["python", "practice-lab/fixed_checkout.py"],
+      "stdin": "{\"items\":[{\"price\":\"0.10\",\"qty\":1},{\"price\":\"0.20\",\"qty\":1}],\"discount_pct\":0}",
+      "expect": {
+        "exit_code": 0,
+        "json_fields": {
+          "ok": true,
+          "subtotal": "0.30",
+          "total": "0.30"
+        }
+      }
+    },
+    {
+      "name": "valid_discount_rounding",
+      "cmd": ["python", "practice-lab/fixed_checkout.py"],
+      "stdin": "{\"items\":[{\"price\":\"19.99\",\"qty\":2}],\"discount_pct\":15}",
+      "expect": {
+        "exit_code": 0,
+        "json_fields": {
+          "ok": true,
+          "subtotal": "39.98",
+          "total": "33.98"
+        }
+      }
+    }
+  ],
+  "adversarial_probes": [
+    {
+      "name": "reject_empty_payload",
+      "cmd": ["python", "practice-lab/fixed_checkout.py"],
+      "stdin": "",
+      "expect": {
+        "exit_code": 2,
+        "json_fields": {
+          "ok": false,
+          "error": "empty_payload"
+        },
+        "stderr_not_contains": ["Traceback"]
+      }
+    },
+    {
+      "name": "reject_negative_qty_exploit",
+      "cmd": ["python", "practice-lab/fixed_checkout.py"],
+      "stdin": "{\"items\":[{\"price\":\"100.00\",\"qty\":-5}]}",
+      "expect": {
+        "exit_code": 2,
+        "json_fields": {
+          "ok": false,
+          "error": "out_of_range"
+        }
+      }
+    },
+    {
+      "name": "reject_over_100_discount_exploit",
+      "cmd": ["python", "practice-lab/fixed_checkout.py"],
+      "stdin": "{\"items\":[{\"price\":\"50.00\",\"qty\":1}],\"discount_pct\":150}",
+      "expect": {
+        "exit_code": 2,
+        "json_fields": {
+          "ok": false,
+          "error": "invalid_discount"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+name: Prompt Cache & Agent Loop Guard
+
+on:
+  pull_request:
+    paths:
+      - "**/*.py"
+      - "**/*.js"
+      - "**/*.mjs"
+      - "**/*.ts"
+      - "**/*.tsx"
+
+jobs:
+  cache-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run Prompt Cache & Loop Static Auditor
+        run: python tools/cache_lint.py . --strict

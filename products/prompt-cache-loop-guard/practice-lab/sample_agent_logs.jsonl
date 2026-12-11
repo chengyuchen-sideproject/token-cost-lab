@@ -1,0 +1,12 @@
+{"task_id": "pr-review-101", "model": "claude-sonnet-4-5", "input_tokens": 18500, "cached_input_tokens": 0, "output_tokens": 620, "tool_call": "read_diff"}
+{"task_id": "pr-review-101", "model": "claude-sonnet-4-5", "input_tokens": 21400, "cached_input_tokens": 17000, "output_tokens": 510, "tool_call": "run_lint"}
+{"task_id": "pr-review-101", "model": "claude-sonnet-4-5", "input_tokens": 23100, "cached_input_tokens": 19500, "output_tokens": 440, "tool_call": "post_comment"}
+{"task_id": "bugfix-204", "model": "claude-sonnet-4-5", "input_tokens": 28000, "cached_input_tokens": 0, "output_tokens": 890, "tool_call": "read_file"}
+{"task_id": "bugfix-204", "model": "claude-sonnet-4-5", "input_tokens": 34200, "cached_input_tokens": 0, "output_tokens": 940, "tool_call": "edit_file"}
+{"task_id": "bugfix-204", "model": "claude-sonnet-4-5", "input_tokens": 41500, "cached_input_tokens": 0, "output_tokens": 780, "tool_call": "run_pytest"}
+{"task_id": "bugfix-204", "model": "claude-sonnet-4-5", "input_tokens": 48900, "cached_input_tokens": 0, "output_tokens": 810, "tool_call": "run_pytest"}
+{"task_id": "bugfix-204", "model": "claude-sonnet-4-5", "input_tokens": 56300, "cached_input_tokens": 0, "output_tokens": 860, "tool_call": "run_pytest"}
+{"task_id": "bugfix-204", "model": "claude-sonnet-4-5", "input_tokens": 64000, "cached_input_tokens": 0, "output_tokens": 910, "tool_call": "run_pytest"}
+{"task_id": "bugfix-204", "model": "claude-sonnet-4-5", "input_tokens": 71800, "cached_input_tokens": 0, "output_tokens": 870, "tool_call": "run_pytest"}
+{"task_id": "docs-sync-309", "model": "gpt-5", "input_tokens": 16000, "cached_input_tokens": 13500, "output_tokens": 480, "tool_call": "read_file"}
+{"task_id": "docs-sync-309", "model": "gpt-5", "input_tokens": 17200, "cached_input_tokens": 14800, "output_tokens": 530, "tool_call": "write_file"}

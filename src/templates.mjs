@@ -101,6 +101,30 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaZh: '入手 AI PR & Test Slop 守門員 ($19) →',
       ctaEn: 'Get AI PR & Test Slop Guard Kit ($19) →'
     },
+    'deep-research-reasoning-agent': {
+      key: 'gumroadPromptCacheGuardUrl',
+      placement: 'ctx_prompt_cache_loop_guard',
+      eyebrowZh: '🔥 2026 新品｜Prompt Cache 除錯＋Agent 迴圈防暴衝套件 + 4 堂課（碼 CACHE40 享 6 折）',
+      eyebrowEn: '🔥 New Kit + Mini-Course | Prompt Cache & Agent Loop Guard (Code CACHE40 = 40% Off)',
+      titleZh: '別讓一個時間戳記毀掉 90% 快取折扣，或讓 Agent 迴圈半夜燒掉 $250',
+      titleEn: 'Stop 1 Timestamp Killing 90% Prompt Cache Savings & Halt 30x Agent Retry Loops',
+      descZh: '零依賴 Prompt Cache 靜態掃描 CLI＋API Log 浪費稽核器＋Python/Node.js 預算熔斷器 SDK＋4 堂實戰課與練習題（$17 買斷）。',
+      descEn: 'Zero-dep Prompt Cache static linter + JSONL cache-waste auditor + Python/Node.js AgentBudgetGuard circuit breaker + 4-lesson mini-course ($17 one-time).',
+      ctaZh: '入手 Prompt Cache & Loop 守門員 ($17) →',
+      ctaEn: 'Get Prompt Cache & Loop Guard ($17) →'
+    },
+    'rag-document-qa': {
+      key: 'gumroadPromptCacheGuardUrl',
+      placement: 'ctx_rag_prompt_cache_guard',
+      eyebrowZh: '🔥 RAG 必備｜Prompt Cache 除錯＋Agent 迴圈防暴衝套件（碼 CACHE40 享 6 折）',
+      eyebrowEn: '🔥 Essential for RAG | Prompt Cache & Agent Loop Guard (Code CACHE40 = 40% Off)',
+      titleZh: '把 RAG 檢索文字放錯位置，會讓你白白放棄 90% Prompt Caching 折扣',
+      titleEn: 'Putting Dynamic RAG Chunks Above Static Rules Quietly Kills 90% Cache Discounts',
+      descZh: '零依賴 Prompt Cache 靜態掃描 CLI＋JSONL 快取命中率稽核＋Python/Node.js 預算熔斷器＋4 堂實戰課（$17 買斷）。',
+      descEn: 'Zero-dep Prompt Cache static linter + JSONL cache hit-rate auditor + Python/Node.js budget circuit breaker + 4-lesson mini-course ($17 one-time).',
+      ctaZh: '入手 Prompt Cache & Loop 守門員 ($17) →',
+      ctaEn: 'Get Prompt Cache & Loop Guard ($17) →'
+    },
     finops: {
       key: 'gumroadUpsellUrl',
       placement: 'ctx_finops_kit',

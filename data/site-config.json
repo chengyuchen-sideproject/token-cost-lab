@@ -3,7 +3,7 @@
   "baseUrl": "https://tokens.sysadminplaybook.com",
   "customDomain": "tokens.sysadminplaybook.com",
   "repoUrl": "https://github.com/chengyuchen-sideproject/token-cost-lab",
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "googleSiteVerification": "MksOGQSOo29WL1j4K3M6VUwwc5CZQYJlLibu9N0olkI",
   "usdToTwd": 32.2,
   "monetization": {
@@ -21,6 +21,7 @@
     "gumroadAgenticGuardUrl": "https://chengyu5.gumroad.com/l/agentic-cost-guard",
     "gumroadAgentSecurityUrl": "https://chengyu5.gumroad.com/l/ai-agent-security-mcp-kit",
     "gumroadTestSlopGuardUrl": "https://chengyu5.gumroad.com/l/ai-pr-test-slop-guard",
+    "gumroadPromptCacheGuardUrl": "https://chengyu5.gumroad.com/l/prompt-cache-loop-guard",
     "gumroadSysadminOpsUrl": "https://chengyu5.gumroad.com/l/linux-sysadmin-ops-pack",
     "gumroadAutoPublisherUrl": "https://chengyu5.gumroad.com/l/social-autopublisher-pro",
     "gumroadPwaStarterUrl": "https://chengyu5.gumroad.com/l/offline-pwa-quiz-starter",

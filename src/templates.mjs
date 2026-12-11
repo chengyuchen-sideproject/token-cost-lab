@@ -125,6 +125,18 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaZh: '入手 Prompt Cache & Loop 守門員 ($17) →',
       ctaEn: 'Get Prompt Cache & Loop Guard ($17) →'
     },
+    'customer-support-bot': {
+      key: 'gumroadModelRouterUrl',
+      placement: 'ctx_llm_model_router_kit',
+      eyebrowZh: '🚀 2026 新品｜多模型 3 層路由＋隱藏思考稅守門員 + 4 堂課（碼 ROUTER40 享 6 折）',
+      eyebrowEn: '🚀 New Kit + Mini-Course | LLM Multi-Model Router & Reasoning Tax Guard (Code ROUTER40 = 40% Off)',
+      titleZh: '別再用旗艦思考模型處理簡單問題：3 層自動分流直接砍掉 75% API 帳單',
+      titleEn: 'Stop Paying Frontier Reasoning Tax on Routine Prompts: Cut API Bills up to 75% with 3-Tier Routing',
+      descZh: '零依賴 Python 3 層動態路由器＋隱藏思考 Token 稅稽核器＋預算自動降級熔斷器＋4 堂實戰迷你課程（$16 買斷）。',
+      descEn: 'Zero-dep Python 3-tier dynamic router + hidden reasoning-token tax auditor + automatic budget downgrade breaker + 4-lesson mini-course ($16 one-time).',
+      ctaZh: '入手多模型路由＋思考稅守門員 ($16) →',
+      ctaEn: 'Get Multi-Model Router & Tax Guard ($16) →'
+    },
     finops: {
       key: 'gumroadUpsellUrl',
       placement: 'ctx_finops_kit',

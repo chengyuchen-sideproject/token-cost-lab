@@ -1,0 +1,100 @@
+{
+  "version": "2026.12",
+  "currency": "USD",
+  "default_task_budget_usd": 0.25,
+  "default_max_reasoning_tokens": 2048,
+  "tiers": {
+    "tier1_flash": {
+      "label": "Tier 1 — Fast & Budget",
+      "models": [
+        {
+          "provider": "google",
+          "model": "gemini-3.5-flash-lite",
+          "input_per_1m": 0.10,
+          "output_per_1m": 0.40,
+          "reasoning_multiplier": 1.0,
+          "max_reasoning_tokens": 0
+        },
+        {
+          "provider": "deepseek",
+          "model": "deepseek-v4-chat",
+          "input_per_1m": 0.18,
+          "output_per_1m": 0.55,
+          "reasoning_multiplier": 1.0,
+          "max_reasoning_tokens": 0
+        }
+      ],
+      "use_cases": ["classification", "json_extraction", "log_summary", "file_search", "lint_fix", "translation"]
+    },
+    "tier2_workhorse": {
+      "label": "Tier 2 — Mid-Tier Workhorse",
+      "models": [
+        {
+          "provider": "anthropic",
+          "model": "claude-sonnet-5.5",
+          "input_per_1m": 3.00,
+          "output_per_1m": 15.00,
+          "reasoning_multiplier": 1.0,
+          "max_reasoning_tokens": 1536
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "input_per_1m": 2.50,
+          "output_per_1m": 10.00,
+          "reasoning_multiplier": 1.0,
+          "max_reasoning_tokens": 1536
+        }
+      ],
+      "use_cases": ["feature_edit", "unit_tests", "pr_summary", "sql_query", "multi_file_wiring"]
+    },
+    "tier3_frontier": {
+      "label": "Tier 3 — Frontier + Reasoning Cap",
+      "models": [
+        {
+          "provider": "anthropic",
+          "model": "claude-opus-5.5-thinking",
+          "input_per_1m": 15.00,
+          "output_per_1m": 75.00,
+          "reasoning_multiplier": 1.0,
+          "max_reasoning_tokens": 4096
+        },
+        {
+          "provider": "openai",
+          "model": "gpt-6-pro-reasoning",
+          "input_per_1m": 12.00,
+          "output_per_1m": 60.00,
+          "reasoning_multiplier": 1.0,
+          "max_reasoning_tokens": 4096
+        }
+      ],
+      "use_cases": ["architecture_refactor", "race_condition_debug", "security_audit", "hard_retry_escalation"]
+    }
+  },
+  "scoring": {
+    "tier2_threshold": 3,
+    "tier3_threshold": 7,
+    "tier3_keywords": [
+      "race condition",
+      "deadlock",
+      "distributed",
+      "architecture",
+      "security audit",
+      "cryptography",
+      "memory leak",
+      "migration plan",
+      "root cause"
+    ],
+    "tier1_keywords": [
+      "summarize",
+      "classify",
+      "extract json",
+      "translate",
+      "typo",
+      "semicolon",
+      "format",
+      "lint",
+      "rename"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+name: Context Budget & Anti-Rot Gate
+
+on:
+  pull_request:
+    paths:
+      - "CLAUDE.md"
+      - "AGENTS.md"
+      - "GEMINI.md"
+      - "SPEC.md"
+      - ".cursorrules"
+      - ".cursor/rules/**"
+      - ".github/copilot-instructions.md"
+
+jobs:
+  context-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run Context Engineering Audit
+        run: |
+          python context_audit.py audit --max-total-tokens 4500 --max-file-tokens 2000 --strict

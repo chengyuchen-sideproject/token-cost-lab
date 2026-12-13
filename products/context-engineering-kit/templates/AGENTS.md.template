@@ -1,0 +1,17 @@
+# AGENTS.md — Multi-Agent Scope & Guardrails Template
+
+## Role Boundaries
+- **Planner / Architect**: Reads `SPEC.md` and outputs a 3-to-6 step file-level plan. Does not edit files.
+- **Implementer**: Edits only the files listed in the approved plan (max 5 files per PR).
+- **Verifier**: Runs deterministic test commands and `context_audit.py audit`. Cannot modify test assertions.
+
+## Progressive Disclosure Index
+Do NOT preload these files at session start. Read only when the task matches:
+- Billing / Stripe changes -> `docs/billing-invariants.md`
+- Deployment / Docker -> `docs/deploy-runbook.md`
+- Security / Auth -> `docs/security-boundaries.md`
+
+## Anti-Rot Rules
+1. No dynamic timestamps or random IDs in system/project rule files (preserves prefix caching).
+2. No conflicting `always use X` / `never use X` rules.
+3. Keep `AGENTS.md` under 1,500 tokens.

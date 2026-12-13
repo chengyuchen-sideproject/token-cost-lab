@@ -1,0 +1,23 @@
+# CLAUDE.md — Progressive-Disclosure Project Memory (< 1,200 tokens)
+
+> Keep this file tiny and stable. Never paste dynamic timestamps or full code dumps here—they bust your 90% prefix prompt cache and dilute attention.
+
+## 1. Architecture Map (Pointers, Not Dumps)
+- `src/core/` — Pure domain logic (zero network I/O)
+- `src/api/` — HTTP handlers & validation schemas
+- `docs/architecture.md` — Read ONLY when changing database schema or auth flow
+- `docs/style-guide.md` — Read ONLY when editing UI components
+
+## 2. Hard Invariants
+- All money calculations use integer cents or `Decimal`; never raw floats.
+- Every bug fix requires a regression test that fails before the fix.
+- Never commit `.env`, API keys, or hardcoded secrets.
+- Never delete or skip existing tests to make CI pass.
+
+## 3. Verification Commands
+- Unit tests: `npm test` (or `python -m unittest discover`)
+- Lint/Typecheck: `npm run check`
+
+## 4. Context Hygiene Protocol
+- If a thread exceeds 20 turns or 60k tokens, run `python context_audit.py snapshot` and open a fresh session with `SESSION_STATE.md`.
+- Fetch large logs or docs via CLI slices (`head`/`Select-Object -First 80`) instead of pasting 500-line dumps.

@@ -66,16 +66,16 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaEn: 'Get AI Agent Security & MCP Kit ($14) →'
     },
     'token-counter': {
-      key: 'gumroadAgenticGuardUrl',
-      placement: 'ctx_token_counter_cost_guard',
-      eyebrowZh: '✂️ Agentic Coding 省錢防線',
-      eyebrowEn: '✂️ Agentic Coding Cost Guard',
-      titleZh: '把 $20/月 AI 寫碼方案變 $250 超額帳單的迴圈直接砍半',
-      titleEn: 'Cut $20/mo AI Coding Plan Overage Bills by 50%–70%',
-      descZh: '內含實戰版 CLAUDE.md / .cursorrules、Python Context 地雷檔掃描器與測試 Log 壓縮器（$15 買斷，省一次帳單就回本）。',
-      descEn: 'Drop-in CLAUDE.md / .cursorrules + zero-dep Python token-bleed auditor & pytest/npm test output compressor ($15 one-time).',
-      ctaZh: '入手 Agentic 省錢防線 ($15) →',
-      ctaEn: 'Get Agentic Cost Guard ($15) →'
+      key: 'gumroadContextEngUrl',
+      placement: 'ctx_context_engineering_kit',
+      eyebrowZh: '🧠 2026 新品｜Context 工程防衰退套件 + 3 堂實戰課（碼 CTX40 享 6 折）',
+      eyebrowEn: '🧠 New Kit + Mini-Course | Context Engineering & Anti-Rot Auditor (Code CTX40 = 40% Off)',
+      titleZh: '別迷信 1M/10M 無限視窗：用零依賴 CLI 消滅 Context 漂移並把輸入 Token 砍掉 75%',
+      titleEn: 'Beat the 1M-Context Trap: Stop Context Rot & Cut Input Tokens by 75% with Zero-Dep Auditing',
+      descZh: '零依賴 Python Context 膨脹與破快取稽核 CLI＋一鍵 SESSION_STATE.md 斷點快照＋Progressive Disclosure 範本＋3 堂實戰課（$14 買斷）。',
+      descEn: 'Zero-dep Python CLAUDE.md/.cursorrules bloat & cache-buster auditor + 1-command SESSION_STATE.md snapshotter + Progressive Disclosure templates + 3-lesson mini-course ($14 one-time).',
+      ctaZh: '入手 Context 工程防衰退套件 ($14) →',
+      ctaEn: 'Get Context Engineering Kit ($14) →'
     },
     'seo-content-generator': {
       key: 'gumroadEngineUrl',

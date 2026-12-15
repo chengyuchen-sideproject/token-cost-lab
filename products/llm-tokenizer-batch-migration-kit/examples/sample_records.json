@@ -1,0 +1,50 @@
+[
+  {
+    "ticket_id": "TK-1001",
+    "customer_tier": "pro",
+    "region": "TW",
+    "status": "open",
+    "monthly_spend_usd": 49,
+    "message": "我的信用卡在十二月被重複扣款兩次，請幫我確認帳單明細。"
+  },
+  {
+    "ticket_id": "TK-1002",
+    "customer_tier": "starter",
+    "region": "US",
+    "status": "open",
+    "monthly_spend_usd": 19,
+    "message": "Webhook delivery timed out twice when our batch job pushed 500 events."
+  },
+  {
+    "ticket_id": "TK-1003",
+    "customer_tier": "team",
+    "region": "JP",
+    "status": "pending",
+    "monthly_spend_usd": 199,
+    "message": "Could you add CSV export for monthly token usage per workspace?"
+  },
+  {
+    "ticket_id": "TK-1004",
+    "customer_tier": "pro",
+    "region": "TW",
+    "status": "open",
+    "monthly_spend_usd": 49,
+    "message": "Claude 5.5 切換後繁體中文 token 用量突然增加將近 30%，請問有壓縮建議嗎？"
+  },
+  {
+    "ticket_id": "TK-1005",
+    "customer_tier": "free",
+    "region": "DE",
+    "status": "open",
+    "monthly_spend_usd": 0,
+    "message": "Password reset email landed in spam folder after 10 minutes."
+  },
+  {
+    "ticket_id": "TK-1006",
+    "customer_tier": "team",
+    "region": "US",
+    "status": "open",
+    "monthly_spend_usd": 299,
+    "message": "We need to migrate 40k nightly classification calls off OpenAI fine-tuning into Batch API."
+  }
+]

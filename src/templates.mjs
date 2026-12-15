@@ -150,16 +150,16 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaEn: 'Get AI SaaS Margin & Credit Kit ($19) →'
     },
     'batch-translation-pipeline': {
-      key: 'gumroadAgentDoneEvalUrl',
-      placement: 'ctx_agent_done_eval_kit',
-      eyebrowZh: '✅ 2026 新品｜Agent Done-State 驗收門禁＋4 堂實戰課（碼 EVAL40 享 6 折）',
-      eyebrowEn: '✅ New Kit + Mini-Course | Agent Done-State Eval & Regression Gate (Code EVAL40 = 40% Off)',
-      titleZh: '別再相信 AI 說「全部修好 100% 通過」：用零依賴驗收門禁擋下刪斷言與靜默回歸',
-      titleEn: 'Stop Trusting AI Agents That Claim "ALL DONE!": Deterministic Behavioral Evals & Diff Tamper Guard',
-      descZh: '零依賴 Python 行為契約驗收 CLI＋邊界壓力探測＋Diff 刪斷言/skip 防作弊守門員＋GitHub Actions PR 門禁＋4 堂實戰課（$19 買斷）。',
-      descEn: 'Zero-dep Python behavioral eval runner + adversarial probes + diff assertion-tamper guard + GitHub Actions CI merge gate + 4-lesson mini-course ($19 one-time).',
-      ctaZh: '入手 Agent 驗收門禁套件 ($19) →',
-      ctaEn: 'Get Agent Done-State Eval Kit ($19) →'
+      key: 'gumroadTokenizerBatchUrl',
+      placement: 'ctx_llm_tokenizer_batch_kit',
+      eyebrowZh: '🧮 2026 新品｜Tokenizer 隱形稅審計＋50% Batch API 遷移套件 + 5 堂實戰課',
+      eyebrowEn: '🧮 New Kit + Mini-Course | LLM Tokenizer Tax & Batch API Cost-Cut Kit',
+      titleZh: '帳面沒漲價卻多噴 30% Token？用 Payload 瘦身＋50% Batch API 把帳單直接對半砍',
+      titleEn: 'Same List Price, 30% Higher Bill? Cut CJK/JSON Tokenizer Tax & Migrate to 50% Batch APIs',
+      descZh: '零依賴 Python Tokenizer 稅審計器＋JSON 轉 Compact TSV 壓縮器＋OpenAI/Anthropic/Gemini 50% Batch JSONL 產生器＋5 堂實戰課（$19 買斷）。',
+      descEn: 'Zero-dep Python Tokenizer Tax auditor + JSON-to-Compact-TSV slimmer + OpenAI/Anthropic/Gemini 50% Batch JSONL orchestrator + 5-lesson mini-course ($19 one-time).',
+      ctaZh: '入手 Tokenizer 瘦身＋Batch 套件 ($19) →',
+      ctaEn: 'Get Tokenizer & Batch Cost-Cut Kit ($19) →'
     },
     finops: {
       key: 'gumroadUpsellUrl',

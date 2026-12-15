@@ -138,6 +138,18 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaEn: 'Get Multi-Model Router & Tax Guard ($16) →'
     },
     'saas-ai-copilot': {
+      key: 'gumroadSaasMarginUrl',
+      placement: 'ctx_ai_saas_margin_credit_kit',
+      eyebrowZh: '💸 2026 新品｜AI SaaS 毛利保衛與 Credit 計費套件 + 3 堂實戰課',
+      eyebrowEn: '💸 New Kit + Mini-Course | AI SaaS Margin & Credit Metering Kit',
+      titleZh: '別讓 5% 重度用戶把你 $19 吃到飽 AI SaaS 燒到負毛利',
+      titleEn: 'Stop 5% of Power Users Burning $400/mo on Your $19 Unlimited AI SaaS',
+      descZh: '零依賴 Python 成本帳本（含推理/Web Search/Container/1.1x Geo 稅與 2027 漲價壓力測試）＋TypeScript 點數熔斷與自動降級中介層＋3 堂轉制實戰課（$19 買斷）。',
+      descEn: 'Zero-dep Python per-user ledger (reasoning, web search, container mins, 1.1x geo tax & Jan 2027 2x cliff simulator) + TypeScript Credit Guard middleware + 3-lesson migration playbook ($19 one-time).',
+      ctaZh: '入手 AI SaaS 毛利與點數套件 ($19) →',
+      ctaEn: 'Get AI SaaS Margin & Credit Kit ($19) →'
+    },
+    'batch-translation-pipeline': {
       key: 'gumroadAgentDoneEvalUrl',
       placement: 'ctx_agent_done_eval_kit',
       eyebrowZh: '✅ 2026 新品｜Agent Done-State 驗收門禁＋4 堂實戰課（碼 EVAL40 享 6 折）',

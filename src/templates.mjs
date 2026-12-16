@@ -114,16 +114,16 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaEn: 'Get Prompt Cache & Loop Guard ($17) →'
     },
     'rag-document-qa': {
-      key: 'gumroadPromptCacheGuardUrl',
-      placement: 'ctx_rag_prompt_cache_guard',
-      eyebrowZh: '🔥 RAG 必備｜Prompt Cache 除錯＋Agent 迴圈防暴衝套件（碼 CACHE40 享 6 折）',
-      eyebrowEn: '🔥 Essential for RAG | Prompt Cache & Agent Loop Guard (Code CACHE40 = 40% Off)',
-      titleZh: '把 RAG 檢索文字放錯位置，會讓你白白放棄 90% Prompt Caching 折扣',
-      titleEn: 'Putting Dynamic RAG Chunks Above Static Rules Quietly Kills 90% Cache Discounts',
-      descZh: '零依賴 Prompt Cache 靜態掃描 CLI＋JSONL 快取命中率稽核＋Python/Node.js 預算熔斷器＋4 堂實戰課（$17 買斷）。',
-      descEn: 'Zero-dep Prompt Cache static linter + JSONL cache hit-rate auditor + Python/Node.js budget circuit breaker + 4-lesson mini-course ($17 one-time).',
-      ctaZh: '入手 Prompt Cache & Loop 守門員 ($17) →',
-      ctaEn: 'Get Prompt Cache & Loop Guard ($17) →'
+      key: 'gumroadAgentMemoryOtelUrl',
+      placement: 'ctx_agent_memory_otel_kit',
+      eyebrowZh: '🛡️ 2026 新品｜Agent 記憶中毒防護＋OpenTelemetry 軌跡追蹤套件 + 5 堂實戰課',
+      eyebrowEn: '🛡️ New Kit + Mini-Course | Agent Memory Guard & OpenTelemetry Trace Kit',
+      titleZh: 'APM 顯示 200 OK，裡面 Agent 卻跑了 14 次重複 RAG 還把毒記憶寫進資料庫？',
+      titleEn: 'APM Says 200 OK While Your Agent Ran 14 Duplicate RAG Loops & Saved Poisoned Memory?',
+      descZh: '零依賴 Python OTel GenAI 軌跡追蹤器＋RAG 重複檢索熔斷器＋長期記憶准入控制/中毒掃描閘門＋5 堂實戰課與演練腳本（$19 買斷）。',
+      descEn: 'Zero-dep Python OTel GenAI trajectory tracer + RAG duplicate-loop breaker + persistent memory admission & poisoning guard + 5-lesson mini-course ($19 one-time).',
+      ctaZh: '入手 Agent 記憶與 OTel 追蹤套件 ($19) →',
+      ctaEn: 'Get Agent Memory & OTel Trace Kit ($19) →'
     },
     'customer-support-bot': {
       key: 'gumroadModelRouterUrl',

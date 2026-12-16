@@ -116,14 +116,14 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
     'rag-document-qa': {
       key: 'gumroadAgentMemoryOtelUrl',
       placement: 'ctx_agent_memory_otel_kit',
-      eyebrowZh: '🛡️ 2026 新品｜Agent 記憶中毒防護＋OpenTelemetry 軌跡追蹤套件 + 5 堂實戰課',
-      eyebrowEn: '🛡️ New Kit + Mini-Course | Agent Memory Guard & OpenTelemetry Trace Kit',
+      eyebrowZh: '🛡️ 限時 5 折（碼 LAUNCH50 → $9.50）｜Agent 記憶防毒＋OTel 追蹤套件 + 5 堂實戰課',
+      eyebrowEn: '🛡️ 50% OFF Launch (Code LAUNCH50 → $9.50) | Agent Memory Guard & OTel Trace Kit',
       titleZh: 'APM 顯示 200 OK，裡面 Agent 卻跑了 14 次重複 RAG 還把毒記憶寫進資料庫？',
       titleEn: 'APM Says 200 OK While Your Agent Ran 14 Duplicate RAG Loops & Saved Poisoned Memory?',
-      descZh: '零依賴 Python OTel GenAI 軌跡追蹤器＋RAG 重複檢索熔斷器＋長期記憶准入控制/中毒掃描閘門＋5 堂實戰課與演練腳本（$19 買斷）。',
-      descEn: 'Zero-dep Python OTel GenAI trajectory tracer + RAG duplicate-loop breaker + persistent memory admission & poisoning guard + 5-lesson mini-course ($19 one-time).',
-      ctaZh: '入手 Agent 記憶與 OTel 追蹤套件 ($19) →',
-      ctaEn: 'Get Agent Memory & OTel Trace Kit ($19) →'
+      descZh: '零依賴 Python OTel GenAI 軌跡追蹤器＋RAG 重複檢索熔斷器＋長期記憶准入控制/中毒掃描閘門＋5 堂實戰課（原價 $19，碼 LAUNCH50 限時 $9.50 買斷）。',
+      descEn: 'Zero-dep Python OTel GenAI trajectory tracer + RAG duplicate-loop breaker + persistent memory admission & poisoning guard + 5-lesson mini-course ($19 → $9.50 w/ LAUNCH50).',
+      ctaZh: '限時 5 折入手 ($9.50) →',
+      ctaEn: 'Get Kit 50% Off ($9.50) →'
     },
     'customer-support-bot': {
       key: 'gumroadModelRouterUrl',

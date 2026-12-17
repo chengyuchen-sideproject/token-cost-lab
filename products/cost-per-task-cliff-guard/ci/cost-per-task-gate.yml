@@ -1,0 +1,19 @@
+name: Agent Cost-Per-Task & 272K Cliff Gate
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  cost-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Cost-Per-Task & 272K Cliff Audit
+        run: |
+          python tools/cliff_guard.py practice-lab/sample_agent_traces.jsonl \
+            --max-cost-per-task 2.50 \
+            --fail-on-cliff

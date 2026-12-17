@@ -3,7 +3,7 @@
   "baseUrl": "https://tokens.sysadminplaybook.com",
   "customDomain": "tokens.sysadminplaybook.com",
   "repoUrl": "https://github.com/chengyuchen-sideproject/token-cost-lab",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "googleSiteVerification": "MksOGQSOo29WL1j4K3M6VUwwc5CZQYJlLibu9N0olkI",
   "usdToTwd": 32.2,
   "monetization": {
@@ -28,6 +28,7 @@
     "gumroadSaasMarginUrl": "https://chengyu5.gumroad.com/l/ai-saas-margin-credit-kit",
     "gumroadTokenizerBatchUrl": "https://chengyu5.gumroad.com/l/llm-tokenizer-batch-kit",
     "gumroadAgentMemoryOtelUrl": "https://chengyu5.gumroad.com/l/agent-memory-otel-kit/LAUNCH50",
+    "gumroadCostPerTaskCliffUrl": "https://chengyu5.gumroad.com/l/cost-per-task-cliff-guard/LAUNCH50",
     "gumroadFreeStarterUrl": "https://chengyu5.gumroad.com/l/llm-agent-finops-free-starter",
     "gumroadSysadminOpsUrl": "https://chengyu5.gumroad.com/l/linux-sysadmin-ops-pack",
     "gumroadAutoPublisherUrl": "https://chengyu5.gumroad.com/l/social-autopublisher-pro",

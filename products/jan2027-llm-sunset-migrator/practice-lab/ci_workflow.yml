@@ -1,0 +1,14 @@
+name: Legacy Nightly PR Summarizer
+on:
+  schedule:
+    - cron: '0 2 * * *'
+
+jobs:
+  summarize:
+    runs-on: ubuntu-latest
+    env:
+      SUMMARY_MODEL: gpt-4.1-mini
+      BACKUP_MODEL: gemini-2.5-pro
+      CACHE_TTL: 180
+    steps:
+      - run: echo "Running nightly summary with $SUMMARY_MODEL"

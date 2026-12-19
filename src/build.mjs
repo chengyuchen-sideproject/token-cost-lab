@@ -162,7 +162,7 @@ for (const lang of ['en', 'zh']) {
       </div>
     </section>
 
-    ${renderUpsellBanner(config, lang)}
+    ${renderUpsellBanner(config, lang, 'jan2027-migration')}
 
     <section class="card">
       <h2>${isZh ? '❓ 常見問題 (FAQ)' : '❓ Frequently Asked Questions'}</h2>
@@ -345,7 +345,7 @@ for (const m of models) {
       ` : ''}
 
       ${renderComparisonTable({ lang, models })}
-      ${renderUpsellBanner(config, lang)}
+      ${renderUpsellBanner(config, lang, 'jan2027-migration')}
     `;
 
     writePage(relPath, renderLayout({
@@ -457,7 +457,7 @@ for (const [slugA, slugB] of comparisonPairs) {
         </div>
       </section>
 
-      ${renderUpsellBanner(config, lang)}
+      ${renderUpsellBanner(config, lang, 'jan2027-migration')}
     `;
 
     writePage(relPath, renderLayout({

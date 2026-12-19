@@ -161,6 +161,30 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaZh: '入手 Tokenizer 瘦身＋Batch 套件 ($19) →',
       ctaEn: 'Get Tokenizer & Batch Cost-Cut Kit ($19) →'
     },
+    'jan2027-migration': {
+      key: 'gumroadJan2027MigratorUrl',
+      placement: 'ctx_jan2027_sunset_migrator',
+      eyebrowZh: '🚨 限時 5 折（碼 LAUNCH50 → $9.50）｜2027 一月停服＋漲價斷崖遷移套件 + 4 堂課',
+      eyebrowEn: '🚨 50% OFF (Code LAUNCH50 → $9.50) | Jan 2027 LLM Sunset & Price-Cliff Migration Kit',
+      titleZh: '1/1 Gemini Flash 翻倍漲價、1/14 GPT-4o / 4.1 永久停服：5 秒掃出全專案地雷與外洩 API Key',
+      titleEn: 'Jan 1 Gemini 2x Cliff + Jan 14 GPT-4o/4.1 Shutdown: Audit Every Repo & Leaked Trace Key in 5s',
+      descZh: '3 支零依賴 Python CLI（停服模型＋明文 Key 掃描、1/12 1.25x 快取損平試算、Shadow 切換驗證）＋GitHub Actions 門禁＋4 堂實戰迷你課（原價 $19，碼 LAUNCH50 享 $9.50 買斷）。',
+      descEn: '3 zero-dep Python CLIs (EOL model + leaked trace key scanner, Jan 12 1.25x cache break-even math, shadow cutover validator) + GitHub Actions PR gate + 4-module mini-course ($19 → $9.50 w/ LAUNCH50).',
+      ctaZh: '限時 5 折入手遷移套件 ($9.50) →',
+      ctaEn: 'Get Migration Kit 50% Off ($9.50) →'
+    },
+    'meeting-podcast-summarizer': {
+      key: 'gumroadJan2027MigratorUrl',
+      placement: 'ctx_meeting_jan2027_migrator',
+      eyebrowZh: '🚨 2027/1/14 停服預警（碼 LAUNCH50 → $9.50）｜舊版語音/模型遷移套件 + 4 堂課',
+      eyebrowEn: '🚨 Jan 14, 2027 EOL Alert (Code LAUNCH50 → $9.50) | LLM & Audio Sunset Migration Kit',
+      titleZh: '還在跑 gpt-4o-mini、tts-1 或 Gemini 3.8 Flash？一月停服與 2 倍漲價前 5 秒掃描遷移',
+      titleEn: 'Still Running gpt-4o-mini, tts-1, or Gemini 3.8 Flash? Audit & Migrate Before Jan 2027',
+      descZh: '零依賴 Python 專案掃描器＋1.25x 快取寫入損平計算機＋Shadow 切換驗收腳本＋4 堂實戰課，避開 1/1 帳單翻倍與 1/14 404 停機（$19 → $9.50）。',
+      descEn: 'Zero-dep Python repo scanner + Jan 12 1.25x cache break-even CLI + shadow parity harness + 4-module mini-course to avoid Jan 1 2x bills & Jan 14 404 outages ($19 → $9.50).',
+      ctaZh: '入手 2027 遷移套件 ($9.50) →',
+      ctaEn: 'Get Jan 2027 Migration Kit ($9.50) →'
+    },
     finops: {
       key: 'gumroadUpsellUrl',
       placement: 'ctx_finops_kit',

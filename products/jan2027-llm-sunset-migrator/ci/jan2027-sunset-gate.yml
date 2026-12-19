@@ -1,0 +1,23 @@
+name: Jan 2027 LLM Sunset & Secret Trace Gate
+
+on:
+  pull_request:
+    branches: [main, master]
+  push:
+    branches: [main, master]
+
+jobs:
+  llm-sunset-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Audit retiring models & leaked AI keys
+        run: |
+          python scripts/sunset_repo_scanner.py . --fail-on-critical --fail-on-secret

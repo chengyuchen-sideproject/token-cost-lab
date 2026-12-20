@@ -1,0 +1,15 @@
+{"tool": "claude-code-max", "model": "claude-fable-5-2", "turns": 42, "input_tokens": 920000, "cached_tokens": 780000, "output_tokens": 58000}
+{"tool": "claude-code-max", "model": "claude-fable-5-2", "turns": 55, "input_tokens": 1350000, "cached_tokens": 1150000, "output_tokens": 82000}
+{"tool": "claude-code-max", "model": "claude-fable-5-2", "turns": 68, "input_tokens": 1820000, "cached_tokens": 1520000, "output_tokens": 112000}
+{"tool": "claude-code-max", "model": "claude-fable-5-2", "turns": 49, "input_tokens": 1180000, "cached_tokens": 980000, "output_tokens": 71000}
+{"tool": "claude-code-max", "model": "claude-sonnet-5-5", "turns": 84, "input_tokens": 2100000, "cached_tokens": 1800000, "output_tokens": 124000}
+{"tool": "claude-code-max", "model": "claude-fable-5-2", "turns": 61, "input_tokens": 1540000, "cached_tokens": 1310000, "output_tokens": 95000}
+{"tool": "claude-code-max", "model": "claude-fable-5-2", "turns": 73, "input_tokens": 1950000, "cached_tokens": 1660000, "output_tokens": 118000}
+{"tool": "claude-code-max", "model": "claude-fable-5-2", "turns": 58, "input_tokens": 1460000, "cached_tokens": 1240000, "output_tokens": 88000}
+{"tool": "cursor-pro", "model": "claude-sonnet-5-5", "turns": 36, "input_tokens": 620000, "cached_tokens": 500000, "output_tokens": 42000}
+{"tool": "cursor-pro", "model": "claude-sonnet-5-5", "turns": 28, "input_tokens": 490000, "cached_tokens": 390000, "output_tokens": 34000}
+{"tool": "cursor-pro", "model": "claude-sonnet-5-5", "turns": 44, "input_tokens": 780000, "cached_tokens": 640000, "output_tokens": 51000}
+{"tool": "copilot-pro-plus", "model": "gpt-6-2-sol", "turns": 14, "input_tokens": 210000, "cached_tokens": 150000, "output_tokens": 12000}
+{"tool": "copilot-pro-plus", "model": "gpt-6-2-sol", "turns": 9, "input_tokens": 140000, "cached_tokens": 95000, "output_tokens": 8000}
+{"tool": "openrouter-byok", "model": "deepseek-v4-pro", "turns": 190, "input_tokens": 4800000, "cached_tokens": 4100000, "output_tokens": 310000}
+{"tool": "openrouter-byok", "model": "qwen3-coder", "turns": 120, "input_tokens": 2900000, "cached_tokens": 2400000, "output_tokens": 180000}

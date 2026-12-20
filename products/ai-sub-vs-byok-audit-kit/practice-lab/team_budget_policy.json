@@ -1,0 +1,7 @@
+{
+  "max_monthly_waste_per_dev_usd": 40.0,
+  "min_subsidy_ratio_to_keep_flat_plan": 0.85,
+  "allow_duplicate_ide_seats": false,
+  "default_byok_daily_cap_usd": 8.0,
+  "default_byok_monthly_cap_usd": 60.0
+}

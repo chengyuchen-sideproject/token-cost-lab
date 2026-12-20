@@ -1,0 +1,41 @@
+{
+  "owner": "solo-builder-sample",
+  "period": "2026-12",
+  "subscriptions": [
+    {
+      "id": "claude-code-max",
+      "name": "Claude Code Max",
+      "category": "cli_agent",
+      "billing": "flat_rate",
+      "monthly_usd": 100.0
+    },
+    {
+      "id": "cursor-pro",
+      "name": "Cursor Pro",
+      "category": "ide_assistant",
+      "billing": "flat_rate",
+      "monthly_usd": 20.0
+    },
+    {
+      "id": "copilot-pro-plus",
+      "name": "GitHub Copilot Pro+",
+      "category": "ide_assistant",
+      "billing": "flat_rate",
+      "monthly_usd": 39.0
+    },
+    {
+      "id": "chatgpt-plus",
+      "name": "ChatGPT Plus",
+      "category": "general_chat",
+      "billing": "flat_rate",
+      "monthly_usd": 20.0
+    },
+    {
+      "id": "openrouter-byok",
+      "name": "OpenRouter BYOK Credits",
+      "category": "api_byok",
+      "billing": "payg_byok",
+      "monthly_usd": 40.0
+    }
+  ]
+}

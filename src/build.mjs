@@ -162,7 +162,7 @@ for (const lang of ['en', 'zh']) {
       </div>
     </section>
 
-    ${renderUpsellBanner(config, lang, 'jan2027-migration')}
+    ${renderUpsellBanner(config, lang, 'sub-vs-byok')}
 
     <section class="card">
       <h2>${isZh ? '❓ 常見問題 (FAQ)' : '❓ Frequently Asked Questions'}</h2>

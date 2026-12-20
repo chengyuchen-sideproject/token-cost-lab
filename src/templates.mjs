@@ -161,6 +161,18 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaZh: '入手 Tokenizer 瘦身＋Batch 套件 ($19) →',
       ctaEn: 'Get Tokenizer & Batch Cost-Cut Kit ($19) →'
     },
+    'sub-vs-byok': {
+      key: 'gumroadSubVsByokAuditUrl',
+      placement: 'ctx_ai_sub_vs_byok_audit_kit',
+      eyebrowZh: '💸 限時 5 折（碼 LAUNCH50 → $9.50）｜AI 開發訂閱 vs. BYOK 損平審計套件 + 4 堂課',
+      eyebrowEn: '💸 50% OFF (Code LAUNCH50 → $9.50) | AI Dev Subscription vs. BYOK Break-Even Audit Kit',
+      titleZh: '每月疊加訂閱燒掉 $150–$250？5 分鐘算出你的補貼率（Subsidy Ratio）與 BYOK 損平點',
+      titleEn: 'Burning $150–$250/mo on Stacked AI Coding Plans? Audit Your Subsidy Ratio & BYOK Break-Even in 5m',
+      descZh: '3 支零依賴 Python CLI（重複席位與補貼率審計、Flat-Rate vs. 雙層路由損平模擬、本地 BYOK 預算熔斷帳本）＋月度 CI 門禁＋4 堂實戰迷你課（原價 $19，碼 LAUNCH50 享 $9.50 買斷）。',
+      descEn: '3 zero-dep Python CLIs (Subsidy Ratio & seat-overlap auditor, Flat-Rate vs. 90%-cached/DeepSeek-V4 break-even simulator, local BYOK budget circuit breaker) + monthly CI gate + 4-module mini-course ($19 → $9.50 w/ LAUNCH50).',
+      ctaZh: '限時 5 折入手訂閱審計套件 ($9.50) →',
+      ctaEn: 'Get Sub vs. BYOK Audit Kit 50% Off ($9.50) →'
+    },
     'jan2027-migration': {
       key: 'gumroadJan2027MigratorUrl',
       placement: 'ctx_jan2027_sunset_migrator',

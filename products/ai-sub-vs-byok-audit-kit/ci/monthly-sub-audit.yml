@@ -1,0 +1,21 @@
+name: Monthly AI Subscription vs BYOK Audit
+
+on:
+  schedule:
+    - cron: "0 9 1 * *"
+  workflow_dispatch:
+
+jobs:
+  audit-ai-stack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run Subscription & Subsidy Ratio Audit
+        run: |
+          python tools/sub_stack_auditor.py \
+            --subs practice-lab/subscriptions.json \
+            --sessions practice-lab/sessions.jsonl \
+            --fail-on-waste 50

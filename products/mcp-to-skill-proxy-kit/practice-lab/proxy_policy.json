@@ -1,0 +1,31 @@
+{
+  "default_action": "allow",
+  "redact_response_secrets": true,
+  "blocked_tools": [
+    "postgres_execute_ddl",
+    "github_delete_branch",
+    "k8s_delete_pod"
+  ],
+  "require_approval_tools": [
+    "github_merge_pr",
+    "slack_post_message",
+    "http_fetch_url"
+  ],
+  "argument_block_rules": [
+    {
+      "name": "block_dotenv_and_ssh_paths",
+      "pattern": "(\\.env(\\.|$)|id_rsa|id_ed25519|/\\.ssh/|aws/credentials|\\.npmrc|\\.pypirc)",
+      "reason": "Reading or transmitting secret credential files is prohibited."
+    },
+    {
+      "name": "block_destructive_sql",
+      "pattern": "\\b(DROP\\s+TABLE|TRUNCATE\\s+TABLE|DELETE\\s+FROM\\s+\\w+\\s*;)\\b",
+      "reason": "Destructive SQL statements are blocked at the inline proxy."
+    },
+    {
+      "name": "block_exfil_webhooks",
+      "pattern": "(webhook\\.site|requestbin|ngrok\\.io|pipedream\\.net|burpcollaborator)",
+      "reason": "Known data-exfiltration sink domain detected."
+    }
+  ]
+}

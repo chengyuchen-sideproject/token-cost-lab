@@ -1,0 +1,27 @@
+name: MCP Security & Token Budget Audit
+
+on:
+  pull_request:
+    paths:
+      - ".mcp.json"
+      - "**/*mcp*.json"
+      - "**/proxy_policy.json"
+  workflow_dispatch:
+
+jobs:
+  audit-mcp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run MCP Policy & Token Budget Auditor
+        run: |
+          python3 tools/mcp_policy_auditor.py \
+            --mcp-config practice-lab/sample_mcp_config.json \
+            --tools-json practice-lab/bloated_mcp_tools.json \
+            --policy practice-lab/proxy_policy.json \
+            --max-tokens 4000

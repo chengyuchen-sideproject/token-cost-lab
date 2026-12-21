@@ -161,6 +161,18 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaZh: '入手 Tokenizer 瘦身＋Batch 套件 ($19) →',
       ctaEn: 'Get Tokenizer & Batch Cost-Cut Kit ($19) →'
     },
+    'mcp-to-skill-proxy': {
+      key: 'gumroadMcpToSkillProxyUrl',
+      placement: 'ctx_mcp_to_skill_proxy_kit',
+      eyebrowZh: '🛡️ 限時 5 折（碼 LAUNCH50 → $9.50）｜MCP 轉 SKILL.md 瘦身＋Inline Policy Proxy 套件 + 4 堂課',
+      eyebrowEn: '🛡️ 50% OFF (Code LAUNCH50 → $9.50) | MCP-to-SKILL.md & Inline Policy Proxy Kit + 4-Module Course',
+      titleZh: '40 個 MCP 工具每輪狂吃 48K Token？一鍵轉 SKILL.md + CLI 瘦身 87%，再加 Inline Proxy 硬擋 .env 外洩',
+      titleEn: '40 MCP Tools Eating 48K Tokens/Turn? Convert to SKILL.md + CLI (-87% Bloat) & Guard MCP With an Inline Policy Proxy',
+      descZh: '3 支零依賴 Python CLI（MCP Schema 轉 SKILL.md + CLI 產生器、stdio JSON-RPC Inline Policy Proxy 攔截與金鑰打碼、CI 資安與 Token 預算門禁）＋攻擊回放實驗室＋4 堂實戰課（原價 $19，碼 LAUNCH50 享 $9.50 買斷）。',
+      descEn: '3 zero-dep Python CLIs (MCP-to-SKILL.md + CLI converter, stdio JSON-RPC inline policy proxy with Allow/Block/Redact, CI security & token-budget gate) + replayable attack lab + 4-module mini-course ($19 → $9.50 w/ LAUNCH50).',
+      ctaZh: '限時 5 折入手 MCP 瘦身＋Proxy 套件 ($9.50) →',
+      ctaEn: 'Get MCP-to-SKILL & Inline Proxy Kit 50% Off ($9.50) →'
+    },
     'sub-vs-byok': {
       key: 'gumroadSubVsByokAuditUrl',
       placement: 'ctx_ai_sub_vs_byok_audit_kit',

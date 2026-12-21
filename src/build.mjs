@@ -162,6 +162,8 @@ for (const lang of ['en', 'zh']) {
       </div>
     </section>
 
+    ${renderUpsellBanner(config, lang, 'mcp-to-skill-proxy')}
+
     ${renderUpsellBanner(config, lang, 'sub-vs-byok')}
 
     <section class="card">

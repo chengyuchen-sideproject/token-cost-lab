@@ -254,6 +254,7 @@ export function renderLayout({
   rootPrefix,
   bodyAttrs = '',
   jsonLd = [],
+  noindex = false,
   content
 }) {
   const isZh = lang === 'zh';
@@ -308,6 +309,7 @@ export function renderLayout({
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}" />
+  ${noindex ? '<meta name="robots" content="noindex, follow" />' : ''}
   <link rel="canonical" href="${esc(canonicalUrl)}" />
   <link rel="alternate" hreflang="en" href="${esc(enUrl)}" />
   <link rel="alternate" hreflang="zh-Hant" href="${esc(zhUrl)}" />

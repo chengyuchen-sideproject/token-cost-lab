@@ -373,7 +373,7 @@ for (const [slugA, slugB] of comparisonPairs) {
   const pairSlug = `${slugA}-vs-${slugB}`;
   const enRel = `compare/${pairSlug}/index.html`;
   const zhRel = `zh-tw/compare/${pairSlug}/index.html`;
-  registerRoute(enRel, zhRel, '0.85');
+  // Near-identical template pages: kept for visitors, but noindex and left out of the sitemap.
 
   for (const lang of ['en', 'zh']) {
     const isZh = lang === 'zh';
@@ -469,6 +469,7 @@ for (const [slugA, slugB] of comparisonPairs) {
       title,
       description,
       relPath,
+      noindex: true,
       altPath,
       rootPrefix,
       bodyAttrs: `data-model-slug="${mA.slug}" data-compare-a="${mA.slug}" data-compare-b="${mB.slug}"`,

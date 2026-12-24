@@ -1,0 +1,37 @@
+{
+  "worktree_root": "../worktrees",
+  "shared_readonly": [
+    "package.json",
+    "tsconfig.json",
+    "README.md"
+  ],
+  "agents": {
+    "agent-auth": {
+      "branch": "agent/auth-hardening",
+      "owned_paths": [
+        "src/auth/**",
+        "tests/auth/**"
+      ],
+      "max_usd": 3.0,
+      "max_turns": 12
+    },
+    "agent-ui": {
+      "branch": "agent/ui-table",
+      "owned_paths": [
+        "src/components/**",
+        "src/styles/**"
+      ],
+      "max_usd": 2.5,
+      "max_turns": 10
+    },
+    "agent-docs": {
+      "branch": "agent/docs-update",
+      "owned_paths": [
+        "docs/**",
+        "CHANGELOG.md"
+      ],
+      "max_usd": 1.0,
+      "max_turns": 6
+    }
+  }
+}

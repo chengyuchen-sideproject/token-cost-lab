@@ -161,6 +161,18 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaZh: '入手 Tokenizer 瘦身＋Batch 套件 ($19) →',
       ctaEn: 'Get Tokenizer & Batch Cost-Cut Kit ($19) →'
     },
+    'multi-agent-worktree': {
+      key: 'gumroadMultiAgentWorktreeUrl',
+      placement: 'ctx_multi_agent_worktree_guard',
+      eyebrowZh: '🔒 限時 5 折（碼 LAUNCH50 → $7.50）｜多 Agent 平行寫碼 Worktree 隔離＋預算熔斷套件 + 3 堂課',
+      eyebrowEn: '🔒 50% OFF (Code LAUNCH50 → $7.50) | Multi-Agent Git Worktree & Concurrency Guard Kit + 3-Lesson Course',
+      titleZh: '同時開 3–5 個 AI 寫碼 Agent 互蓋檔案、把 API 額度當汽油燒？用 Git Worktree + 檔案鎖一次根治',
+      titleEn: '3–5 Parallel Coding Agents Overwriting Files & Burning $40/hr? Lock Them Down With Git Worktrees',
+      descZh: '零依賴 Python Worktree 隔離編排器＋ownership.json 檔案所有權鎖＋每 Agent 美元／輪次熔斷器＋GitHub Actions 合併門禁＋3 堂實戰課（原價 $15，碼 LAUNCH50 限時 $7.50 買斷）。',
+      descEn: 'Zero-dep Python worktree orchestrator + ownership.json path lock verifier + per-agent dollar/turn circuit breaker + GitHub Actions merge gate + 3-lesson mini-course ($15 → $7.50 w/ LAUNCH50).',
+      ctaZh: '限時 5 折入手 Worktree 守門員 ($7.50) →',
+      ctaEn: 'Get Multi-Agent Worktree Guard 50% Off ($7.50) →'
+    },
     'mcp-to-skill-proxy': {
       key: 'gumroadMcpToSkillProxyUrl',
       placement: 'ctx_mcp_to_skill_proxy_kit',

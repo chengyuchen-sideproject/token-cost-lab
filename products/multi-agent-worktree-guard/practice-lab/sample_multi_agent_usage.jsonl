@@ -1,0 +1,6 @@
+{"timestamp":"2026-12-24T10:01:00Z","agent":"agent-auth","turn":1,"input_tokens":14200,"output_tokens":1100,"cost_usd":0.06}
+{"timestamp":"2026-12-24T10:02:15Z","agent":"agent-auth","turn":2,"input_tokens":22400,"output_tokens":1650,"cost_usd":0.09}
+{"timestamp":"2026-12-24T10:03:40Z","agent":"agent-ui","turn":1,"input_tokens":18500,"output_tokens":1400,"cost_usd":0.08}
+{"timestamp":"2026-12-24T10:04:55Z","agent":"agent-ui","turn":2,"input_tokens":29000,"output_tokens":1800,"cost_usd":0.12}
+{"timestamp":"2026-12-24T10:06:10Z","agent":"agent-docs","turn":1,"input_tokens":9500,"output_tokens":900,"cost_usd":0.03}
+{"timestamp":"2026-12-24T10:08:20Z","agent":"agent-auth","turn":3,"input_tokens":34000,"output_tokens":2100,"cost_usd":0.14}

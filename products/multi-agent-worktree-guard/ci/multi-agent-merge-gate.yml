@@ -1,0 +1,30 @@
+name: Multi-Agent Ownership Merge Gate
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  ownership-guard:
+    if: startsWith(github.head_ref, 'agent/')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate ownership.json
+        run: python tools/worktree_orchestrator.py check-config --config ownership.json
+
+      - name: Audit PR changed files against agent ownership
+        run: |
+          python tools/worktree_orchestrator.py audit-diff \
+            --config ownership.json \
+            --branch "${{ github.head_ref }}" \
+            --base "origin/${{ github.base_ref }}"

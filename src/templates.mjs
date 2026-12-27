@@ -161,6 +161,18 @@ export function renderUpsellBanner(config, lang, context = 'finops') {
       ctaZh: '入手 Tokenizer 瘦身＋Batch 套件 ($19) →',
       ctaEn: 'Get Tokenizer & Batch Cost-Cut Kit ($19) →'
     },
+    'vibe-security-deploy-guard': {
+      key: 'gumroadVibeSecurityGuardUrl',
+      placement: 'ctx_vibe_security_deploy_guard',
+      eyebrowZh: '🛡️ 限時 5 折（碼 LAUNCH50 → $9.50）｜Vibe-Code 上線前資安與供應鏈稽核套件 + 3 堂課',
+      eyebrowEn: '🛡️ 50% OFF (Code LAUNCH50 → $9.50) | Vibe-Code Pre-Deploy Security & Footgun Guard Kit + 3-Lesson Course',
+      titleZh: 'AI 幫你寫的 App 測試全綠，上線隔天卻被掃出 CORS *、硬編碼 Key 跟未驗證 Webhook？',
+      titleEn: 'Your Vibe-Coded App Passed Every Test—And Still Shipped CORS *, Hardcoded Keys & Slopsquatted Deps?',
+      descZh: '2 支零依賴 Python CLI（10 大 AI 資安地雷靜態掃描 + package.json/requirements.txt 幻覺套件與 postinstall 審計）＋GitHub Actions 免費部署煞車門禁＋實戰演練專案與 3 堂課（原價 $19，碼 LAUNCH50 享 $9.50 買斷）。',
+      descEn: '2 zero-dep Python CLIs (10 AI security footgun scanner + slopsquat/postinstall dependency auditor) + $0 GitHub Actions pre-deploy gate + vulnerable practice lab & 3-lesson mini-course ($19 → $9.50 w/ LAUNCH50).',
+      ctaZh: '限時 5 折入手部署前資安煞車套件 ($9.50) →',
+      ctaEn: 'Get Vibe-Code Security Guard 50% Off ($9.50) →'
+    },
     'multi-agent-worktree': {
       key: 'gumroadMultiAgentWorktreeUrl',
       placement: 'ctx_multi_agent_worktree_guard',

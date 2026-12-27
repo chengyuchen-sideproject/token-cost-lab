@@ -1,0 +1,27 @@
+name: Vibe-Code Pre-Deploy Security Gate
+
+on:
+  pull_request:
+    branches: [ main, master ]
+  push:
+    branches: [ main, master ]
+
+jobs:
+  security-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Vibe-Code Static Footgun Audit
+        run: |
+          python scripts/vibe_sec_audit.py . --format markdown --fail-on HIGH
+
+      - name: Run Dependency & Slopsquat Audit
+        run: |
+          python scripts/dep_slopsquat_guard.py . --format markdown

